@@ -7,7 +7,7 @@ permalink: /confidentialite/
 
 *En vigueur le 28 novembre 2026.*
 
-Juggly est un jeu de jonglage édité par Aquilos EU (« nous »). Cette page explique quelles données le
+Juggly est un jeu de jonglage édité par Aquilos EU, représentée par César Lizurey (« nous »). Cette page explique quelles données le
 jeu utilise. En bref : **pas de compte, pas de publicité, pas de suivi**. Ta progression reste sur ton
 appareil.
 
@@ -69,7 +69,7 @@ Si cette politique change, la nouvelle version sera publiée sur cette page avec
 
 *Effective November 28, 2026.*
 
-Juggly is a juggling game published by Aquilos EU ("we"). This page explains what data the game uses.
+Juggly is a juggling game published by Aquilos EU, represented by César Lizurey ("we"). This page explains what data the game uses.
 In short: **no account, no ads, no tracking**. Your progress stays on your device.
 
 ## What stays on your device
