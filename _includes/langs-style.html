@@ -1,0 +1,23 @@
+  /* Une seule langue visible à la fois (fr, en, es, it, de). */
+  html:not([data-lang="fr"]) [lang="fr"], html:not([data-lang="en"]) [lang="en"], html:not([data-lang="es"]) [lang="es"],
+  html:not([data-lang="it"]) [lang="it"], html:not([data-lang="de"]) [lang="de"] { display: none !important; }
+
+  .langs { display: flex; flex-wrap: wrap; gap: 4px; background: rgba(255,255,255,.55); padding: 5px; border-radius: 14px; border: 2px solid var(--ink); }
+  .langs button {
+    display: inline-flex; align-items: center; gap: 7px;
+    font: 600 15px "Fredoka", sans-serif; color: var(--ink); background: transparent; border: 0;
+    padding: 5px 10px; border-radius: 9px; cursor: pointer;
+  }
+  .langs button[aria-pressed="true"] { background: var(--orange); color: #fff; }
+  .langs button:focus-visible { outline: 3px solid var(--violet); outline-offset: 2px; }
+  .langs svg { width: 24px; height: 16px; flex: none; border-radius: 3px; box-shadow: 0 0 0 1.5px var(--ink); }
+  /* Sur petit écran, les drapeaux seuls (le nom reste lu par les lecteurs d'écran). */
+  @media (max-width: 900px) {
+    .langs .name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .langs button { padding: 6px 8px; }
+  }
+  @media (max-width: 480px) {
+    .langs { gap: 2px; padding: 3px; }
+    .langs button { padding: 5px; }
+    .langs svg { width: 22px; height: 15px; }
+  }

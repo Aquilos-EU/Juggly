@@ -1,11 +1,14 @@
 # Juggly
 
 Site public de Juggly, un jeu de jonglage édité par Aquilos EU, publié avec GitHub Pages :
-<https://jugg.ly/> (anglais par défaut, `?lang=fr` pour le français).
+<https://jugg.ly/> en cinq langues : français, anglais, espagnol, italien, allemand (`?lang=fr`, `es`, `it`, `de` ;
+sinon le dernier choix du visiteur, puis la langue du navigateur, puis l'anglais).
 
-- `index.html` : page de présentation, en anglais et en français.
+- `index.html` : page de présentation ; chaque texte existe en cinq `<span lang="…">`, une seule langue est affichée.
+- `_includes/` : sélecteur de langue avec drapeaux (le Royaume-Uni pour l'anglais), son style et son script,
+  communs à toutes les pages.
 - `confidentialite.md` : politique de confidentialité, <https://jugg.ly/confidentialite/>. Copie telle quelle de
   `docs/confidentialite.md` du dépôt du jeu ; sa mise en page vient de `_layouts/legal.html` (même charte que
-  `index.html`, une langue affichée à la fois, coupée sur le `---` entre le français et l'anglais).
+  `index.html`, une langue affichée à la fois, coupée sur les `---` entre les langues, dans l'ordre fr, en, es, it, de).
 - `assets/img/` : icône, captures (générées par `tools/captures/` dans le dépôt du jeu) et balles.
 - `assets/fonts/` : Luckiest Guy (Apache 2.0) et Fredoka (SIL OFL), avec leurs licences.

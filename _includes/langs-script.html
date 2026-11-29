@@ -1,0 +1,24 @@
+<script>
+  // Langue : ?lang=xx dans l'adresse, sinon le dernier choix du visiteur, sinon celle du navigateur,
+  // sinon l'anglais. Chaque page définit ses titres dans `titles` avant d'inclure ce script.
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll("[data-set-lang]");
+    function set(lang, remember) {
+      if (!titles[lang]) lang = "en";
+      root.dataset.lang = lang;
+      root.lang = lang;
+      document.title = titles[lang];
+      buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.setLang === lang)); });
+      if (remember) { try { localStorage.setItem("juggly.lang", lang); } catch (e) {} }
+    }
+    var asked = new URLSearchParams(location.search).get("lang");
+    var saved = null;
+    try { saved = localStorage.getItem("juggly.lang"); } catch (e) {}
+    var browser = (navigator.languages || [navigator.language || ""])
+      .map(function (l) { return String(l).slice(0, 2).toLowerCase(); })
+      .filter(function (l) { return titles[l]; })[0];
+    set(asked || saved || browser || "en", !!asked);
+    buttons.forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.setLang, true); }); });
+  })();
+</script>

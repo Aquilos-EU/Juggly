@@ -21,23 +21,17 @@
     background: linear-gradient(var(--sky-top), var(--sky-bottom) 900px, var(--sky-bottom));
     min-height: 100vh; display: flex; flex-direction: column;
   }
-  html[data-lang="en"] [lang="fr"], html[data-lang="fr"] [lang="en"] { display: none !important; }
+{% include langs-style.html %}
 
   .title, h1, h2 { font-family: "Luckiest Guy", "Fredoka", sans-serif; font-weight: 400; letter-spacing: .02em; }
   a { color: var(--ink); }
-  a:focus-visible, .langs button:focus-visible { outline: 3px solid var(--violet); outline-offset: 2px; }
+  a:focus-visible { outline: 3px solid var(--violet); outline-offset: 2px; }
   .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; width: 100%; }
 
   .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 20px 0; max-width: 1080px; margin: 0 auto; width: 100%; }
   .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
   .brand img { width: 52px; height: 52px; border-radius: 14px; border: 3px solid var(--ink); box-shadow: 0 4px 0 var(--ink); }
   .brand .title { font-size: 42px; line-height: 1; color: var(--yellow); -webkit-text-stroke: 2px var(--ink); text-shadow: 0 4px 0 var(--ink); }
-  .langs { display: flex; gap: 6px; background: rgba(255,255,255,.55); padding: 5px; border-radius: 14px; border: 2px solid var(--ink); }
-  .langs button {
-    font: 600 15px "Fredoka", sans-serif; color: var(--ink); background: transparent; border: 0;
-    padding: 5px 12px; border-radius: 9px; cursor: pointer;
-  }
-  .langs button[aria-pressed="true"] { background: var(--orange); color: #fff; }
 
   main.wrap { flex: 1; padding-top: 30px; padding-bottom: 60px; }
   .card { background: #fff; border: 3px solid var(--ink); border-radius: 24px; padding: 28px clamp(20px, 4vw, 40px); box-shadow: 0 6px 0 var(--ink); }
@@ -46,7 +40,7 @@
     text-shadow: 0 3px 0 var(--ink); -webkit-text-stroke: 1.5px var(--ink);
   }
   .card h1 + p em { font-style: normal; display: inline-block; background: var(--cream); border: 2px solid var(--ink);
-                    border-radius: 999px; padding: 1px 14px; font-weight: 600; font-size: 15px; }
+                    border-radius: 12px; padding: 1px 12px; font-weight: 600; font-size: 15px; }
   .card h2 { font-size: 24px; line-height: 1.2; color: var(--orange); margin: 30px 0 6px; }
   .card ul { padding-left: 22px; }
   .card li { margin: 4px 0; }
@@ -62,8 +56,10 @@
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; max-width: 1080px; }
 
   @media (max-width: 560px) {
-    .brand .title { font-size: 32px; }
-    .brand img { width: 42px; height: 42px; }
+    .top { padding: 12px 14px 0; }
+    .brand { gap: 8px; }
+    .brand .title { font-size: 28px; -webkit-text-stroke-width: 1.5px; text-shadow: 0 3px 0 var(--ink); }
+    .brand img { width: 36px; height: 36px; border-radius: 10px; border-width: 2px; box-shadow: 0 3px 0 var(--ink); }
   }
 </style>
 </head>
@@ -74,50 +70,33 @@
     <img src="{{ '/assets/img/icone-256.png' | relative_url }}" alt="" width="52" height="52">
     <span class="title">Juggly</span>
   </a>
-  <div class="langs" role="group" aria-label="Language / Langue">
-    <button type="button" data-set-lang="en" aria-pressed="true">English</button>
-    <button type="button" data-set-lang="fr" aria-pressed="false">Français</button>
-  </div>
+  {% include langs.html %}
 </div>
 
 {% assign parts = content | split: '<hr />' %}
+{% assign langs = "fr,en,es,it,de" | split: "," %}
 <main class="wrap">
-  <article class="card" lang="fr">
-    {{ parts[0] }}
+  {% for part in parts %}
+  <article class="card" lang="{{ langs[forloop.index0] }}">
+    {{ part }}
   </article>
-  <article class="card" lang="en">
-    {{ parts[1] }}
-  </article>
-  <a class="back" href="{{ '/' | relative_url }}"><span lang="en">← Back to Juggly</span><span lang="fr">← Retour à Juggly</span></a>
+  {% endfor %}
+  <a class="back" href="{{ '/' | relative_url }}"><span lang="en">← Back to Juggly</span><span lang="fr">← Retour à Juggly</span><span lang="es">← Volver a Juggly</span><span lang="it">← Torna a Juggly</span><span lang="de">← Zurück zu Juggly</span></a>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 Aquilos EU · <a href="mailto:cesar@aquilos.eu">cesar@aquilos.eu</a></span>
-    <span><a href="{{ '/' | relative_url }}"><span lang="en">Home</span><span lang="fr">Accueil</span></a></span>
+    <span><a href="{{ '/' | relative_url }}"><span lang="en">Home</span><span lang="fr">Accueil</span><span lang="es">Inicio</span><span lang="it">Home</span><span lang="de">Startseite</span></a></span>
   </div>
 </footer>
 
 <script>
-  // Même choix de langue que la page d'accueil : ?lang=fr, sinon le dernier choix, sinon l'anglais.
-  (function () {
-    var root = document.documentElement;
-    var buttons = document.querySelectorAll("[data-set-lang]");
-    var titles = { en: "Juggly — Privacy policy", fr: "Juggly — Politique de confidentialité" };
-    function set(lang, remember) {
-      if (!titles[lang]) lang = "en";
-      root.dataset.lang = lang;
-      root.lang = lang;
-      document.title = titles[lang];
-      buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.setLang === lang)); });
-      if (remember) { try { localStorage.setItem("juggly.lang", lang); } catch (e) {} }
-    }
-    var asked = new URLSearchParams(location.search).get("lang");
-    var saved = null;
-    try { saved = localStorage.getItem("juggly.lang"); } catch (e) {}
-    set(asked || saved || "en", !!asked);
-    buttons.forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.setLang, true); }); });
-  })();
+  var titles = {
+    en: "Juggly — Privacy policy", fr: "Juggly — Politique de confidentialité", es: "Juggly — Política de privacidad",
+    it: "Juggly — Informativa sulla privacy", de: "Juggly — Datenschutzerklärung"
+  };
 </script>
+{% include langs-script.html %}
 </body>
 </html>
