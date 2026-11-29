@@ -1,3 +1,10 @@
 title: Juggly
 description: Un jeu de jonglage avec des balles de sport — A juggling game with sports balls
 lang: fr
+
+# La politique de confidentialité reprend la charte du site (index.html) au lieu du thème par défaut.
+defaults:
+  - scope:
+      path: "confidentialite.md"
+    values:
+      layout: legal
