@@ -7,35 +7,35 @@ permalink: /confidentialite/
 
 *En vigueur le 29 novembre 2026.*
 
-Juggly est un jeu de jonglage édité par Aquilos EU, représentée par César Lizurey (« nous »). Cette page explique quelles données le
-jeu utilise. En bref : **pas de compte Juggly, pas de publicité, pas de suivi**. Ta progression reste sur ton
+Juggly est un jeu de jonglage édité par Aquilos EU, représentée par César Lizurey (« nous »). Cette page explique quelles données le
+jeu utilise. En bref : **pas de compte Juggly, pas de publicité, pas de suivi**. Ta progression reste sur ton
 appareil, et dans le cloud de Google Play Jeux ou de Game Center seulement si tu choisis de t'y connecter.
 
 ## Ce qui reste sur ton appareil
 
-Le jeu enregistre **uniquement sur ton téléphone ou ta tablette** :
+Le jeu enregistre **uniquement sur ton téléphone ou ta tablette** :
 
-- ta progression : scores, records, statistiques, objectifs atteints, pièces, skins achetés et équipés ;
-- tes réglages : langue, décor.
+- ta progression : scores, records, statistiques, objectifs atteints, pièces, skins achetés et équipés ;
+- tes réglages : langue, décor.
 
 Ces informations ne nous sont jamais envoyées. Elles disparaissent quand tu désinstalles le jeu, sauf la copie
 gardée dans le cloud si tu es connecté à Google Play Jeux ou Game Center (voir ci-dessous).
 
 ## Classements et sauvegarde dans le cloud (Google Play Jeux, Game Center)
 
-Se connecter à **Google Play Jeux** (Android) ou à **Game Center** (iPhone, iPad) est **facultatif** : on peut
-jouer sans. Si tu es connecté, le jeu utilise ce service, géré par Google ou Apple, pour :
+Se connecter à **Google Play Jeux** (Android) ou à **Game Center** (iPhone, iPad) est **facultatif** : on peut
+jouer sans. Si tu es connecté, le jeu utilise ce service, géré par Google ou Apple, pour :
 
-- **les classements** : ton meilleur score dans chaque difficulté, accompagné du nombre de balles sauvées, du
+- **les classements** : ton meilleur score dans chaque difficulté, accompagné du nombre de balles sauvées, du
   meilleur combo et de la durée de la partie. Ton score apparaît dans un classement public, sous le pseudo et
-  l'avatar de ton profil Play Jeux ou Game Center, visibles par les autres joueurs ;
-- **la sauvegarde** : une copie de ta progression (la même que sur ton appareil), pour la retrouver après une
-  réinstallation ou sur un autre appareil. Elle est rangée dans ton compte Google (« Jeux enregistrés ») ou
+  l'avatar de ton profil Play Jeux ou Game Center, visibles par les autres joueurs ;
+- **la sauvegarde** : une copie de ta progression (la même que sur ton appareil), pour la retrouver après une
+  réinstallation ou sur un autre appareil. Elle est rangée dans ton compte Google (« Jeux enregistrés ») ou
   dans iCloud.
 
 Nous n'avons pas de serveur et ne recevons pas ces données. Dans la console de Google ou d'Apple, nous voyons
 seulement les classements, comme les autres joueurs (pseudo et score), et pouvons y masquer un score.
-Google et Apple traitent ces données selon leurs propres politiques :
+Google et Apple traitent ces données selon leurs propres politiques :
 [Google](https://policies.google.com/privacy), [Apple](https://www.apple.com/fr/legal/privacy/).
 
 ## Achats intégrés
@@ -46,30 +46,30 @@ définitivement. Le paiement est entièrement géré par
 moyens de paiement.
 
 Pour vérifier les achats et permettre de les restaurer, le jeu utilise le service **RevenueCat**
-(RevenueCat, Inc., États-Unis). Il reçoit seulement :
+(RevenueCat, Inc., États-Unis). Il reçoit seulement :
 
-- un identifiant anonyme créé au hasard par le jeu, qui ne permet pas de savoir qui tu es ;
-- l'historique des achats faits dans Juggly (produit, date, prix, reçu du store) ;
-- des informations techniques nécessaires au service : modèle et système de l'appareil, version du jeu,
+- un identifiant anonyme créé au hasard par le jeu, qui ne permet pas de savoir qui tu es ;
+- l'historique des achats faits dans Juggly (produit, date, prix, reçu du store) ;
+- des informations techniques nécessaires au service : modèle et système de l'appareil, version du jeu,
   pays du store, adresse IP.
 
 Ces données servent uniquement à délivrer et restaurer les achats. Elles ne sont ni vendues ni utilisées
-pour de la publicité. RevenueCat les traite pour notre compte, selon sa propre politique :
+pour de la publicité. RevenueCat les traite pour notre compte, selon sa propre politique :
 <https://www.revenuecat.com/privacy>. Les achats eux-mêmes relèvent des politiques
 d'[Apple](https://www.apple.com/fr/legal/privacy/) et de [Google](https://policies.google.com/privacy).
 
 ## Enfants et familles
 
 Juggly peut être utilisé par des enfants. Le jeu **ne demande et ne collecte aucune information
-personnelle** : pas de nom, pas d'âge, pas de contact, pas de localisation, pas de photo, pas d'identifiant
+personnelle** : pas de nom, pas d'âge, pas de contact, pas de localisation, pas de photo, pas d'identifiant
 publicitaire. Il n'y a ni publicité ni lien vers des réseaux sociaux.
 
 La connexion à Google Play Jeux ou à Game Center n'est jamais obligatoire. Elle passe par le compte Google ou
-Apple de l'enfant, que les parents gèrent avec Google Family Link ou « Temps d'écran » (qui permet notamment de
+Apple de l'enfant, que les parents gèrent avec Google Family Link ou « Temps d'écran » (qui permet notamment de
 limiter Game Center).
 
 Un achat intégré se fait toujours avec le compte Apple ou Google du titulaire. Les parents peuvent bloquer
-ou valider chaque achat avec le **contrôle parental** de l'appareil (« Demander l'autorisation » sur
+ou valider chaque achat avec le **contrôle parental** de l'appareil (« Demander l'autorisation » sur
 iPhone, Google Family Link sur Android).
 
 **Juggly s'engage à respecter les règles de Google Play pour les contenus destinés aux familles.**
@@ -79,11 +79,11 @@ iPhone, Google Family Link sur Android).
 Conformément au RGPD, tu peux demander l'accès aux données d'achat associées à ton identifiant anonyme, ou
 leur suppression, en nous écrivant. Les données stockées sur ton appareil s'effacent en désinstallant le
 jeu. Ton score et ta sauvegarde dans le cloud s'effacent depuis les réglages de Google Play Jeux (suppression
-des données d'un jeu) ou d'iCloud ; nous pouvons aussi masquer ton score dans un classement sur simple demande.
+des données d'un jeu) ou d'iCloud ; nous pouvons aussi masquer ton score dans un classement sur simple demande.
 
 ## Contact
 
-Pour toute question : **<cesar@aquilos.eu>**.
+Pour toute question : **<cesar@aquilos.eu>**.
 
 Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date.
 
