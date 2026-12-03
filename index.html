@@ -44,6 +44,9 @@
   .top { display: flex; justify-content: flex-end; padding: 14px 20px 0; }
   .store:focus-visible { outline: 3px solid var(--violet); outline-offset: 2px; }
 
+  .banner { padding-top: 14px; }
+  .banner img { display: block; width: 100%; height: auto; border-radius: 24px; border: 4px solid var(--ink);
+                box-shadow: 0 8px 0 rgba(29,27,58,.3); }
   .hero > * { min-width: 0; }
   .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 20px 0 60px; }
   .brand { display: flex; align-items: center; gap: 18px; }
@@ -130,6 +133,10 @@
 
 <div class="top">
   {% include langs.html %}
+</div>
+
+<div class="wrap banner">
+  <img lang="en" src="assets/img/en/banniere.webp" alt="Juggly — Juggle all the balls! Tennis, football, rugby, volleyball…" width="1024" height="500"><img lang="fr" src="assets/img/fr/banniere.webp" alt="Juggly — Jongle avec toutes les balles ! Tennis, foot, rugby, volley…" width="1024" height="500"><img lang="es" src="assets/img/es/banniere.webp" alt="Juggly — ¡Malabares con todas las pelotas! Tenis, fútbol, rugby, vóley…" width="1024" height="500"><img lang="it" src="assets/img/it/banniere.webp" alt="Juggly — Palleggia con tutte le palline! Tennis, calcio, rugby, pallavolo…" width="1024" height="500"><img lang="de" src="assets/img/de/banniere.webp" alt="Juggly — Jongliere mit allen Bällen! Tennis, Fußball, Rugby, Volleyball…" width="1024" height="500">
 </div>
 
 <header class="wrap hero">
