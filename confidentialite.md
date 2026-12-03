@@ -5,7 +5,7 @@ permalink: /confidentialite/
 
 # Juggly — Politique de confidentialité
 
-*En vigueur le 29 novembre 2026.*
+*En vigueur le 3 décembre 2026.*
 
 Juggly est un jeu de jonglage édité par Aquilos EU, représentée par César Lizurey (« nous »). Cette page explique quelles données le
 jeu utilise. En bref : **pas de compte Juggly, pas de publicité, pas de suivi**. Ta progression reste sur ton
@@ -15,20 +15,21 @@ appareil, et dans le cloud de Google Play Jeux ou de Game Center seulement si tu
 
 Le jeu enregistre **uniquement sur ton téléphone ou ta tablette** :
 
-- ta progression : scores, records, statistiques, objectifs atteints, pièces, skins achetés et équipés ;
+- ta progression : scores, records, statistiques, objectifs atteints, trophées gagnés, langues dans lesquelles tu as fini une partie, pièces, skins achetés et équipés ;
 - tes réglages : langue, décor.
 
 Ces informations ne nous sont jamais envoyées. Elles disparaissent quand tu désinstalles le jeu, sauf la copie
 gardée dans le cloud si tu es connecté à Google Play Jeux ou Game Center (voir ci-dessous).
 
-## Classements et sauvegarde dans le cloud (Google Play Jeux, Game Center)
+## Classements, trophées et sauvegarde dans le cloud (Google Play Jeux, Game Center)
 
 Se connecter à **Google Play Jeux** (Android) ou à **Game Center** (iPhone, iPad) est **facultatif** : on peut
 jouer sans. Si tu es connecté, le jeu utilise ce service, géré par Google ou Apple, pour :
 
-- **les classements** : ton meilleur score dans chaque difficulté, accompagné du nombre de balles sauvées, du
+- **les classements** : ton meilleur score dans chaque difficulté et chaque mode de commande (mobile ou arcade), accompagné du nombre de balles sauvées, du
   meilleur combo et de la durée de la partie. Ton score apparaît dans un classement public, sous le pseudo et
   l'avatar de ton profil Play Jeux ou Game Center, visibles par les autres joueurs ;
+- **les trophées** : les trophées que tu gagnes, qui s'affichent dans ton profil Play Jeux ou Game Center ;
 - **la sauvegarde** : une copie de ta progression (la même que sur ton appareil), pour la retrouver après une
   réinstallation ou sur un autre appareil. Elle est rangée dans ton compte Google (« Jeux enregistrés ») ou
   dans iCloud.
@@ -91,7 +92,7 @@ Si cette politique change, la nouvelle version sera publiée sur cette page avec
 
 # Juggly — Privacy policy
 
-*Effective November 29, 2026.*
+*Effective December 3, 2026.*
 
 Juggly is a juggling game published by Aquilos EU, represented by César Lizurey ("we"). This page explains what data the game uses.
 In short: **no Juggly account, no ads, no tracking**. Your progress stays on your device, and in the Google
@@ -101,20 +102,21 @@ Play Games or Game Center cloud only if you choose to sign in.
 
 The game saves **only on your phone or tablet**:
 
-- your progress: scores, records, statistics, objectives, coins, skins bought and equipped;
+- your progress: scores, records, statistics, objectives, trophies earned, languages you finished a game in, coins, skins bought and equipped;
 - your settings: language, background.
 
 This information is never sent to us. It is deleted when you uninstall the game, except for the cloud copy
 kept if you are signed in to Google Play Games or Game Center (see below).
 
-## Leaderboards and cloud save (Google Play Games, Game Center)
+## Leaderboards, achievements and cloud save (Google Play Games, Game Center)
 
 Signing in to **Google Play Games** (Android) or **Game Center** (iPhone, iPad) is **optional**: you can play
 without it. If you are signed in, the game uses this service, run by Google or Apple, for:
 
-- **leaderboards**: your best score in each difficulty, along with the number of balls saved, the best combo
+- **leaderboards**: your best score in each difficulty and control mode (mobile or arcade), along with the number of balls saved, the best combo
   and the length of the game. Your score appears on a public leaderboard, under the nickname and avatar of
   your Play Games or Game Center profile, which other players can see;
+- **achievements**: the trophies you earn, shown on your Play Games or Game Center profile;
 - **cloud save**: a copy of your progress (the same as on your device), so you can get it back after
   reinstalling or on another device. It is stored in your Google account ("Saved Games") or in iCloud.
 
@@ -174,7 +176,7 @@ If this policy changes, the new version will be published on this page with its 
 
 # Juggly — Política de privacidad
 
-*En vigor desde el 29 de noviembre de 2026.*
+*En vigor desde el 3 de diciembre de 2026.*
 
 Juggly es un juego de malabares publicado por Aquilos EU, representada por César Lizurey («nosotros»). Esta página
 explica qué datos usa el juego. En resumen: **sin cuenta de Juggly, sin publicidad, sin rastreo**. Tu progreso se
@@ -184,20 +186,21 @@ queda en tu dispositivo, y en la nube de Google Play Juegos o de Game Center sol
 
 El juego guarda datos **solo en tu teléfono o tu tableta**:
 
-- tu progreso: puntuaciones, récords, estadísticas, objetivos conseguidos, monedas, aspectos comprados y equipados;
+- tu progreso: puntuaciones, récords, estadísticas, objetivos conseguidos, logros obtenidos, idiomas en los que has terminado una partida, monedas, aspectos comprados y equipados;
 - tus ajustes: idioma, fondo.
 
 Esta información nunca se nos envía. Se borra al desinstalar el juego, salvo la copia guardada en la nube si has
 iniciado sesión en Google Play Juegos o Game Center (ver más abajo).
 
-## Clasificaciones y guardado en la nube (Google Play Juegos, Game Center)
+## Clasificaciones, logros y guardado en la nube (Google Play Juegos, Game Center)
 
 Iniciar sesión en **Google Play Juegos** (Android) o en **Game Center** (iPhone, iPad) es **opcional**: se puede
 jugar sin ello. Si has iniciado sesión, el juego usa este servicio, gestionado por Google o Apple, para:
 
-- **las clasificaciones**: tu mejor puntuación en cada dificultad, junto con el número de pelotas salvadas, el
+- **las clasificaciones**: tu mejor puntuación en cada dificultad y modo de control (móvil o arcade), junto con el número de pelotas salvadas, el
   mejor combo y la duración de la partida. Tu puntuación aparece en una clasificación pública, con el apodo y el
   avatar de tu perfil de Play Juegos o Game Center, visibles para los demás jugadores;
+- **los logros**: los logros que consigues, que aparecen en tu perfil de Play Juegos o Game Center;
 - **el guardado**: una copia de tu progreso (la misma que en tu dispositivo), para recuperarlo tras reinstalar el
   juego o en otro dispositivo. Se guarda en tu cuenta de Google («Partidas guardadas») o en iCloud.
 
@@ -258,7 +261,7 @@ Si esta política cambia, la nueva versión se publicará en esta página con su
 
 # Juggly — Informativa sulla privacy
 
-*In vigore dal 29 novembre 2026.*
+*In vigore dal 3 dicembre 2026.*
 
 Juggly è un gioco di giocoleria pubblicato da Aquilos EU, rappresentata da César Lizurey («noi»). Questa pagina
 spiega quali dati usa il gioco. In breve: **niente account Juggly, niente pubblicità, nessun tracciamento**. I tuoi
@@ -269,20 +272,21 @@ accedervi.
 
 Il gioco salva i dati **solo sul tuo telefono o tablet**:
 
-- i tuoi progressi: punteggi, record, statistiche, obiettivi raggiunti, monete, skin acquistate ed equipaggiate;
+- i tuoi progressi: punteggi, record, statistiche, obiettivi raggiunti, trofei ottenuti, lingue in cui hai finito una partita, monete, skin acquistate ed equipaggiate;
 - le tue impostazioni: lingua, sfondo.
 
 Queste informazioni non ci vengono mai inviate. Vengono cancellate quando disinstalli il gioco, tranne la copia
 conservata nel cloud se hai effettuato l'accesso a Google Play Giochi o Game Center (vedi sotto).
 
-## Classifiche e salvataggio nel cloud (Google Play Giochi, Game Center)
+## Classifiche, trofei e salvataggio nel cloud (Google Play Giochi, Game Center)
 
 Accedere a **Google Play Giochi** (Android) o a **Game Center** (iPhone, iPad) è **facoltativo**: si può giocare
 senza. Se hai effettuato l'accesso, il gioco usa questo servizio, gestito da Google o Apple, per:
 
-- **le classifiche**: il tuo miglior punteggio in ogni difficoltà, insieme al numero di palline salvate, alla
+- **le classifiche**: il tuo miglior punteggio in ogni difficoltà e modalità di comando (mobile o arcade), insieme al numero di palline salvate, alla
   combo migliore e alla durata della partita. Il tuo punteggio compare in una classifica pubblica, con il
   nickname e l'avatar del tuo profilo Play Giochi o Game Center, visibili agli altri giocatori;
+- **i trofei**: i trofei che ottieni, visibili nel tuo profilo Play Giochi o Game Center;
 - **il salvataggio**: una copia dei tuoi progressi (la stessa del tuo dispositivo), per ritrovarli dopo una
   reinstallazione o su un altro dispositivo. È conservata nel tuo account Google («Giochi salvati») o in iCloud.
 
@@ -343,7 +347,7 @@ Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagin
 
 # Juggly — Datenschutzerklärung
 
-*Gültig ab dem 29. November 2026.*
+*Gültig ab dem 3. Dezember 2026.*
 
 Juggly ist ein Jonglierspiel von Aquilos EU, vertreten durch César Lizurey („wir“). Diese Seite erklärt, welche
 Daten das Spiel verwendet. Kurz gesagt: **kein Juggly-Konto, keine Werbung, kein Tracking**. Dein Fortschritt bleibt
@@ -353,20 +357,21 @@ auf deinem Gerät, und in der Cloud von Google Play Spiele oder Game Center nur,
 
 Das Spiel speichert Daten **nur auf deinem Smartphone oder Tablet**:
 
-- deinen Fortschritt: Punktzahlen, Rekorde, Statistiken, erreichte Ziele, Münzen, gekaufte und ausgerüstete Skins;
+- deinen Fortschritt: Punktzahlen, Rekorde, Statistiken, erreichte Ziele, freigeschaltete Erfolge, Sprachen, in denen du ein Spiel beendet hast, Münzen, gekaufte und ausgerüstete Skins;
 - deine Einstellungen: Sprache, Hintergrund.
 
 Diese Informationen werden nie an uns gesendet. Sie werden gelöscht, wenn du das Spiel deinstallierst, außer der
 Kopie in der Cloud, wenn du bei Google Play Spiele oder Game Center angemeldet bist (siehe unten).
 
-## Bestenlisten und Cloud-Speicherung (Google Play Spiele, Game Center)
+## Bestenlisten, Erfolge und Cloud-Speicherung (Google Play Spiele, Game Center)
 
 Die Anmeldung bei **Google Play Spiele** (Android) oder **Game Center** (iPhone, iPad) ist **freiwillig**: Man
 kann auch ohne spielen. Wenn du angemeldet bist, nutzt das Spiel diesen Dienst von Google oder Apple für:
 
-- **die Bestenlisten**: deine beste Punktzahl in jedem Schwierigkeitsgrad, zusammen mit der Zahl der geretteten
+- **die Bestenlisten**: deine beste Punktzahl in jedem Schwierigkeitsgrad und Steuerungsmodus (Mobil oder Arcade), zusammen mit der Zahl der geretteten
   Bälle, der besten Kombo und der Spieldauer. Deine Punktzahl erscheint in einer öffentlichen Bestenliste, unter
   dem Spielernamen und dem Avatar deines Play-Spiele- oder Game-Center-Profils, die andere Spieler sehen;
+- **die Erfolge**: die Erfolge, die du freischaltest, sichtbar in deinem Play-Spiele- oder Game-Center-Profil;
 - **die Speicherung**: eine Kopie deines Fortschritts (dieselbe wie auf deinem Gerät), damit du ihn nach einer
   Neuinstallation oder auf einem anderen Gerät wiederfindest. Sie liegt in deinem Google-Konto („Gespeicherte
   Spiele“) oder in iCloud.
