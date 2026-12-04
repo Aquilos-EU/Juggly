@@ -5,12 +5,12 @@ permalink: /confidentialite/
 
 # Juggly — Politique de confidentialité
 
-*En vigueur le 3 décembre 2026.*
+*En vigueur le 4 décembre 2026.*
 
 Juggly est un jeu de jonglage édité par Aquilos EU, représentée par César Lizurey (« nous »). Cette page explique quelles données le
-jeu utilise. En bref : **pas de compte Juggly, pas de suivi, et une seule publicité, que tu choisis de regarder**
-pour poursuivre une partie perdue. Ta progression reste sur ton appareil, et dans le cloud de Google Play Jeux ou de
-Game Center seulement si tu choisis de t'y connecter.
+jeu utilise. En bref : **pas de compte Juggly, et des publicités toujours facultatives** (pour poursuivre une partie
+ou doubler tes pièces), **personnalisées seulement si tu l'acceptes**. Ta progression reste sur ton appareil, et dans
+le cloud de Google Play Jeux ou de Game Center seulement si tu choisis de t'y connecter.
 
 ## Ce qui reste sur ton appareil
 
@@ -42,7 +42,7 @@ Google et Apple traitent ces données selon leurs propres politiques :
 
 ## Achats intégrés
 
-Le jeu peut proposer d'acheter des contenus exclusifs (balles, raquettes, décors, effets, « Sans pub »), débloqués
+Le jeu peut proposer d'acheter des contenus exclusifs (balles, raquettes, décors, effets, Juggly+), débloqués
 définitivement. Le paiement est entièrement géré par
 **Apple (App Store)** ou **Google (Google Play)**. Nous ne voyons jamais ton nom, ton adresse e-mail ni tes
 moyens de paiement.
@@ -62,40 +62,58 @@ d'[Apple](https://www.apple.com/fr/legal/privacy/) et de [Google](https://polici
 
 ## Publicité
 
-Quand tu perds une partie, le jeu peut te proposer de la **poursuivre une fois** en regardant une courte vidéo
-publicitaire. C'est toujours ton choix : « Non merci » termine la partie normalement. Il n'y a pas d'autre
-publicité dans le jeu (ni bannière, ni pub imposée), et aucune pour qui a acheté « Sans pub ».
+À la fin d'une partie, le jeu peut te proposer de regarder une courte vidéo publicitaire, **toujours facultative**, pour :
 
-Ces vidéos sont fournies par **Google AdMob** (Google Ireland Limited), une régie certifiée pour les règles
-« Familles » de Google Play. Comme le jeu peut être utilisé par des enfants, toutes les demandes de publicité
-sont marquées comme **destinées à un enfant** : les publicités ne sont **pas personnalisées**, n'utilisent pas
-l'identifiant publicitaire de l'appareil (le jeu ne le lit pas), et sont limitées aux contenus tout public.
-Pour afficher la vidéo, AdMob reçoit des informations techniques : adresse IP (utilisée pour un pays
-approximatif), modèle et système de l'appareil, langue, et l'interaction avec la publicité (vue, clic),
-utilisées pour la diffuser, la mesurer et lutter contre la fraude. Google les traite selon sa propre
-politique : <https://policies.google.com/technologies/ads>.
+- **poursuivre une fois** la partie que tu viens de perdre ;
+- **doubler les pièces** gagnées pendant la partie.
 
-## Enfants et familles
+C'est toujours ton choix : « Non merci » termine la partie normalement. Il n'y a pas d'autre publicité dans le
+jeu (ni bannière, ni pub imposée). Avec **Juggly+**, tu obtiens ces récompenses sans regarder de publicité (la
+partie continue sans vidéo, les pièces sont doublées automatiquement), et le service publicitaire n'est même pas
+démarré.
 
-Juggly peut être utilisé par des enfants. Le jeu **ne demande et ne collecte aucune information
-personnelle** : pas de nom, pas d'âge, pas de contact, pas de localisation, pas de photo, pas d'identifiant
-publicitaire. Il n'y a pas de lien vers des réseaux sociaux. La seule publicité est la vidéo facultative
-décrite plus haut, non personnalisée et adaptée aux enfants.
+Ces vidéos sont fournies par **Google AdMob** (Google Ireland Limited) et limitées aux contenus adaptés aux
+adolescents (classification « T » au maximum).
 
-La connexion à Google Play Jeux ou à Game Center n'est jamais obligatoire. Elle passe par le compte Google ou
-Apple de l'enfant, que les parents gèrent avec Google Family Link ou « Temps d'écran » (qui permet notamment de
-limiter Game Center).
+**Ton consentement.** Au premier lancement, dans l'Espace économique européen, au Royaume-Uni et en Suisse, le jeu
+affiche le message de consentement de Google (une plateforme de gestion du consentement certifiée par Google), qui
+te demande si les publicités peuvent être personnalisées. Sur iPhone et iPad, Apple te demande ensuite si le jeu
+peut utiliser l'identifiant publicitaire de l'appareil (IDFA). Sans ton accord, les publicités restent **non
+personnalisées** : elles dépendent seulement du contexte (le jeu, la langue, un pays approximatif). La
+personnalisation des publicités repose sur ton consentement.
+
+**Changer d'avis.** Tu peux modifier ton choix à tout moment dans les **Réglages** du jeu, avec le lien « Choix de
+confidentialité (pubs) » (affiché quand Google le demande, notamment en Europe), ou dans les réglages de l'appareil :
+sur Android, supprimer ou réinitialiser l'identifiant publicitaire (Paramètres › Confidentialité › Annonces, ou
+Google › Annonces selon l'appareil) ; sur iPhone et iPad, Réglages › Confidentialité et sécurité › Suivi.
+
+**Données reçues par AdMob.** Pour afficher une vidéo, AdMob reçoit : l'adresse IP (utilisée pour une localisation
+approximative), le modèle et le système de l'appareil, la langue, l'identifiant publicitaire de l'appareil (quand tu
+l'autorises sur iPhone, ou quand les réglages de l'appareil le permettent sur Android) et ton interaction avec la
+publicité (vue, clic). Ces données servent à diffuser et mesurer les publicités, à les personnaliser si tu l'as
+accepté, et à lutter contre la fraude. Nous ne les recevons pas. Google les traite en tant que responsable de
+traitement, selon sa propre politique : <https://policies.google.com/technologies/ads>.
+
+## Âge minimum
+
+Juggly s'adresse aux joueurs de **13 ans et plus**. Nous ne collectons pas sciemment de données personnelles
+d'enfants de moins de 13 ans. Le jeu lui-même **ne demande aucune information personnelle** : pas de nom, pas d'âge,
+pas de contact, pas de photo. Il n'y a pas de lien vers des réseaux sociaux.
+
+La connexion à Google Play Jeux ou à Game Center n'est jamais obligatoire. Si le compte Google ou Apple est géré par
+des parents, ils peuvent la contrôler avec Google Family Link ou « Temps d'écran » (qui permet notamment de limiter
+Game Center).
 
 Un achat intégré se fait toujours avec le compte Apple ou Google du titulaire. Les parents peuvent bloquer
 ou valider chaque achat avec le **contrôle parental** de l'appareil (« Demander l'autorisation » sur
 iPhone, Google Family Link sur Android).
 
-**Juggly s'engage à respecter les règles de Google Play pour les contenus destinés aux familles.**
-
 ## Tes droits
 
 Conformément au RGPD, tu peux demander l'accès aux données d'achat associées à ton identifiant anonyme, ou
-leur suppression, en nous écrivant. Nous ne recevons aucune donnée de la publicité : pour celles traitées par
+leur suppression, en nous écrivant. Tu peux retirer à tout moment ton consentement aux publicités personnalisées,
+avec le lien « Choix de confidentialité (pubs) » des Réglages du jeu ou dans les réglages de l'appareil (voir
+« Publicité »). Nous ne recevons aucune donnée de la publicité : pour celles traitées par
 Google AdMob, voir la politique de Google ci-dessus. Les données stockées sur ton appareil s'effacent en désinstallant le
 jeu. Ton score et ta sauvegarde dans le cloud s'effacent depuis les réglages de Google Play Jeux (suppression
 des données d'un jeu) ou d'iCloud ; nous pouvons aussi masquer ton score dans un classement sur simple demande.
@@ -110,12 +128,12 @@ Si cette politique change, la nouvelle version sera publiée sur cette page avec
 
 # Juggly — Privacy policy
 
-*Effective December 3, 2026.*
+*Effective December 4, 2026.*
 
 Juggly is a juggling game published by Aquilos EU, represented by César Lizurey ("we"). This page explains what data the game uses.
-In short: **no Juggly account, no tracking, and a single ad that you choose to watch** to carry on a lost game.
-Your progress stays on your device, and in the Google Play Games or Game Center cloud only if you choose to
-sign in.
+In short: **no Juggly account, and ads that are always optional** (to continue a game or double your coins),
+**personalized only if you agree**. Your progress stays on your device, and in the Google Play Games or Game Center
+cloud only if you choose to sign in.
 
 ## What stays on your device
 
@@ -146,7 +164,7 @@ process this data under their own policies: [Google](https://policies.google.com
 
 ## In-app purchases
 
-The game may offer exclusive content for purchase (balls, paddles, backgrounds, effects, "No ads"), unlocked for good. Payment is handled entirely by **Apple (App
+The game may offer exclusive content for purchase (balls, paddles, backgrounds, effects, Juggly+), unlocked for good. Payment is handled entirely by **Apple (App
 Store)** or **Google (Google Play)**. We never see your name, email address or payment details.
 
 To verify purchases and let you restore them, the game uses **RevenueCat** (RevenueCat, Inc., USA). It only
@@ -164,39 +182,54 @@ themselves are covered by [Apple's](https://www.apple.com/legal/privacy/) and
 
 ## Advertising
 
-When you lose a game, the game may offer to **continue it once** if you watch a short video ad. It is always
-your choice: "No thanks" ends the game as usual. There are no other ads in the game (no banners, no forced
-ads), and none at all for players who bought "No ads".
+At the end of a game, the game may offer you a short video ad, **always optional**, to:
 
-These videos are provided by **Google AdMob** (Google Ireland Limited), an ad network certified for Google
-Play's Families policies. As the game may be used by children, every ad request is tagged as **directed to a
-child**: ads are **not personalized**, do not use the device's advertising identifier (the game does not
-read it), and are limited to content suitable for all ages. To show the video, AdMob receives technical
-information: IP address (used for an approximate country), device model and operating system, language, and
-your interaction with the ad (view, tap), used to deliver and measure it and to prevent fraud. Google
-processes it under its own policy: <https://policies.google.com/technologies/ads>.
+- **continue once** the game you just lost;
+- **double the coins** earned during the game.
 
-## Children and families
+It is always your choice: "No thanks" ends the game as usual. There are no other ads in the game (no banners, no
+forced ads). With **Juggly+**, you get these rewards without watching any ad (the game continues without a video,
+coins are doubled automatically), and the ad service is not even started.
 
-Juggly may be used by children. The game **does not ask for or collect any personal information**: no
-name, no age, no contact details, no location, no photos, no advertising identifier. There are no links to
-social networks. The only ad is the optional video described above, non-personalized and suitable for
-children.
+These videos are provided by **Google AdMob** (Google Ireland Limited) and are limited to content suitable for
+teens (rated "T" at most).
 
-Signing in to Google Play Games or Game Center is never required. It uses the child's Google or Apple
-account, which parents manage with Google Family Link or Screen Time (which can, among other things,
-restrict Game Center).
+**Your consent.** On first launch in the European Economic Area, the UK and Switzerland, the game shows Google's
+consent message (a Google-certified consent management platform), which asks whether ads may be personalized. On
+iPhone and iPad, Apple then asks whether the game may use the device's advertising identifier (IDFA). Without your
+consent, ads stay **non-personalized**: they only depend on context (the game, the language, an approximate
+country). Personalized ads are based on your consent.
+
+**Changing your mind.** You can change your choice at any time in the game's **Settings**, with the "Privacy
+choices (ads)" link (shown when Google requires it, notably in Europe), or in your device settings: on Android,
+delete or reset your advertising ID (Settings › Privacy › Ads, or Google › Ads depending on the device); on iPhone
+and iPad, Settings › Privacy & Security › Tracking.
+
+**Data AdMob receives.** To show a video, AdMob receives: IP address (used for an approximate location), device
+model and operating system, language, the device's advertising identifier (when you allow it on iPhone, or when
+your device settings allow it on Android) and your interaction with the ad (view, tap). This data is used to
+deliver and measure ads, to personalize them if you agreed, and to prevent fraud. We do not receive it. Google
+processes it as a controller under its own policy: <https://policies.google.com/technologies/ads>.
+
+## Children
+
+Juggly is intended for players **aged 13 and over**. We do not knowingly collect personal data from children under
+13. The game itself **does not ask for any personal information**: no name, no age, no contact details, no photos.
+There are no links to social networks.
+
+Signing in to Google Play Games or Game Center is never required. If the Google or Apple account is managed by
+parents, they can control it with Google Family Link or Screen Time (which can, among other things, restrict Game
+Center).
 
 An in-app purchase always uses the Apple or Google account holder's account. Parents can block or approve
 each purchase with the device's **parental controls** ("Ask to Buy" on iPhone, Google Family Link on
 Android).
 
-**Juggly is committed to complying with Google Play's Families policies.**
-
 ## Your rights
 
 Under the GDPR, you can ask us for access to, or deletion of, the purchase data linked to your anonymous
-identifier by writing to us. We receive no data from advertising: for the data Google AdMob processes, see
+identifier by writing to us. You can withdraw your consent to personalized ads at any time, with the "Privacy
+choices (ads)" link in the game's Settings or in your device settings (see "Advertising"). We receive no data from advertising: for the data Google AdMob processes, see
 Google's policy above. Data stored on your device is deleted by uninstalling the game. Your score and
 your cloud save can be deleted from the Google Play Games settings (delete a game's data) or from iCloud; we
 can also hide your score on a leaderboard on request.
@@ -211,12 +244,12 @@ If this policy changes, the new version will be published on this page with its 
 
 # Juggly — Política de privacidad
 
-*En vigor desde el 3 de diciembre de 2026.*
+*En vigor desde el 4 de diciembre de 2026.*
 
 Juggly es un juego de malabares publicado por Aquilos EU, representada por César Lizurey («nosotros»). Esta página
-explica qué datos usa el juego. En resumen: **sin cuenta de Juggly, sin rastreo, y un solo anuncio, que tú decides
-ver** para seguir una partida perdida. Tu progreso se queda en tu dispositivo, y en la nube de Google Play Juegos o
-de Game Center solo si decides iniciar sesión.
+explica qué datos usa el juego. En resumen: **sin cuenta de Juggly, y con anuncios siempre opcionales** (para seguir
+una partida o duplicar tus monedas), **personalizados solo si lo aceptas**. Tu progreso se queda en tu dispositivo, y
+en la nube de Google Play Juegos o de Game Center solo si decides iniciar sesión.
 
 ## Lo que se queda en tu dispositivo
 
@@ -247,7 +280,7 @@ tratan estos datos según sus propias políticas: [Google](https://policies.goog
 
 ## Compras integradas
 
-El juego puede ofrecer contenidos exclusivos de pago (pelotas, raquetas, fondos, efectos, «Sin anuncios»), desbloqueados para
+El juego puede ofrecer contenidos exclusivos de pago (pelotas, raquetas, fondos, efectos, Juggly+), desbloqueados para
 siempre. El pago lo gestiona por completo **Apple (App
 Store)** o **Google (Google Play)**. Nunca vemos tu nombre, tu correo electrónico ni tus datos de pago.
 
@@ -266,39 +299,57 @@ compras en sí se rigen por las políticas de privacidad de [Apple](https://www.
 
 ## Publicidad
 
-Cuando pierdes una partida, el juego puede proponerte **seguirla una vez** si ves un breve anuncio en vídeo.
+Al final de una partida, el juego puede proponerte ver un breve anuncio en vídeo, **siempre opcional**, para:
+
+- **seguir una vez** la partida que acabas de perder;
+- **duplicar las monedas** ganadas durante la partida.
+
 Siempre es tu elección: «No, gracias» termina la partida como siempre. No hay más publicidad en el juego (ni
-banners, ni anuncios obligatorios), y ninguna para quien ha comprado «Sin anuncios».
+banners, ni anuncios obligatorios). Con **Juggly+**, obtienes estas recompensas sin ver ningún anuncio (la partida
+sigue sin vídeo, las monedas se duplican automáticamente), y el servicio publicitario ni siquiera se inicia.
 
-Estos vídeos los proporciona **Google AdMob** (Google Ireland Limited), una red publicitaria certificada para las
-políticas de Google Play para las familias. Como el juego puede ser usado por niños, todas las solicitudes de
-anuncios se marcan como **dirigidas a un niño**: los anuncios **no son personalizados**, no usan el
-identificador publicitario del dispositivo (el juego no lo lee) y se limitan a contenidos para todos los
-públicos. Para mostrar el vídeo, AdMob recibe información técnica: dirección IP (usada para un país aproximado),
-modelo y sistema del dispositivo, idioma, y la interacción con el anuncio (visualización, toque), usadas para
-mostrarlo, medirlo y prevenir el fraude. Google la trata según su propia política:
-<https://policies.google.com/technologies/ads>.
+Estos vídeos los proporciona **Google AdMob** (Google Ireland Limited) y se limitan a contenidos adecuados para
+adolescentes (clasificación «T» como máximo).
 
-## Niños y familias
+**Tu consentimiento.** En el primer inicio, en el Espacio Económico Europeo, el Reino Unido y Suiza, el juego
+muestra el mensaje de consentimiento de Google (una plataforma de gestión del consentimiento certificada por
+Google), que te pregunta si los anuncios pueden personalizarse. En iPhone y iPad, Apple te pregunta después si el
+juego puede usar el identificador publicitario del dispositivo (IDFA). Sin tu consentimiento, los anuncios siguen
+siendo **no personalizados**: solo dependen del contexto (el juego, el idioma, un país aproximado). La
+personalización de los anuncios se basa en tu consentimiento.
 
-Juggly puede ser usado por niños. El juego **no pide ni recoge ninguna información personal**: ni nombre, ni edad,
-ni datos de contacto, ni ubicación, ni fotos, ni identificador publicitario. No hay enlaces a redes sociales. El
-único anuncio es el vídeo opcional descrito más arriba, no personalizado y adecuado para niños.
+**Cambiar de opinión.** Puedes cambiar tu elección en cualquier momento en los **Ajustes** del juego, con el enlace
+«Opciones de privacidad (anuncios)» (visible cuando Google lo exige, sobre todo en Europa), o en los ajustes del
+dispositivo: en Android, eliminar o restablecer el ID de publicidad (Ajustes › Privacidad › Anuncios, o Google ›
+Anuncios según el dispositivo); en iPhone y iPad, Ajustes › Privacidad y seguridad › Rastreo.
 
-Iniciar sesión en Google Play Juegos o Game Center nunca es obligatorio. Se hace con la cuenta de Google o de
-Apple del niño, que los padres gestionan con Google Family Link o «Tiempo de uso» (que permite, entre otras cosas,
+**Datos que recibe AdMob.** Para mostrar un vídeo, AdMob recibe: dirección IP (usada para una ubicación
+aproximada), modelo y sistema del dispositivo, idioma, el identificador publicitario del dispositivo (cuando lo
+autorizas en iPhone, o cuando los ajustes del dispositivo lo permiten en Android) y tu interacción con el anuncio
+(visualización, toque). Estos datos sirven para mostrar y medir los anuncios, personalizarlos si lo has aceptado y
+prevenir el fraude. Nosotros no los recibimos. Google los trata como responsable del tratamiento, según su propia
+política: <https://policies.google.com/technologies/ads>.
+
+## Edad mínima
+
+Juggly está pensado para jugadores **de 13 años o más**. No recogemos a sabiendas datos personales de niños menores
+de 13 años. El juego en sí **no pide ninguna información personal**: ni nombre, ni edad, ni datos de contacto, ni
+fotos. No hay enlaces a redes sociales.
+
+Iniciar sesión en Google Play Juegos o Game Center nunca es obligatorio. Si la cuenta de Google o de Apple la
+gestionan los padres, pueden controlarlo con Google Family Link o «Tiempo de uso» (que permite, entre otras cosas,
 limitar Game Center).
 
 Una compra integrada siempre se hace con la cuenta de Apple o de Google del titular. Los padres pueden bloquear o
 aprobar cada compra con el **control parental** del dispositivo («Solicitar la compra» en iPhone, Google Family Link
 en Android).
 
-**Juggly se compromete a cumplir las políticas de Google Play para las familias.**
-
 ## Tus derechos
 
 Conforme al RGPD, puedes pedirnos por escrito el acceso a los datos de compra asociados a tu identificador anónimo,
-o su supresión. No recibimos ningún dato de la publicidad: para los que trata Google AdMob, ver la política de
+o su supresión. Puedes retirar en cualquier momento tu consentimiento a los anuncios personalizados, con el enlace
+«Opciones de privacidad (anuncios)» de los Ajustes del juego o en los ajustes del dispositivo (ver «Publicidad»). No
+recibimos ningún dato de la publicidad: para los que trata Google AdMob, ver la política de
 Google más arriba. Los datos guardados en tu dispositivo se borran al desinstalar el juego. Tu puntuación y tu
 guardado en la nube se borran desde los ajustes de Google Play Juegos (eliminar los datos de un juego) o de iCloud;
 también podemos ocultar tu puntuación en una clasificación si nos lo pides.
@@ -313,12 +364,12 @@ Si esta política cambia, la nueva versión se publicará en esta página con su
 
 # Juggly — Informativa sulla privacy
 
-*In vigore dal 3 dicembre 2026.*
+*In vigore dal 4 dicembre 2026.*
 
 Juggly è un gioco di giocoleria pubblicato da Aquilos EU, rappresentata da César Lizurey («noi»). Questa pagina
-spiega quali dati usa il gioco. In breve: **niente account Juggly, nessun tracciamento, e una sola pubblicità, che
-scegli tu di guardare** per riprendere una partita persa. I tuoi progressi restano sul tuo dispositivo, e nel cloud
-di Google Play Giochi o di Game Center solo se scegli di accedervi.
+spiega quali dati usa il gioco. In breve: **niente account Juggly, e pubblicità sempre facoltative** (per riprendere
+una partita o raddoppiare le monete), **personalizzate solo se lo accetti**. I tuoi progressi restano sul tuo
+dispositivo, e nel cloud di Google Play Giochi o di Game Center solo se scegli di accedervi.
 
 ## Cosa resta sul tuo dispositivo
 
@@ -349,7 +400,7 @@ trattano questi dati secondo le proprie informative: [Google](https://policies.g
 
 ## Acquisti in-app
 
-Il gioco può proporre l'acquisto di contenuti esclusivi (palline, racchette, sfondi, effetti, «Senza pubblicità»), sbloccati per
+Il gioco può proporre l'acquisto di contenuti esclusivi (palline, racchette, sfondi, effetti, Juggly+), sbloccati per
 sempre. Il pagamento è gestito interamente da **Apple
 (App Store)** o **Google (Google Play)**. Non vediamo mai il tuo nome, il tuo indirizzo e-mail né i tuoi dati di
 pagamento.
@@ -369,39 +420,60 @@ pubblicità. RevenueCat li tratta per nostro conto, secondo la propria informati
 
 ## Pubblicità
 
-Quando perdi una partita, il gioco può proporti di **riprenderla una volta** guardando un breve video
-pubblicitario. È sempre una tua scelta: «No, grazie» termina la partita come al solito. Non ci sono altre
-pubblicità nel gioco (né banner, né pubblicità obbligatorie), e nessuna per chi ha acquistato «Senza pubblicità».
+Alla fine di una partita, il gioco può proporti di guardare un breve video pubblicitario, **sempre facoltativo**,
+per:
 
-Questi video sono forniti da **Google AdMob** (Google Ireland Limited), una rete pubblicitaria certificata per le
-norme di Google Play per le famiglie. Poiché il gioco può essere usato da bambini, tutte le richieste di
-pubblicità sono contrassegnate come **destinate a un bambino**: le pubblicità **non sono personalizzate**, non
-usano l'identificativo pubblicitario del dispositivo (il gioco non lo legge) e sono limitate a contenuti adatti
-a tutti. Per mostrare il video, AdMob riceve informazioni tecniche: indirizzo IP (usato per un paese
-approssimativo), modello e sistema del dispositivo, lingua, e l'interazione con la pubblicità (visualizzazione,
-tocco), usate per mostrarla, misurarla e prevenire le frodi. Google le tratta secondo la propria informativa:
-<https://policies.google.com/technologies/ads>.
+- **riprendere una volta** la partita che hai appena perso;
+- **raddoppiare le monete** guadagnate durante la partita.
 
-## Bambini e famiglie
+È sempre una tua scelta: «No, grazie» termina la partita come al solito. Non ci sono altre pubblicità nel gioco (né
+banner, né pubblicità obbligatorie). Con **Juggly+** ottieni queste ricompense senza guardare pubblicità (la partita
+riprende senza video, le monete vengono raddoppiate automaticamente), e il servizio pubblicitario non viene nemmeno
+avviato.
 
-Juggly può essere usato da bambini. Il gioco **non chiede né raccoglie alcuna informazione personale**: niente nome,
-età, contatti, posizione, foto o identificativo pubblicitario. Non ci sono link ai social network. L'unica
-pubblicità è il video facoltativo descritto sopra, non personalizzato e adatto ai bambini.
+Questi video sono forniti da **Google AdMob** (Google Ireland Limited) e sono limitati a contenuti adatti agli
+adolescenti (classificazione «T» al massimo).
 
-L'accesso a Google Play Giochi o a Game Center non è mai obbligatorio. Avviene con l'account Google o Apple del
-bambino, che i genitori gestiscono con Google Family Link o «Tempo di utilizzo» (che permette, tra l'altro, di
-limitare Game Center).
+**Il tuo consenso.** Al primo avvio, nello Spazio economico europeo, nel Regno Unito e in Svizzera, il gioco mostra
+il messaggio di consenso di Google (una piattaforma di gestione del consenso certificata da Google), che ti chiede
+se le pubblicità possono essere personalizzate. Su iPhone e iPad, Apple ti chiede poi se il gioco può usare
+l'identificativo pubblicitario del dispositivo (IDFA). Senza il tuo consenso, le pubblicità restano **non
+personalizzate**: dipendono solo dal contesto (il gioco, la lingua, un paese approssimativo). La personalizzazione
+delle pubblicità si basa sul tuo consenso.
+
+**Cambiare idea.** Puoi modificare la tua scelta in qualsiasi momento nelle **Impostazioni** del gioco, con il link
+«Scelte sulla privacy (pubblicità)» (visibile quando Google lo richiede, in particolare in Europa), o nelle
+impostazioni del dispositivo: su Android, eliminare o reimpostare l'ID pubblicità (Impostazioni › Privacy ›
+Annunci, o Google › Annunci a seconda del dispositivo); su iPhone e iPad, Impostazioni › Privacy e sicurezza ›
+Tracciamento.
+
+**Dati ricevuti da AdMob.** Per mostrare un video, AdMob riceve: indirizzo IP (usato per una posizione
+approssimativa), modello e sistema del dispositivo, lingua, l'identificativo pubblicitario del dispositivo (quando
+lo autorizzi su iPhone, o quando le impostazioni del dispositivo lo consentono su Android) e la tua interazione con
+la pubblicità (visualizzazione, tocco). Questi dati servono a mostrare e misurare le pubblicità, a personalizzarle
+se hai accettato, e a prevenire le frodi. Noi non li riceviamo. Google li tratta in qualità di titolare del
+trattamento, secondo la propria informativa: <https://policies.google.com/technologies/ads>.
+
+## Età minima
+
+Juggly è destinato ai giocatori **dai 13 anni in su**. Non raccogliamo consapevolmente dati personali di bambini
+sotto i 13 anni. Il gioco in sé **non chiede alcuna informazione personale**: niente nome, età, contatti o foto. Non
+ci sono link ai social network.
+
+L'accesso a Google Play Giochi o a Game Center non è mai obbligatorio. Se l'account Google o Apple è gestito dai
+genitori, possono controllarlo con Google Family Link o «Tempo di utilizzo» (che permette, tra l'altro, di limitare
+Game Center).
 
 Un acquisto in-app avviene sempre con l'account Apple o Google del titolare. I genitori possono bloccare o approvare
 ogni acquisto con il **controllo parentale** del dispositivo («Chiedi di acquistare» su iPhone, Google Family Link
 su Android).
 
-**Juggly si impegna a rispettare le norme di Google Play per i contenuti destinati alle famiglie.**
-
 ## I tuoi diritti
 
 In base al GDPR, puoi chiederci per iscritto l'accesso ai dati di acquisto associati al tuo identificativo anonimo,
-o la loro cancellazione. Non riceviamo alcun dato dalla pubblicità: per quelli trattati da Google AdMob, vedi
+o la loro cancellazione. Puoi revocare in qualsiasi momento il consenso alle pubblicità personalizzate, con il link
+«Scelte sulla privacy (pubblicità)» nelle Impostazioni del gioco o nelle impostazioni del dispositivo (vedi
+«Pubblicità»). Non riceviamo alcun dato dalla pubblicità: per quelli trattati da Google AdMob, vedi
 l'informativa di Google qui sopra. I dati salvati sul tuo dispositivo si cancellano disinstallando il gioco. Il tuo
 punteggio e il tuo salvataggio nel cloud si cancellano dalle impostazioni di Google Play Giochi (eliminazione dei
 dati di un gioco) o di iCloud; possiamo anche nascondere il tuo punteggio in una classifica su semplice richiesta.
@@ -416,12 +488,12 @@ Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagin
 
 # Juggly — Datenschutzerklärung
 
-*Gültig ab dem 3. Dezember 2026.*
+*Gültig ab dem 4. Dezember 2026.*
 
 Juggly ist ein Jonglierspiel von Aquilos EU, vertreten durch César Lizurey („wir“). Diese Seite erklärt, welche
-Daten das Spiel verwendet. Kurz gesagt: **kein Juggly-Konto, kein Tracking, und eine einzige Werbung, die du selbst
-ansehen willst**, um ein verlorenes Spiel fortzusetzen. Dein Fortschritt bleibt auf deinem Gerät, und in der Cloud
-von Google Play Spiele oder Game Center nur, wenn du dich dort anmeldest.
+Daten das Spiel verwendet. Kurz gesagt: **kein Juggly-Konto, und Werbung immer freiwillig** (um ein Spiel
+fortzusetzen oder deine Münzen zu verdoppeln), **personalisiert nur, wenn du zustimmst**. Dein Fortschritt bleibt
+auf deinem Gerät, und in der Cloud von Google Play Spiele oder Game Center nur, wenn du dich dort anmeldest.
 
 ## Was auf deinem Gerät bleibt
 
@@ -453,7 +525,7 @@ Google und Apple verarbeiten diese Daten nach ihren eigenen Datenschutzerklärun
 
 ## In-App-Käufe
 
-Das Spiel kann exklusive Inhalte zum Kauf anbieten (Bälle, Schläger, Hintergründe, Effekte, „Ohne Werbung“), die dauerhaft
+Das Spiel kann exklusive Inhalte zum Kauf anbieten (Bälle, Schläger, Hintergründe, Effekte, Juggly+), die dauerhaft
 freigeschaltet werden. Die Zahlung wird vollständig von **Apple (App
 Store)** oder **Google (Google Play)** abgewickelt. Wir sehen nie deinen Namen, deine E-Mail-Adresse oder deine
 Zahlungsdaten.
@@ -473,40 +545,59 @@ genutzt. RevenueCat verarbeitet sie in unserem Auftrag nach seiner eigenen Daten
 
 ## Werbung
 
-Wenn du ein Spiel verlierst, kann dir das Spiel anbieten, es **einmal fortzusetzen**, wenn du dir ein kurzes
-Werbevideo ansiehst. Das ist immer deine Wahl: „Nein danke“ beendet das Spiel wie gewohnt. Sonst gibt es keine
-Werbung im Spiel (keine Banner, keine erzwungene Werbung), und gar keine für alle, die „Ohne Werbung“ gekauft haben.
+Am Ende eines Spiels kann dir das Spiel ein kurzes Werbevideo anbieten, **immer freiwillig**, um:
 
-Diese Videos liefert **Google AdMob** (Google Ireland Limited), ein für die Google Play-Richtlinien für Familien
-zertifiziertes Werbenetzwerk. Da das Spiel von Kindern gespielt werden kann, wird jede Werbeanfrage als **an
-Kinder gerichtet** gekennzeichnet: Die Werbung ist **nicht personalisiert**, nutzt nicht die Werbe-ID des
-Geräts (das Spiel liest sie nicht) und ist auf Inhalte für alle Altersgruppen beschränkt. Um das Video zu
-zeigen, erhält AdMob technische Angaben: IP-Adresse (für ein ungefähres Land), Gerätemodell und Betriebssystem,
-Sprache und die Interaktion mit der Werbung (Ansicht, Tippen), um sie auszuliefern, zu messen und Betrug zu
-verhindern. Google verarbeitet sie nach seiner eigenen Datenschutzerklärung:
-<https://policies.google.com/technologies/ads>.
+- das gerade verlorene Spiel **einmal fortzusetzen**;
+- die im Spiel verdienten **Münzen zu verdoppeln**.
 
-## Kinder und Familien
+Das ist immer deine Wahl: „Nein danke“ beendet das Spiel wie gewohnt. Sonst gibt es keine Werbung im Spiel (keine
+Banner, keine erzwungene Werbung). Mit **Juggly+** bekommst du diese Belohnungen, ohne Werbung anzusehen (das Spiel
+geht ohne Video weiter, die Münzen werden automatisch verdoppelt), und der Werbedienst wird gar nicht erst
+gestartet.
 
-Juggly kann von Kindern gespielt werden. Das Spiel **fragt keine persönlichen Daten ab und erhebt keine**: keinen
-Namen, kein Alter, keine Kontaktdaten, keinen Standort, keine Fotos, keine Werbe-ID. Es gibt keine Links zu sozialen
-Netzwerken. Die einzige Werbung ist das oben beschriebene freiwillige Video, nicht personalisiert und für Kinder
-geeignet.
+Diese Videos liefert **Google AdMob** (Google Ireland Limited); sie sind auf Inhalte beschränkt, die für
+Jugendliche geeignet sind (höchstens Einstufung „T“).
 
-Die Anmeldung bei Google Play Spiele oder Game Center ist nie Pflicht. Sie läuft über das Google- oder Apple-Konto
-des Kindes, das Eltern mit Google Family Link oder „Bildschirmzeit“ verwalten (womit sich unter anderem Game Center
+**Deine Einwilligung.** Beim ersten Start zeigt das Spiel im Europäischen Wirtschaftsraum, im Vereinigten
+Königreich und in der Schweiz die Einwilligungsabfrage von Google (eine von Google zertifizierte
+Consent-Management-Plattform), die fragt, ob die Werbung personalisiert werden darf. Auf iPhone und iPad fragt
+Apple danach, ob das Spiel die Werbe-ID des Geräts (IDFA) nutzen darf. Ohne deine Einwilligung bleibt die Werbung
+**nicht personalisiert**: Sie hängt nur vom Kontext ab (dem Spiel, der Sprache, einem ungefähren Land). Die
+Personalisierung der Werbung beruht auf deiner Einwilligung.
+
+**Meinung ändern.** Du kannst deine Wahl jederzeit in den **Einstellungen** des Spiels ändern, über den Link
+„Datenschutzoptionen (Werbung)“ (angezeigt, wenn Google es verlangt, vor allem in Europa), oder in den
+Geräteeinstellungen: auf Android die Werbe-ID löschen oder zurücksetzen (Einstellungen › Datenschutz › Werbung,
+oder Google › Werbung, je nach Gerät); auf iPhone und iPad unter Einstellungen › Datenschutz & Sicherheit ›
+Tracking.
+
+**Daten, die AdMob erhält.** Um ein Video zu zeigen, erhält AdMob: IP-Adresse (für einen ungefähren Standort),
+Gerätemodell und Betriebssystem, Sprache, die Werbe-ID des Geräts (wenn du sie auf dem iPhone erlaubst oder die
+Geräteeinstellungen sie auf Android zulassen) und deine Interaktion mit der Werbung (Ansicht, Tippen). Diese Daten
+dienen dazu, Werbung auszuliefern und zu messen, sie mit deiner Einwilligung zu personalisieren und Betrug zu
+verhindern. Wir erhalten sie nicht. Google verarbeitet sie als Verantwortlicher nach seiner eigenen
+Datenschutzerklärung: <https://policies.google.com/technologies/ads>.
+
+## Mindestalter
+
+Juggly richtet sich an Spieler **ab 13 Jahren**. Wir erheben wissentlich keine personenbezogenen Daten von Kindern
+unter 13 Jahren. Das Spiel selbst **fragt keine persönlichen Daten ab**: keinen Namen, kein Alter, keine
+Kontaktdaten, keine Fotos. Es gibt keine Links zu sozialen Netzwerken.
+
+Die Anmeldung bei Google Play Spiele oder Game Center ist nie Pflicht. Wird das Google- oder Apple-Konto von Eltern
+verwaltet, können sie sie mit Google Family Link oder „Bildschirmzeit“ steuern (womit sich unter anderem Game Center
 einschränken lässt).
 
 Ein In-App-Kauf läuft immer über das Apple- oder Google-Konto des Kontoinhabers. Eltern können jeden Kauf mit der
 **Kindersicherung** des Geräts sperren oder genehmigen („Kaufanfrage“ auf dem iPhone, Google Family Link auf
 Android).
 
-**Juggly verpflichtet sich, die Google Play-Richtlinien für Familien einzuhalten.**
-
 ## Deine Rechte
 
 Nach der DSGVO kannst du schriftlich Auskunft über die Kaufdaten verlangen, die mit deiner anonymen Kennung verknüpft
-sind, oder ihre Löschung. Aus der Werbung erhalten wir keine Daten: Für die von Google AdMob verarbeiteten Daten
+sind, oder ihre Löschung. Deine Einwilligung in personalisierte Werbung kannst du jederzeit widerrufen, über den
+Link „Datenschutzoptionen (Werbung)“ in den Einstellungen des Spiels oder in den Geräteeinstellungen (siehe
+„Werbung“). Aus der Werbung erhalten wir keine Daten: Für die von Google AdMob verarbeiteten Daten
 siehe die Datenschutzerklärung von Google oben. Die Daten auf deinem Gerät werden gelöscht, wenn du das Spiel deinstallierst. Deine
 Punktzahl und deine Cloud-Speicherung lassen sich in den Einstellungen von Google Play Spiele (Daten eines Spiels
 löschen) oder in iCloud löschen; auf Anfrage blenden wir deine Punktzahl in einer Bestenliste auch aus.
