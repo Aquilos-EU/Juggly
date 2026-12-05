@@ -16,7 +16,7 @@ le cloud de Google Play Jeux ou de Game Center seulement si tu choisis de t'y co
 
 Le jeu enregistre **uniquement sur ton téléphone ou ta tablette** :
 
-- ta progression : scores, records, statistiques, objectifs atteints, trophées gagnés, langues dans lesquelles tu as fini une partie, pièces, skins achetés et équipés ;
+- ta progression : scores, records, statistiques, objectifs atteints, trophées gagnés, langues dans lesquelles tu as fini une partie, pièces, skins achetés et équipés, niveaux de la Tournée mondiale (étoiles, meilleur score) et atouts en stock ;
 - tes réglages : langue, décor.
 
 Ces informations ne nous sont jamais envoyées. Elles disparaissent quand tu désinstalles le jeu, sauf la copie
@@ -27,7 +27,7 @@ gardée dans le cloud si tu es connecté à Google Play Jeux ou Game Center (voi
 Se connecter à **Google Play Jeux** (Android) ou à **Game Center** (iPhone, iPad) est **facultatif** : on peut
 jouer sans. Si tu es connecté, le jeu utilise ce service, géré par Google ou Apple, pour :
 
-- **les classements** : ton meilleur score dans chaque difficulté et chaque mode de commande (mobile ou arcade), accompagné du nombre de balles sauvées, du
+- **les classements** : ton meilleur score dans chaque difficulté et chaque mode de commande (mobile ou arcade), ainsi que le score de chaque essai classé du défi du jour, accompagné du nombre de balles sauvées, du
   meilleur combo et de la durée de la partie. Ton score apparaît dans un classement public, sous le pseudo et
   l'avatar de ton profil Play Jeux ou Game Center, visibles par les autres joueurs ;
 - **les trophées** : les trophées que tu gagnes, qui s'affichent dans ton profil Play Jeux ou Game Center ;
@@ -139,7 +139,7 @@ cloud only if you choose to sign in.
 
 The game saves **only on your phone or tablet**:
 
-- your progress: scores, records, statistics, objectives, trophies earned, languages you finished a game in, coins, skins bought and equipped;
+- your progress: scores, records, statistics, objectives, trophies earned, languages you finished a game in, coins, skins bought and equipped, World Tour levels (stars, best score) and power-ups in stock;
 - your settings: language, background.
 
 This information is never sent to us. It is deleted when you uninstall the game, except for the cloud copy
@@ -150,7 +150,7 @@ kept if you are signed in to Google Play Games or Game Center (see below).
 Signing in to **Google Play Games** (Android) or **Game Center** (iPhone, iPad) is **optional**: you can play
 without it. If you are signed in, the game uses this service, run by Google or Apple, for:
 
-- **leaderboards**: your best score in each difficulty and control mode (mobile or arcade), along with the number of balls saved, the best combo
+- **leaderboards**: your best score in each difficulty and control mode (mobile or arcade), plus the score of each ranked daily challenge attempt, along with the number of balls saved, the best combo
   and the length of the game. Your score appears on a public leaderboard, under the nickname and avatar of
   your Play Games or Game Center profile, which other players can see;
 - **achievements**: the trophies you earn, shown on your Play Games or Game Center profile;
@@ -255,7 +255,7 @@ en la nube de Google Play Juegos o de Game Center solo si decides iniciar sesió
 
 El juego guarda datos **solo en tu teléfono o tu tableta**:
 
-- tu progreso: puntuaciones, récords, estadísticas, objetivos conseguidos, logros obtenidos, idiomas en los que has terminado una partida, monedas, aspectos comprados y equipados;
+- tu progreso: puntuaciones, récords, estadísticas, objetivos conseguidos, logros obtenidos, idiomas en los que has terminado una partida, monedas, aspectos comprados y equipados, niveles de la Gira mundial (estrellas, mejor puntuación) y ventajas en reserva;
 - tus ajustes: idioma, fondo.
 
 Esta información nunca se nos envía. Se borra al desinstalar el juego, salvo la copia guardada en la nube si has
@@ -266,7 +266,7 @@ iniciado sesión en Google Play Juegos o Game Center (ver más abajo).
 Iniciar sesión en **Google Play Juegos** (Android) o en **Game Center** (iPhone, iPad) es **opcional**: se puede
 jugar sin ello. Si has iniciado sesión, el juego usa este servicio, gestionado por Google o Apple, para:
 
-- **las clasificaciones**: tu mejor puntuación en cada dificultad y modo de control (móvil o arcade), junto con el número de pelotas salvadas, el
+- **las clasificaciones**: tu mejor puntuación en cada dificultad y modo de control (móvil o arcade), así como la puntuación de cada intento clasificado del desafío del día, junto con el número de pelotas salvadas, el
   mejor combo y la duración de la partida. Tu puntuación aparece en una clasificación pública, con el apodo y el
   avatar de tu perfil de Play Juegos o Game Center, visibles para los demás jugadores;
 - **los logros**: los logros que consigues, que aparecen en tu perfil de Play Juegos o Game Center;
@@ -375,7 +375,7 @@ dispositivo, e nel cloud di Google Play Giochi o di Game Center solo se scegli d
 
 Il gioco salva i dati **solo sul tuo telefono o tablet**:
 
-- i tuoi progressi: punteggi, record, statistiche, obiettivi raggiunti, trofei ottenuti, lingue in cui hai finito una partita, monete, skin acquistate ed equipaggiate;
+- i tuoi progressi: punteggi, record, statistiche, obiettivi raggiunti, trofei ottenuti, lingue in cui hai finito una partita, monete, skin acquistate ed equipaggiate, livelli del Tour mondiale (stelle, punteggio migliore) e assi in scorta;
 - le tue impostazioni: lingua, sfondo.
 
 Queste informazioni non ci vengono mai inviate. Vengono cancellate quando disinstalli il gioco, tranne la copia
@@ -386,7 +386,7 @@ conservata nel cloud se hai effettuato l'accesso a Google Play Giochi o Game Cen
 Accedere a **Google Play Giochi** (Android) o a **Game Center** (iPhone, iPad) è **facoltativo**: si può giocare
 senza. Se hai effettuato l'accesso, il gioco usa questo servizio, gestito da Google o Apple, per:
 
-- **le classifiche**: il tuo miglior punteggio in ogni difficoltà e modalità di comando (mobile o arcade), insieme al numero di palline salvate, alla
+- **le classifiche**: il tuo miglior punteggio in ogni difficoltà e modalità di comando (mobile o arcade), oltre al punteggio di ogni tentativo classificato della sfida del giorno, insieme al numero di palline salvate, alla
   combo migliore e alla durata della partita. Il tuo punteggio compare in una classifica pubblica, con il
   nickname e l'avatar del tuo profilo Play Giochi o Game Center, visibili agli altri giocatori;
 - **i trofei**: i trofei che ottieni, visibili nel tuo profilo Play Giochi o Game Center;
@@ -499,7 +499,7 @@ auf deinem Gerät, und in der Cloud von Google Play Spiele oder Game Center nur,
 
 Das Spiel speichert Daten **nur auf deinem Smartphone oder Tablet**:
 
-- deinen Fortschritt: Punktzahlen, Rekorde, Statistiken, erreichte Ziele, freigeschaltete Erfolge, Sprachen, in denen du ein Spiel beendet hast, Münzen, gekaufte und ausgerüstete Skins;
+- deinen Fortschritt: Punktzahlen, Rekorde, Statistiken, erreichte Ziele, freigeschaltete Erfolge, Sprachen, in denen du ein Spiel beendet hast, Münzen, gekaufte und ausgerüstete Skins, Level der Welttournee (Sterne, bestes Ergebnis) und vorrätige Trümpfe;
 - deine Einstellungen: Sprache, Hintergrund.
 
 Diese Informationen werden nie an uns gesendet. Sie werden gelöscht, wenn du das Spiel deinstallierst, außer der
@@ -510,7 +510,7 @@ Kopie in der Cloud, wenn du bei Google Play Spiele oder Game Center angemeldet b
 Die Anmeldung bei **Google Play Spiele** (Android) oder **Game Center** (iPhone, iPad) ist **freiwillig**: Man
 kann auch ohne spielen. Wenn du angemeldet bist, nutzt das Spiel diesen Dienst von Google oder Apple für:
 
-- **die Bestenlisten**: deine beste Punktzahl in jedem Schwierigkeitsgrad und Steuerungsmodus (Mobil oder Arcade), zusammen mit der Zahl der geretteten
+- **die Bestenlisten**: deine beste Punktzahl in jedem Schwierigkeitsgrad und Steuerungsmodus (Mobil oder Arcade) sowie die Punktzahl jedes gewerteten Versuchs der Tageschallenge, zusammen mit der Zahl der geretteten
   Bälle, der besten Kombo und der Spieldauer. Deine Punktzahl erscheint in einer öffentlichen Bestenliste, unter
   dem Spielernamen und dem Avatar deines Play-Spiele- oder Game-Center-Profils, die andere Spieler sehen;
 - **die Erfolge**: die Erfolge, die du freischaltest, sichtbar in deinem Play-Spiele- oder Game-Center-Profil;
