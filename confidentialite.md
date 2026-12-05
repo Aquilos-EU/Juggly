@@ -16,7 +16,7 @@ le cloud de Google Play Jeux ou de Game Center seulement si tu choisis de t'y co
 
 Le jeu enregistre **uniquement sur ton téléphone ou ta tablette** :
 
-- ta progression : scores, records, statistiques, objectifs atteints, trophées gagnés, langues dans lesquelles tu as fini une partie, pièces, skins achetés et équipés, niveaux de la Tournée mondiale (étoiles, meilleur score) et atouts en stock ;
+- ta progression : scores, records, statistiques, objectifs atteints, trophées gagnés, langues dans lesquelles tu as fini une partie, pièces, skins achetés et équipés, niveaux de la Tournée mondiale (étoiles, meilleur score), réserve de vies de la Tournée et atouts en stock ;
 - tes réglages : langue, décor.
 
 Ces informations ne nous sont jamais envoyées. Elles disparaissent quand tu désinstalles le jeu, sauf la copie
@@ -69,8 +69,8 @@ d'[Apple](https://www.apple.com/fr/legal/privacy/) et de [Google](https://polici
 
 C'est toujours ton choix : « Non merci » termine la partie normalement. Il n'y a pas d'autre publicité dans le
 jeu (ni bannière, ni pub imposée). Avec **Juggly+**, tu obtiens ces récompenses sans regarder de publicité (la
-partie continue sans vidéo, les pièces sont doublées automatiquement), et le service publicitaire n'est même pas
-démarré.
+partie continue sans vidéo, les pièces sont doublées automatiquement), et le service publicitaire n'est pas
+démarré, sauf si tu choisis de regarder une vidéo pour récupérer tout de suite une vie de la Tournée mondiale.
 
 Ces vidéos sont fournies par **Google AdMob** (Google Ireland Limited) et limitées aux contenus adaptés aux
 adolescents (classification « T » au maximum).
@@ -189,7 +189,8 @@ At the end of a game, the game may offer you a short video ad, **always optional
 
 It is always your choice: "No thanks" ends the game as usual. There are no other ads in the game (no banners, no
 forced ads). With **Juggly+**, you get these rewards without watching any ad (the game continues without a video,
-coins are doubled automatically), and the ad service is not even started.
+coins are doubled automatically), and the ad service is not started, unless you choose to watch a video to get a
+World Tour life back right away.
 
 These videos are provided by **Google AdMob** (Google Ireland Limited) and are limited to content suitable for
 teens (rated "T" at most).
@@ -306,7 +307,8 @@ Al final de una partida, el juego puede proponerte ver un breve anuncio en víde
 
 Siempre es tu elección: «No, gracias» termina la partida como siempre. No hay más publicidad en el juego (ni
 banners, ni anuncios obligatorios). Con **Juggly+**, obtienes estas recompensas sin ver ningún anuncio (la partida
-sigue sin vídeo, las monedas se duplican automáticamente), y el servicio publicitario ni siquiera se inicia.
+sigue sin vídeo, las monedas se duplican automáticamente), y el servicio publicitario no se inicia, salvo si eliges
+ver un vídeo para recuperar al momento una vida de la Gira mundial.
 
 Estos vídeos los proporciona **Google AdMob** (Google Ireland Limited) y se limitan a contenidos adecuados para
 adolescentes (clasificación «T» como máximo).
@@ -428,8 +430,8 @@ per:
 
 È sempre una tua scelta: «No, grazie» termina la partita come al solito. Non ci sono altre pubblicità nel gioco (né
 banner, né pubblicità obbligatorie). Con **Juggly+** ottieni queste ricompense senza guardare pubblicità (la partita
-riprende senza video, le monete vengono raddoppiate automaticamente), e il servizio pubblicitario non viene nemmeno
-avviato.
+riprende senza video, le monete vengono raddoppiate automaticamente), e il servizio pubblicitario non viene avviato,
+a meno che tu non scelga di guardare un video per recuperare subito una vita del Tour mondiale.
 
 Questi video sono forniti da **Google AdMob** (Google Ireland Limited) e sono limitati a contenuti adatti agli
 adolescenti (classificazione «T» al massimo).
@@ -552,8 +554,8 @@ Am Ende eines Spiels kann dir das Spiel ein kurzes Werbevideo anbieten, **immer 
 
 Das ist immer deine Wahl: „Nein danke“ beendet das Spiel wie gewohnt. Sonst gibt es keine Werbung im Spiel (keine
 Banner, keine erzwungene Werbung). Mit **Juggly+** bekommst du diese Belohnungen, ohne Werbung anzusehen (das Spiel
-geht ohne Video weiter, die Münzen werden automatisch verdoppelt), und der Werbedienst wird gar nicht erst
-gestartet.
+geht ohne Video weiter, die Münzen werden automatisch verdoppelt), und der Werbedienst wird nicht gestartet, außer
+du entscheidest dich, ein Video anzusehen, um sofort ein Leben der Welttournee zurückzubekommen.
 
 Diese Videos liefert **Google AdMob** (Google Ireland Limited); sie sind auf Inhalte beschränkt, die für
 Jugendliche geeignet sind (höchstens Einstufung „T“).
