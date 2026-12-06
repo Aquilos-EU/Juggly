@@ -117,6 +117,20 @@ Aucun nom, aucune adresse e-mail, aucun texte que tu écris. TelemetryDeck ne co
 ni publicité ni suivi entre applications. Nous ne voyons que des totaux. TelemetryDeck traite ces données pour notre
 compte, selon sa propre politique : <https://telemetrydeck.com/privacy/>.
 
+## Idées envoyées depuis le jeu
+
+Dans les **Réglages**, « Proposer une idée » te permet d'écrire ce que tu aimerais voir dans le jeu. Rien ne part
+tant que tu n'appuies pas sur « Envoyer ». Ton idée est alors **publiée sur GitHub**, dans le dépôt public de
+Juggly (<https://github.com/Aquilos-EU/Juggly/issues>), **visible de tous** : n'y mets rien de personnel. Les adresses
+e-mail et numéros de téléphone sont masqués automatiquement, et les liens refusés.
+
+Avec ton texte partent seulement la version du jeu, le système (Android ou iOS) et la langue du jeu : aucun
+identifiant, aucun nom. L'envoi passe par un relais hébergé chez **Cloudflare** (Cloudflare, Inc., États-Unis), qui
+publie l'idée sur **GitHub** (GitHub, Inc., États-Unis). Pour limiter le spam, le relais compte les envois de ton
+adresse IP, sous une forme hachée qu'il efface au bout d'un jour. Pour faire retirer une idée publiée, écris-nous
+(voir « Contact »).
+Politiques : [Cloudflare](https://www.cloudflare.com/privacypolicy/), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+
 ## Âge minimum
 
 Juggly s'adresse aux joueurs de **13 ans et plus**. Nous ne collectons pas sciemment de données personnelles
@@ -257,6 +271,19 @@ Games or Game Center account, RevenueCat or the advertising identifier. It is ha
 email address, nothing you type. TelemetryDeck does not keep the IP address and does no advertising or cross-app
 tracking. We only see totals. TelemetryDeck processes this data on our behalf under its own policy:
 <https://telemetrydeck.com/privacy/>.
+
+## Ideas sent from the game
+
+In **Settings**, “Suggest an idea” lets you write what you would like to see in the game. Nothing is sent until you
+tap “Send”. Your idea is then **published on GitHub**, in Juggly's public repository
+(<https://github.com/Aquilos-EU/Juggly/issues>), **visible to everyone**: don't include anything personal. Email
+addresses and phone numbers are masked automatically, and links are refused.
+
+Only the game version, the system (Android or iOS) and the game language are sent with your text: no identifier, no
+name. The message goes through a relay hosted by **Cloudflare** (Cloudflare, Inc., United States), which publishes the
+idea on **GitHub** (GitHub, Inc., United States). To limit spam, the relay counts the messages sent from your IP
+address, in hashed form, deleted after one day. To have a published idea removed, write to us (see “Contact”).
+Policies: [Cloudflare](https://www.cloudflare.com/privacypolicy/), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Children
 
@@ -402,6 +429,20 @@ cuenta de Google Play Juegos o Game Center, ni con RevenueCat o el identificador
 del envío. Ningún nombre, ninguna dirección de correo, ningún texto que escribas. TelemetryDeck no conserva la
 dirección IP y no hace publicidad ni seguimiento entre aplicaciones. Solo vemos totales. TelemetryDeck trata estos
 datos por cuenta nuestra, según su propia política: <https://telemetrydeck.com/privacy/>.
+
+## Ideas enviadas desde el juego
+
+En los **Ajustes**, «Proponer una idea» te permite escribir lo que te gustaría ver en el juego. No se envía nada hasta
+que pulsas «Enviar». Tu idea se **publica entonces en GitHub**, en el repositorio público de Juggly
+(<https://github.com/Aquilos-EU/Juggly/issues>), **a la vista de todos**: no pongas nada personal. Las direcciones de
+correo y los números de teléfono se ocultan automáticamente, y los enlaces se rechazan.
+
+Con tu texto solo se envían la versión del juego, el sistema (Android o iOS) y el idioma del juego: ningún
+identificador, ningún nombre. El envío pasa por un relé alojado en **Cloudflare** (Cloudflare, Inc., Estados Unidos),
+que publica la idea en **GitHub** (GitHub, Inc., Estados Unidos). Para limitar el spam, el relé cuenta los envíos de tu
+dirección IP, en forma cifrada (hash), que borra al cabo de un día. Para retirar una idea publicada, escríbenos (ver
+«Contacto»).
+Políticas: [Cloudflare](https://www.cloudflare.com/privacypolicy/), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Edad mínima
 
@@ -552,6 +593,20 @@ prima dell'invio. Nessun nome, nessun indirizzo e-mail, nessun testo che scrivi.
 l'indirizzo IP e non fa pubblicità né tracciamento tra app. Vediamo solo totali. TelemetryDeck tratta questi dati per
 nostro conto, secondo la propria informativa: <https://telemetrydeck.com/privacy/>.
 
+## Idee inviate dal gioco
+
+Nelle **Impostazioni**, «Proponi un’idea» ti permette di scrivere cosa ti piacerebbe vedere nel gioco. Non parte
+nulla finché non tocchi «Invia». La tua idea viene allora **pubblicata su GitHub**, nel repository pubblico di Juggly
+(<https://github.com/Aquilos-EU/Juggly/issues>), **visibile a tutti**: non scrivere nulla di personale. Indirizzi
+e-mail e numeri di telefono vengono nascosti automaticamente, e i link rifiutati.
+
+Con il tuo testo partono solo la versione del gioco, il sistema (Android o iOS) e la lingua del gioco: nessun
+identificativo, nessun nome. L’invio passa da un relay ospitato da **Cloudflare** (Cloudflare, Inc., Stati Uniti), che
+pubblica l’idea su **GitHub** (GitHub, Inc., Stati Uniti). Per limitare lo spam, il relay conta gli invii del tuo
+indirizzo IP, in forma cifrata (hash), cancellata dopo un giorno. Per far rimuovere un’idea pubblicata, scrivici
+(vedi «Contatti»).
+Informative: [Cloudflare](https://www.cloudflare.com/privacypolicy/), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+
 ## Età minima
 
 Juggly è destinato ai giocatori **dai 13 anni in su**. Non raccogliamo consapevolmente dati personali di bambini
@@ -700,6 +755,20 @@ Play Spiele- oder Game-Center-Konto, zu RevenueCat oder zur Werbe-ID. Sie wird v
 keine E-Mail-Adresse, kein Text, den du schreibst. TelemetryDeck speichert die IP-Adresse nicht und betreibt weder
 Werbung noch App-übergreifendes Tracking. Wir sehen nur Summen. TelemetryDeck verarbeitet diese Daten in unserem
 Auftrag nach seiner eigenen Richtlinie: <https://telemetrydeck.com/privacy/>.
+
+## Ideen aus dem Spiel
+
+In den **Einstellungen** kannst du unter „Idee vorschlagen“ aufschreiben, was du dir im Spiel wünschst. Nichts wird
+gesendet, bevor du auf „Senden“ tippst. Deine Idee wird dann **auf GitHub veröffentlicht**, im öffentlichen
+Repository von Juggly (<https://github.com/Aquilos-EU/Juggly/issues>), **für alle sichtbar**: schreib nichts
+Persönliches hinein. E-Mail-Adressen und Telefonnummern werden automatisch unkenntlich gemacht, Links abgelehnt.
+
+Mit deinem Text werden nur die Spielversion, das System (Android oder iOS) und die Spielsprache gesendet: keine
+Kennung, kein Name. Die Nachricht läuft über ein Relay bei **Cloudflare** (Cloudflare, Inc., USA), das die Idee auf
+**GitHub** (GitHub, Inc., USA) veröffentlicht. Gegen Spam zählt das Relay die Nachrichten deiner IP-Adresse, in
+gehashter Form, die nach einem Tag gelöscht wird. Um eine veröffentlichte Idee entfernen zu lassen, schreib uns
+(siehe „Kontakt“).
+Datenschutz: [Cloudflare](https://www.cloudflare.com/privacypolicy/), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Mindestalter
 
