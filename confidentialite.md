@@ -5,7 +5,7 @@ permalink: /confidentialite/
 
 # Juggly — Politique de confidentialité
 
-*En vigueur le 4 décembre 2026.*
+*En vigueur le 6 décembre 2026.*
 
 Juggly est un jeu de jonglage édité par Aquilos EU, représentée par César Lizurey (« nous »). Cette page explique quelles données le
 jeu utilise. En bref : **pas de compte Juggly, et des publicités toujours facultatives** (pour poursuivre une partie
@@ -19,7 +19,7 @@ Le jeu enregistre **uniquement sur ton téléphone ou ta tablette** :
 - ta progression : scores, records, statistiques, objectifs atteints, trophées gagnés, langues dans lesquelles tu as fini une partie, pièces, skins achetés et équipés, niveaux de la Tournée mondiale (étoiles, meilleur score), réserve de vies de la Tournée et atouts en stock ;
 - tes réglages : langue, décor.
 
-Ces informations ne nous sont jamais envoyées. Elles disparaissent quand tu désinstalles le jeu, sauf la copie
+Ces informations ne nous sont jamais envoyées (seules partent les statistiques anonymes, si tu les acceptes : voir plus bas). Elles disparaissent quand tu désinstalles le jeu, sauf la copie
 gardée dans le cloud si tu es connecté à Google Play Jeux ou Game Center (voir ci-dessous).
 
 ## Classements, trophées et sauvegarde dans le cloud (Google Play Jeux, Game Center)
@@ -27,7 +27,7 @@ gardée dans le cloud si tu es connecté à Google Play Jeux ou Game Center (voi
 Se connecter à **Google Play Jeux** (Android) ou à **Game Center** (iPhone, iPad) est **facultatif** : on peut
 jouer sans. Si tu es connecté, le jeu utilise ce service, géré par Google ou Apple, pour :
 
-- **les classements** : ton meilleur score dans chaque difficulté et chaque mode de commande (mobile ou arcade), ainsi que le score de chaque essai classé du défi du jour, accompagné du nombre de balles sauvées, du
+- **les classements** : ton meilleur score dans chaque difficulté et chaque mode de commande (mobile ou arcade), ainsi que le score de chaque essai classé du défi du jour et de chaque partie du défi de la semaine, accompagné du nombre de balles sauvées, du
   meilleur combo et de la durée de la partie. Ton score apparaît dans un classement public, sous le pseudo et
   l'avatar de ton profil Play Jeux ou Game Center, visibles par les autres joueurs ;
 - **les trophées** : les trophées que tu gagnes, qui s'affichent dans ton profil Play Jeux ou Game Center ;
@@ -94,6 +94,29 @@ publicité (vue, clic). Ces données servent à diffuser et mesurer les publicit
 accepté, et à lutter contre la fraude. Nous ne les recevons pas. Google les traite en tant que responsable de
 traitement, selon sa propre politique : <https://policies.google.com/technologies/ads>.
 
+## Statistiques anonymes (TelemetryDeck)
+
+Au premier lancement, le jeu te demande si tu acceptes d'envoyer des **statistiques anonymes** sur tes parties.
+Elles servent uniquement à rendre le jeu plus amusant : repérer les niveaux trop durs, les bonus qui plaisent, les
+malus qui agacent, les écrans que personne n'ouvre. **Sans ton accord, rien n'est envoyé.** Si tu as refusé, le jeu
+te repose la question **une seule fois**, une cinquantaine de parties plus tard. Tu peux changer d'avis à tout moment
+dans les **Réglages** du jeu (« Statistiques anonymes »).
+
+Si tu acceptes, le jeu envoie au service **TelemetryDeck** (TelemetryDeck GmbH, Allemagne) :
+
+- le déroulement de tes parties : mode, difficulté, score, durée, balles sauvées, meilleur combo, bonus et malus
+  attrapés, ce qui a mis fin à la partie, niveau et étoiles de la Tournée mondiale, atouts utilisés ;
+- ton usage du jeu : écrans ouverts, réglages changés, pubs récompensées proposées et regardées, achats dans la
+  boutique (article, pièces ou argent), trophées gagnés, et un résumé de ta progression par tranches (nombre de
+  parties, pièces, étoiles) ;
+- des informations techniques : version du jeu, système, modèle d'appareil, langue.
+
+Ces statistiques sont rattachées à un **identifiant tiré au hasard** sur ton appareil, sans lien avec ton compte
+Google Play Jeux ou Game Center, ni avec RevenueCat ou l'identifiant publicitaire. Il est haché avant l'envoi.
+Aucun nom, aucune adresse e-mail, aucun texte que tu écris. TelemetryDeck ne conserve pas l'adresse IP et ne fait
+ni publicité ni suivi entre applications. Nous ne voyons que des totaux. TelemetryDeck traite ces données pour notre
+compte, selon sa propre politique : <https://telemetrydeck.com/privacy/>.
+
 ## Âge minimum
 
 Juggly s'adresse aux joueurs de **13 ans et plus**. Nous ne collectons pas sciemment de données personnelles
@@ -118,6 +141,8 @@ Google AdMob, voir la politique de Google ci-dessus. Les données stockées sur 
 jeu. Ton score et ta sauvegarde dans le cloud s'effacent depuis les réglages de Google Play Jeux (suppression
 des données d'un jeu) ou d'iCloud ; nous pouvons aussi masquer ton score dans un classement sur simple demande.
 
+Tu peux retirer à tout moment ton accord aux statistiques anonymes dans les Réglages du jeu : plus rien n'est envoyé.
+
 ## Contact
 
 Pour toute question : **<cesar@aquilos.eu>**.
@@ -128,7 +153,7 @@ Si cette politique change, la nouvelle version sera publiée sur cette page avec
 
 # Juggly — Privacy policy
 
-*Effective December 4, 2026.*
+*Effective December 6, 2026.*
 
 Juggly is a juggling game published by Aquilos EU, represented by César Lizurey ("we"). This page explains what data the game uses.
 In short: **no Juggly account, and ads that are always optional** (to continue a game or double your coins),
@@ -142,7 +167,7 @@ The game saves **only on your phone or tablet**:
 - your progress: scores, records, statistics, objectives, trophies earned, languages you finished a game in, coins, skins bought and equipped, World Tour levels (stars, best score) and power-ups in stock;
 - your settings: language, background.
 
-This information is never sent to us. It is deleted when you uninstall the game, except for the cloud copy
+This information is never sent to us (only anonymous statistics, if you agree to them: see below). It is deleted when you uninstall the game, except for the cloud copy
 kept if you are signed in to Google Play Games or Game Center (see below).
 
 ## Leaderboards, achievements and cloud save (Google Play Games, Game Center)
@@ -150,7 +175,7 @@ kept if you are signed in to Google Play Games or Game Center (see below).
 Signing in to **Google Play Games** (Android) or **Game Center** (iPhone, iPad) is **optional**: you can play
 without it. If you are signed in, the game uses this service, run by Google or Apple, for:
 
-- **leaderboards**: your best score in each difficulty and control mode (mobile or arcade), plus the score of each ranked daily challenge attempt, along with the number of balls saved, the best combo
+- **leaderboards**: your best score in each difficulty and control mode (mobile or arcade), plus the score of each ranked daily challenge attempt and each weekly challenge game, along with the number of balls saved, the best combo
   and the length of the game. Your score appears on a public leaderboard, under the nickname and avatar of
   your Play Games or Game Center profile, which other players can see;
 - **achievements**: the trophies you earn, shown on your Play Games or Game Center profile;
@@ -212,6 +237,27 @@ your device settings allow it on Android) and your interaction with the ad (view
 deliver and measure ads, to personalize them if you agreed, and to prevent fraud. We do not receive it. Google
 processes it as a controller under its own policy: <https://policies.google.com/technologies/ads>.
 
+## Anonymous statistics (TelemetryDeck)
+
+On first launch, the game asks whether you agree to send **anonymous statistics** about your games. They are only
+used to make the game more fun: spotting levels that are too hard, bonuses people love, maluses that annoy, screens
+nobody opens. **Without your consent, nothing is sent.** If you said no, the game asks again **only once**, about
+fifty games later. You can change your mind at any time in the game's **Settings** ("Anonymous statistics").
+
+If you agree, the game sends the following to **TelemetryDeck** (TelemetryDeck GmbH, Germany):
+
+- how your games go: mode, difficulty, score, length, balls saved, best combo, bonuses and maluses caught, what
+  ended the game, World Tour level and stars, power-ups used;
+- how you use the game: screens opened, settings changed, rewarded ads offered and watched, shop purchases (item,
+  coins or money), trophies earned, and a summary of your progress in ranges (games played, coins, stars);
+- technical information: game version, operating system, device model, language.
+
+These statistics are linked to an **identifier drawn at random** on your device, unrelated to your Google Play
+Games or Game Center account, RevenueCat or the advertising identifier. It is hashed before being sent. No name, no
+email address, nothing you type. TelemetryDeck does not keep the IP address and does no advertising or cross-app
+tracking. We only see totals. TelemetryDeck processes this data on our behalf under its own policy:
+<https://telemetrydeck.com/privacy/>.
+
 ## Children
 
 Juggly is intended for players **aged 13 and over**. We do not knowingly collect personal data from children under
@@ -235,6 +281,8 @@ Google's policy above. Data stored on your device is deleted by uninstalling the
 your cloud save can be deleted from the Google Play Games settings (delete a game's data) or from iCloud; we
 can also hide your score on a leaderboard on request.
 
+You can withdraw your consent to anonymous statistics at any time in the game's Settings: nothing more is sent.
+
 ## Contact
 
 For any question: **<cesar@aquilos.eu>**.
@@ -245,7 +293,7 @@ If this policy changes, the new version will be published on this page with its 
 
 # Juggly — Política de privacidad
 
-*En vigor desde el 4 de diciembre de 2026.*
+*En vigor desde el 6 de diciembre de 2026.*
 
 Juggly es un juego de malabares publicado por Aquilos EU, representada por César Lizurey («nosotros»). Esta página
 explica qué datos usa el juego. En resumen: **sin cuenta de Juggly, y con anuncios siempre opcionales** (para seguir
@@ -259,7 +307,7 @@ El juego guarda datos **solo en tu teléfono o tu tableta**:
 - tu progreso: puntuaciones, récords, estadísticas, objetivos conseguidos, logros obtenidos, idiomas en los que has terminado una partida, monedas, aspectos comprados y equipados, niveles de la Gira mundial (estrellas, mejor puntuación) y ventajas en reserva;
 - tus ajustes: idioma, fondo.
 
-Esta información nunca se nos envía. Se borra al desinstalar el juego, salvo la copia guardada en la nube si has
+Esta información nunca se nos envía (solo las estadísticas anónimas, si las aceptas: ver más abajo). Se borra al desinstalar el juego, salvo la copia guardada en la nube si has
 iniciado sesión en Google Play Juegos o Game Center (ver más abajo).
 
 ## Clasificaciones, logros y guardado en la nube (Google Play Juegos, Game Center)
@@ -267,7 +315,7 @@ iniciado sesión en Google Play Juegos o Game Center (ver más abajo).
 Iniciar sesión en **Google Play Juegos** (Android) o en **Game Center** (iPhone, iPad) es **opcional**: se puede
 jugar sin ello. Si has iniciado sesión, el juego usa este servicio, gestionado por Google o Apple, para:
 
-- **las clasificaciones**: tu mejor puntuación en cada dificultad y modo de control (móvil o arcade), así como la puntuación de cada intento clasificado del desafío del día, junto con el número de pelotas salvadas, el
+- **las clasificaciones**: tu mejor puntuación en cada dificultad y modo de control (móvil o arcade), así como la puntuación de cada intento clasificado del desafío del día y de cada partida del desafío de la semana, junto con el número de pelotas salvadas, el
   mejor combo y la duración de la partida. Tu puntuación aparece en una clasificación pública, con el apodo y el
   avatar de tu perfil de Play Juegos o Game Center, visibles para los demás jugadores;
 - **los logros**: los logros que consigues, que aparecen en tu perfil de Play Juegos o Game Center;
@@ -332,6 +380,29 @@ autorizas en iPhone, o cuando los ajustes del dispositivo lo permiten en Android
 prevenir el fraude. Nosotros no los recibimos. Google los trata como responsable del tratamiento, según su propia
 política: <https://policies.google.com/technologies/ads>.
 
+## Estadísticas anónimas (TelemetryDeck)
+
+En el primer inicio, el juego te pregunta si aceptas enviar **estadísticas anónimas** sobre tus partidas. Solo
+sirven para hacer el juego más divertido: detectar los niveles demasiado difíciles, los bonus que gustan, los malus
+que molestan, las pantallas que nadie abre. **Sin tu consentimiento, no se envía nada.** Si dijiste que no, el
+juego vuelve a preguntártelo **una sola vez**, unas cincuenta partidas después. Puedes cambiar de opinión cuando
+quieras en los **Ajustes** del juego («Estadísticas anónimas»).
+
+Si aceptas, el juego envía al servicio **TelemetryDeck** (TelemetryDeck GmbH, Alemania):
+
+- el desarrollo de tus partidas: modo, dificultad, puntuación, duración, pelotas salvadas, mejor combo, bonus y malus
+  atrapados, lo que terminó la partida, nivel y estrellas de la Gira mundial, ventajas usadas;
+- tu uso del juego: pantallas abiertas, ajustes cambiados, anuncios con recompensa ofrecidos y vistos, compras en la
+  tienda (artículo, monedas o dinero), trofeos ganados y un resumen de tu progreso por tramos (partidas, monedas,
+  estrellas);
+- información técnica: versión del juego, sistema, modelo del dispositivo, idioma.
+
+Estas estadísticas están vinculadas a un **identificador generado al azar** en tu dispositivo, sin relación con tu
+cuenta de Google Play Juegos o Game Center, ni con RevenueCat o el identificador publicitario. Se cifra (hash) antes
+del envío. Ningún nombre, ninguna dirección de correo, ningún texto que escribas. TelemetryDeck no conserva la
+dirección IP y no hace publicidad ni seguimiento entre aplicaciones. Solo vemos totales. TelemetryDeck trata estos
+datos por cuenta nuestra, según su propia política: <https://telemetrydeck.com/privacy/>.
+
 ## Edad mínima
 
 Juggly está pensado para jugadores **de 13 años o más**. No recogemos a sabiendas datos personales de niños menores
@@ -356,6 +427,8 @@ Google más arriba. Los datos guardados en tu dispositivo se borran al desinstal
 guardado en la nube se borran desde los ajustes de Google Play Juegos (eliminar los datos de un juego) o de iCloud;
 también podemos ocultar tu puntuación en una clasificación si nos lo pides.
 
+Puedes retirar en cualquier momento tu consentimiento a las estadísticas anónimas en los Ajustes del juego: ya no se envía nada.
+
 ## Contacto
 
 Para cualquier pregunta: **<cesar@aquilos.eu>**.
@@ -366,7 +439,7 @@ Si esta política cambia, la nueva versión se publicará en esta página con su
 
 # Juggly — Informativa sulla privacy
 
-*In vigore dal 4 dicembre 2026.*
+*In vigore dal 6 dicembre 2026.*
 
 Juggly è un gioco di giocoleria pubblicato da Aquilos EU, rappresentata da César Lizurey («noi»). Questa pagina
 spiega quali dati usa il gioco. In breve: **niente account Juggly, e pubblicità sempre facoltative** (per riprendere
@@ -380,7 +453,7 @@ Il gioco salva i dati **solo sul tuo telefono o tablet**:
 - i tuoi progressi: punteggi, record, statistiche, obiettivi raggiunti, trofei ottenuti, lingue in cui hai finito una partita, monete, skin acquistate ed equipaggiate, livelli del Tour mondiale (stelle, punteggio migliore) e assi in scorta;
 - le tue impostazioni: lingua, sfondo.
 
-Queste informazioni non ci vengono mai inviate. Vengono cancellate quando disinstalli il gioco, tranne la copia
+Queste informazioni non ci vengono mai inviate (solo le statistiche anonime, se le accetti: vedi più avanti). Vengono cancellate quando disinstalli il gioco, tranne la copia
 conservata nel cloud se hai effettuato l'accesso a Google Play Giochi o Game Center (vedi sotto).
 
 ## Classifiche, trofei e salvataggio nel cloud (Google Play Giochi, Game Center)
@@ -388,7 +461,7 @@ conservata nel cloud se hai effettuato l'accesso a Google Play Giochi o Game Cen
 Accedere a **Google Play Giochi** (Android) o a **Game Center** (iPhone, iPad) è **facoltativo**: si può giocare
 senza. Se hai effettuato l'accesso, il gioco usa questo servizio, gestito da Google o Apple, per:
 
-- **le classifiche**: il tuo miglior punteggio in ogni difficoltà e modalità di comando (mobile o arcade), oltre al punteggio di ogni tentativo classificato della sfida del giorno, insieme al numero di palline salvate, alla
+- **le classifiche**: il tuo miglior punteggio in ogni difficoltà e modalità di comando (mobile o arcade), oltre al punteggio di ogni tentativo classificato della sfida del giorno e di ogni partita della sfida della settimana, insieme al numero di palline salvate, alla
   combo migliore e alla durata della partita. Il tuo punteggio compare in una classifica pubblica, con il
   nickname e l'avatar del tuo profilo Play Giochi o Game Center, visibili agli altri giocatori;
 - **i trofei**: i trofei che ottieni, visibili nel tuo profilo Play Giochi o Game Center;
@@ -456,6 +529,29 @@ la pubblicità (visualizzazione, tocco). Questi dati servono a mostrare e misura
 se hai accettato, e a prevenire le frodi. Noi non li riceviamo. Google li tratta in qualità di titolare del
 trattamento, secondo la propria informativa: <https://policies.google.com/technologies/ads>.
 
+## Statistiche anonime (TelemetryDeck)
+
+Al primo avvio, il gioco ti chiede se accetti di inviare **statistiche anonime** sulle tue partite. Servono solo a
+rendere il gioco più divertente: scoprire i livelli troppo difficili, i bonus che piacciono, i malus che
+infastidiscono, le schermate che nessuno apre. **Senza il tuo consenso, non viene inviato nulla.** Se hai rifiutato,
+il gioco te lo richiede **una sola volta**, una cinquantina di partite dopo. Puoi cambiare idea in qualsiasi momento
+nelle **Impostazioni** del gioco («Statistiche anonime»).
+
+Se accetti, il gioco invia al servizio **TelemetryDeck** (TelemetryDeck GmbH, Germania):
+
+- lo svolgimento delle partite: modalità, difficoltà, punteggio, durata, palline salvate, combo migliore, bonus e
+  malus presi, cosa ha chiuso la partita, livello e stelle del Tour mondiale, vantaggi usati;
+- il tuo uso del gioco: schermate aperte, impostazioni cambiate, pubblicità con premio proposte e guardate, acquisti
+  nel negozio (articolo, monete o denaro), trofei ottenuti e un riepilogo dei progressi per fasce (partite, monete,
+  stelle);
+- informazioni tecniche: versione del gioco, sistema, modello del dispositivo, lingua.
+
+Queste statistiche sono legate a un **identificativo estratto a caso** sul tuo dispositivo, senza legami con il tuo
+account Google Play Giochi o Game Center, con RevenueCat o con l'identificativo pubblicitario. Viene cifrato (hash)
+prima dell'invio. Nessun nome, nessun indirizzo e-mail, nessun testo che scrivi. TelemetryDeck non conserva
+l'indirizzo IP e non fa pubblicità né tracciamento tra app. Vediamo solo totali. TelemetryDeck tratta questi dati per
+nostro conto, secondo la propria informativa: <https://telemetrydeck.com/privacy/>.
+
 ## Età minima
 
 Juggly è destinato ai giocatori **dai 13 anni in su**. Non raccogliamo consapevolmente dati personali di bambini
@@ -480,6 +576,8 @@ l'informativa di Google qui sopra. I dati salvati sul tuo dispositivo si cancell
 punteggio e il tuo salvataggio nel cloud si cancellano dalle impostazioni di Google Play Giochi (eliminazione dei
 dati di un gioco) o di iCloud; possiamo anche nascondere il tuo punteggio in una classifica su semplice richiesta.
 
+Puoi ritirare in qualsiasi momento il consenso alle statistiche anonime nelle Impostazioni del gioco: non viene più inviato nulla.
+
 ## Contatti
 
 Per qualsiasi domanda: **<cesar@aquilos.eu>**.
@@ -490,7 +588,7 @@ Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagin
 
 # Juggly — Datenschutzerklärung
 
-*Gültig ab dem 4. Dezember 2026.*
+*Gültig ab dem 6. Dezember 2026.*
 
 Juggly ist ein Jonglierspiel von Aquilos EU, vertreten durch César Lizurey („wir“). Diese Seite erklärt, welche
 Daten das Spiel verwendet. Kurz gesagt: **kein Juggly-Konto, und Werbung immer freiwillig** (um ein Spiel
@@ -504,7 +602,7 @@ Das Spiel speichert Daten **nur auf deinem Smartphone oder Tablet**:
 - deinen Fortschritt: Punktzahlen, Rekorde, Statistiken, erreichte Ziele, freigeschaltete Erfolge, Sprachen, in denen du ein Spiel beendet hast, Münzen, gekaufte und ausgerüstete Skins, Level der Welttournee (Sterne, bestes Ergebnis) und vorrätige Trümpfe;
 - deine Einstellungen: Sprache, Hintergrund.
 
-Diese Informationen werden nie an uns gesendet. Sie werden gelöscht, wenn du das Spiel deinstallierst, außer der
+Diese Informationen werden nie an uns gesendet (nur die anonymen Statistiken, wenn du zustimmst: siehe unten). Sie werden gelöscht, wenn du das Spiel deinstallierst, außer der
 Kopie in der Cloud, wenn du bei Google Play Spiele oder Game Center angemeldet bist (siehe unten).
 
 ## Bestenlisten, Erfolge und Cloud-Speicherung (Google Play Spiele, Game Center)
@@ -512,7 +610,7 @@ Kopie in der Cloud, wenn du bei Google Play Spiele oder Game Center angemeldet b
 Die Anmeldung bei **Google Play Spiele** (Android) oder **Game Center** (iPhone, iPad) ist **freiwillig**: Man
 kann auch ohne spielen. Wenn du angemeldet bist, nutzt das Spiel diesen Dienst von Google oder Apple für:
 
-- **die Bestenlisten**: deine beste Punktzahl in jedem Schwierigkeitsgrad und Steuerungsmodus (Mobil oder Arcade) sowie die Punktzahl jedes gewerteten Versuchs der Tageschallenge, zusammen mit der Zahl der geretteten
+- **die Bestenlisten**: deine beste Punktzahl in jedem Schwierigkeitsgrad und Steuerungsmodus (Mobil oder Arcade) sowie die Punktzahl jedes gewerteten Versuchs der Tageschallenge und jeder Runde der Wochenchallenge, zusammen mit der Zahl der geretteten
   Bälle, der besten Kombo und der Spieldauer. Deine Punktzahl erscheint in einer öffentlichen Bestenliste, unter
   dem Spielernamen und dem Avatar deines Play-Spiele- oder Game-Center-Profils, die andere Spieler sehen;
 - **die Erfolge**: die Erfolge, die du freischaltest, sichtbar in deinem Play-Spiele- oder Game-Center-Profil;
@@ -580,6 +678,29 @@ dienen dazu, Werbung auszuliefern und zu messen, sie mit deiner Einwilligung zu 
 verhindern. Wir erhalten sie nicht. Google verarbeitet sie als Verantwortlicher nach seiner eigenen
 Datenschutzerklärung: <https://policies.google.com/technologies/ads>.
 
+## Anonyme Statistiken (TelemetryDeck)
+
+Beim ersten Start fragt dich das Spiel, ob du **anonyme Statistiken** über deine Spiele senden möchtest. Sie dienen
+nur dazu, das Spiel unterhaltsamer zu machen: zu schwere Level, beliebte Boni, nervige Mali und Bildschirme, die
+niemand öffnet, erkennen. **Ohne deine Zustimmung wird nichts gesendet.** Hast du abgelehnt, fragt das Spiel **nur
+noch einmal**, etwa fünfzig Spiele später. Du kannst deine Meinung jederzeit in den **Einstellungen** des Spiels
+ändern („Anonyme Statistiken“).
+
+Wenn du zustimmst, sendet das Spiel an den Dienst **TelemetryDeck** (TelemetryDeck GmbH, Deutschland):
+
+- den Verlauf deiner Spiele: Modus, Schwierigkeit, Punktzahl, Dauer, gerettete Bälle, beste Combo, gefangene Boni
+  und Mali, was das Spiel beendet hat, Level und Sterne der Welttournee, eingesetzte Extras;
+- deine Nutzung des Spiels: geöffnete Bildschirme, geänderte Einstellungen, angebotene und angesehene
+  Belohnungsvideos, Käufe im Shop (Artikel, Münzen oder Geld), gewonnene Trophäen und eine Zusammenfassung deines
+  Fortschritts in Stufen (Spiele, Münzen, Sterne);
+- technische Angaben: Spielversion, Betriebssystem, Gerätemodell, Sprache.
+
+Diese Statistiken hängen an einer **zufällig erzeugten Kennung** auf deinem Gerät, ohne Verbindung zu deinem Google
+Play Spiele- oder Game-Center-Konto, zu RevenueCat oder zur Werbe-ID. Sie wird vor dem Senden gehasht. Kein Name,
+keine E-Mail-Adresse, kein Text, den du schreibst. TelemetryDeck speichert die IP-Adresse nicht und betreibt weder
+Werbung noch App-übergreifendes Tracking. Wir sehen nur Summen. TelemetryDeck verarbeitet diese Daten in unserem
+Auftrag nach seiner eigenen Richtlinie: <https://telemetrydeck.com/privacy/>.
+
 ## Mindestalter
 
 Juggly richtet sich an Spieler **ab 13 Jahren**. Wir erheben wissentlich keine personenbezogenen Daten von Kindern
@@ -603,6 +724,8 @@ Link „Datenschutzoptionen (Werbung)“ in den Einstellungen des Spiels oder in
 siehe die Datenschutzerklärung von Google oben. Die Daten auf deinem Gerät werden gelöscht, wenn du das Spiel deinstallierst. Deine
 Punktzahl und deine Cloud-Speicherung lassen sich in den Einstellungen von Google Play Spiele (Daten eines Spiels
 löschen) oder in iCloud löschen; auf Anfrage blenden wir deine Punktzahl in einer Bestenliste auch aus.
+
+Du kannst deine Zustimmung zu den anonymen Statistiken jederzeit in den Einstellungen des Spiels widerrufen: Dann wird nichts mehr gesendet.
 
 ## Kontakt
 
