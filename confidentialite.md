@@ -131,6 +131,13 @@ adresse IP, sous une forme hachée qu'il efface au bout d'un jour. Pour faire re
 (voir « Contact »).
 Politiques : [Cloudflare](https://www.cloudflare.com/privacypolicy/), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
+## Heure du jeu
+
+Pour que le cadeau du jour, les missions et les défis ne se trichent pas en changeant la date du téléphone, le jeu
+demande l'heure au relais de Juggly chez **Cloudflare** (le même que pour les idées) à l'ouverture et au retour dans
+le jeu. Cette demande est **vide** : rien ne part, pas même la version du jeu, et le relais ne garde rien. Comme pour
+toute connexion, Cloudflare voit ton adresse IP. Sans réseau, le jeu se sert de l'horloge du téléphone.
+
 ## Âge minimum
 
 Juggly s'adresse aux joueurs de **13 ans et plus**. Nous ne collectons pas sciemment de données personnelles
@@ -284,6 +291,13 @@ name. The message goes through a relay hosted by **Cloudflare** (Cloudflare, Inc
 idea on **GitHub** (GitHub, Inc., United States). To limit spam, the relay counts the messages sent from your IP
 address, in hashed form, deleted after one day. To have a published idea removed, write to us (see “Contact”).
 Policies: [Cloudflare](https://www.cloudflare.com/privacypolicy/), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Game time
+
+So that the daily gift, missions and challenges can't be cheated by changing the phone's date, the game asks Juggly's
+relay at **Cloudflare** (the same one as for ideas) for the time when you open or come back to the game. This request
+is **empty**: nothing is sent, not even the game version, and the relay keeps nothing. As with any connection,
+Cloudflare sees your IP address. Without a network, the game uses the phone's clock.
 
 ## Children
 
@@ -443,6 +457,13 @@ que publica la idea en **GitHub** (GitHub, Inc., Estados Unidos). Para limitar e
 dirección IP, en forma cifrada (hash), que borra al cabo de un día. Para retirar una idea publicada, escríbenos (ver
 «Contacto»).
 Políticas: [Cloudflare](https://www.cloudflare.com/privacypolicy/), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Hora del juego
+
+Para que el regalo del día, las misiones y los desafíos no se puedan trucar cambiando la fecha del teléfono, el juego
+pide la hora al relé de Juggly en **Cloudflare** (el mismo que para las ideas) al abrir el juego y al volver a él.
+Esta petición está **vacía**: no se envía nada, ni siquiera la versión del juego, y el relé no guarda nada. Como en
+cualquier conexión, Cloudflare ve tu dirección IP. Sin red, el juego usa el reloj del teléfono.
 
 ## Edad mínima
 
@@ -607,6 +628,13 @@ indirizzo IP, in forma cifrata (hash), cancellata dopo un giorno. Per far rimuov
 (vedi «Contatti»).
 Informative: [Cloudflare](https://www.cloudflare.com/privacypolicy/), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
+## Ora del gioco
+
+Perché il regalo del giorno, le missioni e le sfide non si possano truccare cambiando la data del telefono, il gioco
+chiede l'ora al relay di Juggly su **Cloudflare** (lo stesso delle idee) quando apri il gioco o ci ritorni. Questa
+richiesta è **vuota**: non parte nulla, nemmeno la versione del gioco, e il relay non conserva nulla. Come per ogni
+connessione, Cloudflare vede il tuo indirizzo IP. Senza rete, il gioco usa l'orologio del telefono.
+
 ## Età minima
 
 Juggly è destinato ai giocatori **dai 13 anni in su**. Non raccogliamo consapevolmente dati personali di bambini
@@ -769,6 +797,14 @@ Kennung, kein Name. Die Nachricht läuft über ein Relay bei **Cloudflare** (Clo
 gehashter Form, die nach einem Tag gelöscht wird. Um eine veröffentlichte Idee entfernen zu lassen, schreib uns
 (siehe „Kontakt“).
 Datenschutz: [Cloudflare](https://www.cloudflare.com/privacypolicy/), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Spielzeit
+
+Damit sich das Tagesgeschenk, die Missionen und die Challenges nicht durch Ändern des Datums am Handy erschummeln
+lassen, fragt das Spiel beim Öffnen und bei der Rückkehr ins Spiel die Uhrzeit beim Juggly-Relay bei **Cloudflare**
+ab (demselben wie für die Ideen). Diese Anfrage ist **leer**: Es wird nichts gesendet, nicht einmal die Spielversion,
+und das Relay speichert nichts. Wie bei jeder Verbindung sieht Cloudflare deine IP-Adresse. Ohne Netz nutzt das Spiel
+die Uhr des Handys.
 
 ## Mindestalter
 
