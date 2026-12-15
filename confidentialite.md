@@ -5,7 +5,7 @@ permalink: /confidentialite/
 
 # Juggly — Politique de confidentialité
 
-*En vigueur le 6 décembre 2026.*
+*En vigueur le 15 décembre 2026.*
 
 Juggly est un jeu de jonglage édité par Aquilos EU, représentée par César Lizurey (« nous »). Cette page explique quelles données le
 jeu utilise. En bref : **pas de compte Juggly, et des publicités toujours facultatives** (pour poursuivre une partie
@@ -138,6 +138,14 @@ demande l'heure au relais de Juggly chez **Cloudflare** (le même que pour les i
 le jeu. Cette demande est **vide** : rien ne part, pas même la version du jeu, et le relais ne garde rien. Comme pour
 toute connexion, Cloudflare voit ton adresse IP. Sans réseau, le jeu se sert de l'horloge du téléphone.
 
+## Animations téléchargées
+
+Pour rester légère, l'application ne contient pas toutes ses animations : celles de la plupart des boss et des
+compagnons se téléchargent après l'installation (environ 50 Mo, en Wi-Fi comme en données mobiles) depuis notre
+hébergement chez **Cloudflare**, puis restent sur ton appareil. Cette demande ne contient que le nom du fichier :
+aucun identifiant, rien sur toi ni sur ta partie. Comme pour toute connexion, Cloudflare voit ton adresse IP. Sans
+réseau, le jeu se joue avec des images fixes.
+
 ## Âge minimum
 
 Juggly s'adresse aux joueurs de **13 ans et plus**. Nous ne collectons pas sciemment de données personnelles
@@ -174,7 +182,7 @@ Si cette politique change, la nouvelle version sera publiée sur cette page avec
 
 # Juggly — Privacy policy
 
-*Effective December 6, 2026.*
+*Effective December 15, 2026.*
 
 Juggly is a juggling game published by Aquilos EU, represented by César Lizurey ("we"). This page explains what data the game uses.
 In short: **no Juggly account, and ads that are always optional** (to continue a game or double your coins),
@@ -299,6 +307,13 @@ relay at **Cloudflare** (the same one as for ideas) for the time when you open o
 is **empty**: nothing is sent, not even the game version, and the relay keeps nothing. As with any connection,
 Cloudflare sees your IP address. Without a network, the game uses the phone's clock.
 
+## Downloaded animations
+
+To stay light, the app does not include all its animations: those of most bosses and companions are downloaded after
+installation (about 50 MB, over Wi-Fi or mobile data) from our hosting at **Cloudflare**, then stay on your device. The
+request only contains the file name: no identifier, nothing about you or your game. As with any connection, Cloudflare
+sees your IP address. Without a network, the game is played with still images.
+
 ## Children
 
 Juggly is intended for players **aged 13 and over**. We do not knowingly collect personal data from children under
@@ -334,7 +349,7 @@ If this policy changes, the new version will be published on this page with its 
 
 # Juggly — Política de privacidad
 
-*En vigor desde el 6 de diciembre de 2026.*
+*En vigor desde el 15 de diciembre de 2026.*
 
 Juggly es un juego de malabares publicado por Aquilos EU, representada por César Lizurey («nosotros»). Esta página
 explica qué datos usa el juego. En resumen: **sin cuenta de Juggly, y con anuncios siempre opcionales** (para seguir
@@ -465,6 +480,13 @@ pide la hora al relé de Juggly en **Cloudflare** (el mismo que para las ideas) 
 Esta petición está **vacía**: no se envía nada, ni siquiera la versión del juego, y el relé no guarda nada. Como en
 cualquier conexión, Cloudflare ve tu dirección IP. Sin red, el juego usa el reloj del teléfono.
 
+## Animaciones descargadas
+
+Para ser más ligera, la aplicación no incluye todas sus animaciones: las de la mayoría de los jefes y compañeros se
+descargan después de la instalación (unos 50 MB, por wifi o datos móviles) desde nuestro alojamiento en **Cloudflare** y
+se quedan en tu dispositivo. La petición solo contiene el nombre del archivo: ningún identificador, nada sobre ti ni
+sobre tu partida. Como en cualquier conexión, Cloudflare ve tu dirección IP. Sin red, se juega con imágenes fijas.
+
 ## Edad mínima
 
 Juggly está pensado para jugadores **de 13 años o más**. No recogemos a sabiendas datos personales de niños menores
@@ -501,7 +523,7 @@ Si esta política cambia, la nueva versión se publicará en esta página con su
 
 # Juggly — Informativa sulla privacy
 
-*In vigore dal 6 dicembre 2026.*
+*In vigore dal 15 dicembre 2026.*
 
 Juggly è un gioco di giocoleria pubblicato da Aquilos EU, rappresentata da César Lizurey («noi»). Questa pagina
 spiega quali dati usa il gioco. In breve: **niente account Juggly, e pubblicità sempre facoltative** (per riprendere
@@ -635,6 +657,13 @@ chiede l'ora al relay di Juggly su **Cloudflare** (lo stesso delle idee) quando 
 richiesta è **vuota**: non parte nulla, nemmeno la versione del gioco, e il relay non conserva nulla. Come per ogni
 connessione, Cloudflare vede il tuo indirizzo IP. Senza rete, il gioco usa l'orologio del telefono.
 
+## Animazioni scaricate
+
+Per restare leggera, l'app non contiene tutte le sue animazioni: quelle della maggior parte dei boss e dei compagni si
+scaricano dopo l'installazione (circa 50 MB, con Wi-Fi o dati mobili) dal nostro spazio su **Cloudflare**, poi restano
+sul tuo dispositivo. La richiesta contiene solo il nome del file: nessun identificatore, nulla su di te o sulla tua
+partita. Come per ogni connessione, Cloudflare vede il tuo indirizzo IP. Senza rete, si gioca con immagini fisse.
+
 ## Età minima
 
 Juggly è destinato ai giocatori **dai 13 anni in su**. Non raccogliamo consapevolmente dati personali di bambini
@@ -671,7 +700,7 @@ Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagin
 
 # Juggly — Datenschutzerklärung
 
-*Gültig ab dem 6. Dezember 2026.*
+*Gültig ab dem 15. Dezember 2026.*
 
 Juggly ist ein Jonglierspiel von Aquilos EU, vertreten durch César Lizurey („wir“). Diese Seite erklärt, welche
 Daten das Spiel verwendet. Kurz gesagt: **kein Juggly-Konto, und Werbung immer freiwillig** (um ein Spiel
@@ -805,6 +834,13 @@ lassen, fragt das Spiel beim Öffnen und bei der Rückkehr ins Spiel die Uhrzeit
 ab (demselben wie für die Ideen). Diese Anfrage ist **leer**: Es wird nichts gesendet, nicht einmal die Spielversion,
 und das Relay speichert nichts. Wie bei jeder Verbindung sieht Cloudflare deine IP-Adresse. Ohne Netz nutzt das Spiel
 die Uhr des Handys.
+
+## Heruntergeladene Animationen
+
+Damit die App klein bleibt, enthält sie nicht alle Animationen: Die der meisten Bosse und Begleiter werden nach der
+Installation (etwa 50 MB, über WLAN oder mobile Daten) von unserem Speicher bei **Cloudflare** heruntergeladen und
+bleiben dann auf deinem Gerät. Die Anfrage enthält nur den Dateinamen: keine Kennung, nichts über dich oder dein Spiel.
+Wie bei jeder Verbindung sieht Cloudflare deine IP-Adresse. Ohne Netz wird mit festen Bildern gespielt.
 
 ## Mindestalter
 
