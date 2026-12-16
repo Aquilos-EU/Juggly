@@ -5,7 +5,7 @@ permalink: /confidentialite/
 
 # Juggly — Politique de confidentialité
 
-*En vigueur le 15 décembre 2026.*
+*En vigueur le 16 décembre 2026.*
 
 Juggly est un jeu de jonglage édité par Aquilos EU, représentée par César Lizurey (« nous »). Cette page explique quelles données le
 jeu utilise. En bref : **pas de compte Juggly, et des publicités toujours facultatives** (pour poursuivre une partie
@@ -138,13 +138,13 @@ demande l'heure au relais de Juggly chez **Cloudflare** (le même que pour les i
 le jeu. Cette demande est **vide** : rien ne part, pas même la version du jeu, et le relais ne garde rien. Comme pour
 toute connexion, Cloudflare voit ton adresse IP. Sans réseau, le jeu se sert de l'horloge du téléphone.
 
-## Animations téléchargées
+## Animations et musiques téléchargées
 
-Pour rester légère, l'application ne contient pas toutes ses animations : celles de la plupart des boss et des
-compagnons se téléchargent après l'installation (environ 50 Mo, en Wi-Fi comme en données mobiles) depuis notre
-hébergement chez **Cloudflare**, puis restent sur ton appareil. Cette demande ne contient que le nom du fichier :
-aucun identifiant, rien sur toi ni sur ta partie. Comme pour toute connexion, Cloudflare voit ton adresse IP. Sans
-réseau, le jeu se joue avec des images fixes.
+Pour rester légère, l'application ne contient pas toutes ses animations ni toutes ses musiques : une grande partie se
+télécharge après l'installation (environ 60 Mo, en Wi-Fi comme en données mobiles) depuis notre hébergement chez
+**Cloudflare**, puis reste sur ton appareil. Cette demande ne contient que le nom du fichier : aucun identifiant, rien
+sur toi ni sur ta partie. Comme pour toute connexion, Cloudflare voit ton adresse IP. Sans réseau, le jeu se joue avec
+des images fixes, et certains mondes sont sans musique.
 
 ## Âge minimum
 
