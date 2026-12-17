@@ -141,7 +141,7 @@ toute connexion, Cloudflare voit ton adresse IP. Sans réseau, le jeu se sert de
 ## Animations et musiques téléchargées
 
 Pour rester légère, l'application ne contient pas toutes ses animations ni toutes ses musiques : une grande partie se
-télécharge après l'installation (environ 105 Mo, en Wi-Fi comme en données mobiles) depuis notre hébergement chez
+télécharge après l'installation (environ 120 Mo, en Wi-Fi comme en données mobiles) depuis notre hébergement chez
 **Cloudflare**, puis reste sur ton appareil. Cette demande ne contient que le nom du fichier : aucun identifiant, rien
 sur toi ni sur ta partie. Comme pour toute connexion, Cloudflare voit ton adresse IP. Sans réseau, le jeu se joue avec
 des images fixes, et certains mondes sont sans musique.
