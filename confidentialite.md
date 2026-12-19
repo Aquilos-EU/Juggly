@@ -105,7 +105,7 @@ dans les **Réglages** du jeu (« Statistiques anonymes »).
 Si tu acceptes, le jeu envoie au service **TelemetryDeck** (TelemetryDeck GmbH, Allemagne) :
 
 - le déroulement de tes parties : mode, difficulté, score, durée, balles sauvées, meilleur combo, bonus et malus
-  attrapés, ce qui a mis fin à la partie, niveau et étoiles de la Tournée mondiale, atouts utilisés ;
+  attrapés, ce qui a mis fin à la partie, niveau et étoiles de la Tournée mondiale, vies perdues, avancée vers le but du niveau, atouts offerts et utilisés ;
 - ton usage du jeu : écrans ouverts, réglages changés, pubs récompensées proposées et regardées, achats dans la
   boutique (article, pièces ou argent), trophées gagnés, et un résumé de ta progression par tranches (nombre de
   parties, pièces, étoiles) ;
@@ -276,7 +276,7 @@ fifty games later. You can change your mind at any time in the game's **Settings
 If you agree, the game sends the following to **TelemetryDeck** (TelemetryDeck GmbH, Germany):
 
 - how your games go: mode, difficulty, score, length, balls saved, best combo, bonuses and maluses caught, what
-  ended the game, World Tour level and stars, power-ups used;
+  ended the game, World Tour level and stars, lives lost, progress towards the level's goal, power-ups granted and used;
 - how you use the game: screens opened, settings changed, rewarded ads offered and watched, shop purchases (item,
   coins or money), trophies earned, and a summary of your progress in ranges (games played, coins, stars);
 - technical information: game version, operating system, device model, language.
@@ -447,7 +447,7 @@ quieras en los **Ajustes** del juego («Estadísticas anónimas»).
 Si aceptas, el juego envía al servicio **TelemetryDeck** (TelemetryDeck GmbH, Alemania):
 
 - el desarrollo de tus partidas: modo, dificultad, puntuación, duración, pelotas salvadas, mejor combo, bonus y malus
-  atrapados, lo que terminó la partida, nivel y estrellas de la Gira mundial, ventajas usadas;
+  atrapados, lo que terminó la partida, nivel y estrellas de la Gira mundial, vidas perdidas, avance hacia el objetivo del nivel, ventajas regaladas y usadas;
 - tu uso del juego: pantallas abiertas, ajustes cambiados, anuncios con recompensa ofrecidos y vistos, compras en la
   tienda (artículo, monedas o dinero), trofeos ganados y un resumen de tu progreso por tramos (partidas, monedas,
   estrellas);
@@ -624,7 +624,7 @@ nelle **Impostazioni** del gioco («Statistiche anonime»).
 Se accetti, il gioco invia al servizio **TelemetryDeck** (TelemetryDeck GmbH, Germania):
 
 - lo svolgimento delle partite: modalità, difficoltà, punteggio, durata, palline salvate, combo migliore, bonus e
-  malus presi, cosa ha chiuso la partita, livello e stelle del Tour mondiale, vantaggi usati;
+  malus presi, cosa ha chiuso la partita, livello e stelle del Tour mondiale, vite perse, avanzamento verso l'obiettivo del livello, vantaggi regalati e usati;
 - il tuo uso del gioco: schermate aperte, impostazioni cambiate, pubblicità con premio proposte e guardate, acquisti
   nel negozio (articolo, monete o denaro), trofei ottenuti e un riepilogo dei progressi per fasce (partite, monete,
   stelle);
@@ -801,7 +801,7 @@ noch einmal**, etwa fünfzig Spiele später. Du kannst deine Meinung jederzeit i
 Wenn du zustimmst, sendet das Spiel an den Dienst **TelemetryDeck** (TelemetryDeck GmbH, Deutschland):
 
 - den Verlauf deiner Spiele: Modus, Schwierigkeit, Punktzahl, Dauer, gerettete Bälle, beste Combo, gefangene Boni
-  und Mali, was das Spiel beendet hat, Level und Sterne der Welttournee, eingesetzte Extras;
+  und Mali, was das Spiel beendet hat, Level und Sterne der Welttournee, verlorene Leben, Fortschritt zum Ziel des Levels, geschenkte und eingesetzte Extras;
 - deine Nutzung des Spiels: geöffnete Bildschirme, geänderte Einstellungen, angebotene und angesehene
   Belohnungsvideos, Käufe im Shop (Artikel, Münzen oder Geld), gewonnene Trophäen und eine Zusammenfassung deines
   Fortschritts in Stufen (Spiele, Münzen, Sterne);
