@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- Lien des tableaux partagés depuis le jeu (jour de Holi) : envoie vers le store du téléphone, sans traceur ni
+     paramètre. Tant que Juggly n'est pas en production, les deux liens restent vides et la page montre « Bientôt ». -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juggly — Télécharger / Download</title>
+<meta name="description" content="Download Juggly, the juggling game with sports balls.">
+<link rel="icon" href="/favicon.png">
+<meta property="og:title" content="Juggly">
+<meta property="og:description" content="A juggling game with sports balls.">
+<meta property="og:image" content="https://jugg.ly/assets/img/banniere.jpg">
+<script>
+  // À remplir à la mise en production (la page envoie alors directement vers le bon store).
+  var STORES = { android: null, ios: null };
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var url = /Android/.test(ua) ? STORES.android : ios ? STORES.ios : null;
+    if (url) location.replace(url);
+  })();
+</script>
+<style>
+  @font-face { font-family: "Luckiest Guy"; src: url(/assets/fonts/LuckiestGuy-Regular.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Fredoka"; src: url(/assets/fonts/Fredoka.ttf) format("truetype"); font-weight: 300 700; font-display: swap; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; color: #1D1B3A;
+    font: 400 18px/1.5 "Fredoka", system-ui, sans-serif; background: linear-gradient(#6CCBFF, #D5F3FF); text-align: center; }
+  .card { background: #fff; border: 3px solid #1D1B3A; border-radius: 24px; box-shadow: 0 6px 0 #1D1B3A; padding: 28px 24px; margin: 20px; max-width: 460px; }
+  img { width: 96px; height: 96px; border-radius: 22px; border: 3px solid #1D1B3A; }
+  h1 { font: 400 46px/1 "Luckiest Guy", sans-serif; color: #FFD23F; -webkit-text-stroke: 2px #1D1B3A; text-shadow: 0 4px 0 #1D1B3A; margin: 14px 0 6px; }
+  .stores { display: flex; flex-direction: column; gap: 12px; margin: 18px 0 8px; }
+  .store { display: block; padding: 12px 18px; border-radius: 14px; background: #1D1B3A; color: #fff; text-decoration: none; font-weight: 600; }
+  .store.soon { background: rgba(29,27,58,.6); }
+  a.home { color: #1D1B3A; }
+</style>
+</head>
+<body>
+<main class="card">
+  <img src="/assets/img/icone-256.png" alt="">
+  <h1>Juggly</h1>
+  <p id="pitch">Le jeu de jonglage avec des balles de sport.</p>
+  <div class="stores">
+    <a class="store soon" id="android">Google Play</a>
+    <a class="store soon" id="ios">App Store</a>
+  </div>
+  <p><a class="home" href="/" id="home">jugg.ly</a></p>
+</main>
+<script>
+  var t = {
+    fr: ["Le jeu de jonglage avec des balles de sport.", "Bientôt sur"],
+    en: ["The juggling game with sports balls.", "Coming soon on"],
+    es: ["El juego de malabares con pelotas deportivas.", "Muy pronto en"],
+    it: ["Il gioco di palleggi con le palline sportive.", "Presto su"],
+    de: ["Das Jonglierspiel mit Sportbällen.", "Bald bei"]
+  }[(navigator.language || "en").slice(0, 2)] || null;
+  if (!t) t = ["The juggling game with sports balls.", "Coming soon on"];
+  document.getElementById("pitch").textContent = t[0];
+  ["android", "ios"].forEach(function (k) {
+    var a = document.getElementById(k), name = a.textContent;
+    if (STORES[k]) { a.href = STORES[k]; a.className = "store"; }
+    else a.textContent = t[1] + " " + name;
+  });
+</script>
+</body>
+</html>

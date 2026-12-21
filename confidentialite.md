@@ -5,7 +5,7 @@ permalink: /confidentialite/
 
 # Juggly — Politique de confidentialité
 
-*En vigueur le 16 décembre 2026.*
+*En vigueur le 21 décembre 2026.*
 
 Juggly est un jeu de jonglage édité par Aquilos EU, représentée par César Lizurey (« nous »). Cette page explique quelles données le
 jeu utilise. En bref : **pas de compte Juggly, et des publicités toujours facultatives** (pour poursuivre une partie
@@ -146,6 +146,14 @@ télécharge après l'installation (environ 120 Mo, en Wi-Fi comme en données m
 sur toi ni sur ta partie. Comme pour toute connexion, Cloudflare voit ton adresse IP. Sans réseau, le jeu se joue avec
 des images fixes, et certains mondes sont sans musique.
 
+## Partager un tableau
+
+Le jour de Holi, la carte de fin peut montrer le tableau peint pendant la partie. Si tu touches « Partager », le jeu
+crée une image (le tableau, ton score, l'adresse jugg.ly) et ouvre la feuille de partage de ton téléphone : c'est toi
+qui choisis l'application et les personnes. **Le jeu n'envoie rien lui-même** et ne sait pas où l'image est partagée. Le
+lien jugg.ly/telecharger qui l'accompagne mène seulement à la page du jeu sur l'App Store ou Google Play, sans
+traceur.
+
 ## Âge minimum
 
 Juggly s'adresse aux joueurs de **13 ans et plus**. Nous ne collectons pas sciemment de données personnelles
@@ -182,7 +190,7 @@ Si cette politique change, la nouvelle version sera publiée sur cette page avec
 
 # Juggly — Privacy policy
 
-*Effective December 15, 2026.*
+*Effective December 21, 2026.*
 
 Juggly is a juggling game published by Aquilos EU, represented by César Lizurey ("we"). This page explains what data the game uses.
 In short: **no Juggly account, and ads that are always optional** (to continue a game or double your coins),
@@ -314,6 +322,13 @@ installation (about 50 MB, over Wi-Fi or mobile data) from our hosting at **Clou
 request only contains the file name: no identifier, nothing about you or your game. As with any connection, Cloudflare
 sees your IP address. Without a network, the game is played with still images.
 
+## Sharing a painting
+
+On Holi, the end-of-game card can show the painting made during the game. If you tap "Share", the game creates an
+image (the painting, your score, the jugg.ly address) and opens your phone's share sheet: you choose the app and the
+people. **The game sends nothing itself** and doesn't know where the image is shared. The jugg.ly/telecharger link
+that comes with it only leads to the game's page on the App Store or Google Play, with no tracker.
+
 ## Children
 
 Juggly is intended for players **aged 13 and over**. We do not knowingly collect personal data from children under
@@ -349,7 +364,7 @@ If this policy changes, the new version will be published on this page with its 
 
 # Juggly — Política de privacidad
 
-*En vigor desde el 15 de diciembre de 2026.*
+*En vigor desde el 21 de diciembre de 2026.*
 
 Juggly es un juego de malabares publicado por Aquilos EU, representada por César Lizurey («nosotros»). Esta página
 explica qué datos usa el juego. En resumen: **sin cuenta de Juggly, y con anuncios siempre opcionales** (para seguir
@@ -487,6 +502,14 @@ descargan después de la instalación (unos 50 MB, por wifi o datos móviles) de
 se quedan en tu dispositivo. La petición solo contiene el nombre del archivo: ningún identificador, nada sobre ti ni
 sobre tu partida. Como en cualquier conexión, Cloudflare ve tu dirección IP. Sin red, se juega con imágenes fijas.
 
+## Compartir un cuadro
+
+El día de Holi, la tarjeta de fin de partida puede mostrar el cuadro pintado durante la partida. Si tocas «Compartir»,
+el juego crea una imagen (el cuadro, tu puntuación, la dirección jugg.ly) y abre el menú para compartir de tu teléfono:
+tú eliges la aplicación y las personas. **El juego no envía nada por sí mismo** y no sabe dónde se comparte la imagen.
+El enlace jugg.ly/telecharger que la acompaña solo lleva a la página del juego en la App Store o Google Play, sin
+rastreador.
+
 ## Edad mínima
 
 Juggly está pensado para jugadores **de 13 años o más**. No recogemos a sabiendas datos personales de niños menores
@@ -523,7 +546,7 @@ Si esta política cambia, la nueva versión se publicará en esta página con su
 
 # Juggly — Informativa sulla privacy
 
-*In vigore dal 15 dicembre 2026.*
+*In vigore dal 21 dicembre 2026.*
 
 Juggly è un gioco di giocoleria pubblicato da Aquilos EU, rappresentata da César Lizurey («noi»). Questa pagina
 spiega quali dati usa il gioco. In breve: **niente account Juggly, e pubblicità sempre facoltative** (per riprendere
@@ -664,6 +687,14 @@ scaricano dopo l'installazione (circa 50 MB, con Wi-Fi o dati mobili) dal nostro
 sul tuo dispositivo. La richiesta contiene solo il nome del file: nessun identificatore, nulla su di te o sulla tua
 partita. Come per ogni connessione, Cloudflare vede il tuo indirizzo IP. Senza rete, si gioca con immagini fisse.
 
+## Condividere un quadro
+
+Il giorno di Holi, la scheda di fine partita può mostrare il quadro dipinto durante la partita. Se tocchi «Condividi»,
+il gioco crea un'immagine (il quadro, il tuo punteggio, l'indirizzo jugg.ly) e apre il menu di condivisione del
+telefono: sei tu a scegliere l'app e le persone. **Il gioco non invia nulla da solo** e non sa dove viene condivisa
+l'immagine. Il link jugg.ly/telecharger che la accompagna porta solo alla pagina del gioco sull'App Store o su Google
+Play, senza tracciamento.
+
 ## Età minima
 
 Juggly è destinato ai giocatori **dai 13 anni in su**. Non raccogliamo consapevolmente dati personali di bambini
@@ -700,7 +731,7 @@ Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagin
 
 # Juggly — Datenschutzerklärung
 
-*Gültig ab dem 15. Dezember 2026.*
+*Gültig ab dem 21. Dezember 2026.*
 
 Juggly ist ein Jonglierspiel von Aquilos EU, vertreten durch César Lizurey („wir“). Diese Seite erklärt, welche
 Daten das Spiel verwendet. Kurz gesagt: **kein Juggly-Konto, und Werbung immer freiwillig** (um ein Spiel
@@ -841,6 +872,13 @@ Damit die App klein bleibt, enthält sie nicht alle Animationen: Die der meisten
 Installation (etwa 50 MB, über WLAN oder mobile Daten) von unserem Speicher bei **Cloudflare** heruntergeladen und
 bleiben dann auf deinem Gerät. Die Anfrage enthält nur den Dateinamen: keine Kennung, nichts über dich oder dein Spiel.
 Wie bei jeder Verbindung sieht Cloudflare deine IP-Adresse. Ohne Netz wird mit festen Bildern gespielt.
+
+## Ein Bild teilen
+
+An Holi kann die Karte am Ende der Runde das Bild zeigen, das du beim Spielen gemalt hast. Tippst du auf „Teilen“,
+erstellt das Spiel ein Bild (das Bild, deine Punkte, die Adresse jugg.ly) und öffnet das Teilen-Menü deines Telefons:
+Du wählst die App und die Personen. **Das Spiel sendet selbst nichts** und weiß nicht, wo das Bild geteilt wird. Der
+Link jugg.ly/telecharger, der dabei ist, führt nur zur Seite des Spiels im App Store oder bei Google Play, ohne Tracker.
 
 ## Mindestalter
 
