@@ -5,7 +5,7 @@ permalink: /confidentialite/
 
 # Juggly — Politique de confidentialité
 
-*En vigueur le 21 décembre 2026.*
+*En vigueur le 27 décembre 2026.*
 
 Juggly est un jeu de jonglage édité par Aquilos EU, représentée par César Lizurey (« nous »). Cette page explique quelles données le
 jeu utilise. En bref : **pas de compte Juggly, et des publicités toujours facultatives** (pour poursuivre une partie
@@ -17,7 +17,8 @@ le cloud de Google Play Jeux ou de Game Center seulement si tu choisis de t'y co
 Le jeu enregistre **uniquement sur ton téléphone ou ta tablette** :
 
 - ta progression : scores, records, statistiques, objectifs atteints, trophées gagnés, langues dans lesquelles tu as fini une partie, pièces, skins achetés et équipés, niveaux de la Tournée mondiale (étoiles, meilleur score), réserve de vies de la Tournée et atouts en stock ;
-- tes réglages : langue, décor.
+- tes réglages : langue, décor ;
+- ton pays, pour fêter le jour de sa fête : celui de ton compte App Store ou Google Play, sinon la région de ton téléphone, ou celui que tu choisis dans les réglages.
 
 Ces informations ne nous sont jamais envoyées (seules partent les statistiques anonymes, si tu les acceptes : voir plus bas). Elles disparaissent quand tu désinstalles le jeu, sauf la copie
 gardée dans le cloud si tu es connecté à Google Play Jeux ou Game Center (voir ci-dessous).
@@ -190,7 +191,7 @@ Si cette politique change, la nouvelle version sera publiée sur cette page avec
 
 # Juggly — Privacy policy
 
-*Effective December 21, 2026.*
+*Effective December 27, 2026.*
 
 Juggly is a juggling game published by Aquilos EU, represented by César Lizurey ("we"). This page explains what data the game uses.
 In short: **no Juggly account, and ads that are always optional** (to continue a game or double your coins),
@@ -202,7 +203,8 @@ cloud only if you choose to sign in.
 The game saves **only on your phone or tablet**:
 
 - your progress: scores, records, statistics, objectives, trophies earned, languages you finished a game in, coins, skins bought and equipped, World Tour levels (stars, best score) and power-ups in stock;
-- your settings: language, background.
+- your settings: language, background;
+- your country, to celebrate its big day: the one of your App Store or Google Play account, otherwise your phone's region, or the one you choose in the settings.
 
 This information is never sent to us (only anonymous statistics, if you agree to them: see below). It is deleted when you uninstall the game, except for the cloud copy
 kept if you are signed in to Google Play Games or Game Center (see below).
@@ -364,7 +366,7 @@ If this policy changes, the new version will be published on this page with its 
 
 # Juggly — Política de privacidad
 
-*En vigor desde el 21 de diciembre de 2026.*
+*En vigor desde el 27 de diciembre de 2026.*
 
 Juggly es un juego de malabares publicado por Aquilos EU, representada por César Lizurey («nosotros»). Esta página
 explica qué datos usa el juego. En resumen: **sin cuenta de Juggly, y con anuncios siempre opcionales** (para seguir
@@ -376,7 +378,8 @@ en la nube de Google Play Juegos o de Game Center solo si decides iniciar sesió
 El juego guarda datos **solo en tu teléfono o tu tableta**:
 
 - tu progreso: puntuaciones, récords, estadísticas, objetivos conseguidos, logros obtenidos, idiomas en los que has terminado una partida, monedas, aspectos comprados y equipados, niveles de la Gira mundial (estrellas, mejor puntuación) y ventajas en reserva;
-- tus ajustes: idioma, fondo.
+- tus ajustes: idioma, fondo;
+- tu país, para celebrar el día de su fiesta: el de tu cuenta de App Store o Google Play, si no la región de tu teléfono, o el que elijas en los ajustes.
 
 Esta información nunca se nos envía (solo las estadísticas anónimas, si las aceptas: ver más abajo). Se borra al desinstalar el juego, salvo la copia guardada en la nube si has
 iniciado sesión en Google Play Juegos o Game Center (ver más abajo).
@@ -546,7 +549,7 @@ Si esta política cambia, la nueva versión se publicará en esta página con su
 
 # Juggly — Informativa sulla privacy
 
-*In vigore dal 21 dicembre 2026.*
+*In vigore dal 27 dicembre 2026.*
 
 Juggly è un gioco di giocoleria pubblicato da Aquilos EU, rappresentata da César Lizurey («noi»). Questa pagina
 spiega quali dati usa il gioco. In breve: **niente account Juggly, e pubblicità sempre facoltative** (per riprendere
@@ -558,7 +561,8 @@ dispositivo, e nel cloud di Google Play Giochi o di Game Center solo se scegli d
 Il gioco salva i dati **solo sul tuo telefono o tablet**:
 
 - i tuoi progressi: punteggi, record, statistiche, obiettivi raggiunti, trofei ottenuti, lingue in cui hai finito una partita, monete, skin acquistate ed equipaggiate, livelli del Tour mondiale (stelle, punteggio migliore) e assi in scorta;
-- le tue impostazioni: lingua, sfondo.
+- le tue impostazioni: lingua, sfondo;
+- il tuo Paese, per festeggiare il giorno della sua festa: quello del tuo account App Store o Google Play, altrimenti la regione del telefono, o quello che scegli nelle impostazioni.
 
 Queste informazioni non ci vengono mai inviate (solo le statistiche anonime, se le accetti: vedi più avanti). Vengono cancellate quando disinstalli il gioco, tranne la copia
 conservata nel cloud se hai effettuato l'accesso a Google Play Giochi o Game Center (vedi sotto).
@@ -731,7 +735,7 @@ Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagin
 
 # Juggly — Datenschutzerklärung
 
-*Gültig ab dem 21. Dezember 2026.*
+*Gültig ab dem 27. Dezember 2026.*
 
 Juggly ist ein Jonglierspiel von Aquilos EU, vertreten durch César Lizurey („wir“). Diese Seite erklärt, welche
 Daten das Spiel verwendet. Kurz gesagt: **kein Juggly-Konto, und Werbung immer freiwillig** (um ein Spiel
@@ -743,7 +747,8 @@ auf deinem Gerät, und in der Cloud von Google Play Spiele oder Game Center nur,
 Das Spiel speichert Daten **nur auf deinem Smartphone oder Tablet**:
 
 - deinen Fortschritt: Punktzahlen, Rekorde, Statistiken, erreichte Ziele, freigeschaltete Erfolge, Sprachen, in denen du ein Spiel beendet hast, Münzen, gekaufte und ausgerüstete Skins, Level der Welttournee (Sterne, bestes Ergebnis) und vorrätige Trümpfe;
-- deine Einstellungen: Sprache, Hintergrund.
+- deine Einstellungen: Sprache, Hintergrund;
+- dein Land, um seinen Festtag zu feiern: das deines App-Store- oder Google-Play-Kontos, sonst die Region deines Telefons, oder das Land, das du in den Einstellungen wählst.
 
 Diese Informationen werden nie an uns gesendet (nur die anonymen Statistiken, wenn du zustimmst: siehe unten). Sie werden gelöscht, wenn du das Spiel deinstallierst, außer der
 Kopie in der Cloud, wenn du bei Google Play Spiele oder Game Center angemeldet bist (siehe unten).
