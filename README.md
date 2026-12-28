@@ -1,6 +1,6 @@
 # Juggly
 
-Site public de Juggly, un jeu de jonglage édité par Aquilos EU, publié avec GitHub Pages :
+Site public de Juggly, un jeu de jonglage édité par AQUILOS, publié avec GitHub Pages :
 <https://jugg.ly/> en cinq langues : français, anglais, espagnol, italien, allemand (`?lang=fr`, `es`, `it`, `de` ;
 sinon le dernier choix du visiteur, puis la langue du navigateur, puis l'anglais).
 
