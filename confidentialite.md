@@ -7,7 +7,7 @@ permalink: /confidentialite/
 
 *En vigueur le 28 décembre 2026.*
 
-Juggly est un jeu de jonglage édité par AQUILOS, société par actions simplifiée (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, France) (« nous »). Cette page explique quelles données le
+Juggly est un jeu de jonglage édité par AQUILOS (« nous »), société par actions simplifiée (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, France). Cette page explique quelles données le
 jeu utilise. En bref : **pas de compte Juggly, et des publicités toujours facultatives** (pour poursuivre une partie
 ou doubler tes pièces), **personnalisées seulement si tu l'acceptes**. Ta progression reste sur ton appareil, et dans
 le cloud de Google Play Jeux ou de Game Center seulement si tu choisis de t'y connecter.
@@ -193,7 +193,7 @@ Si cette politique change, la nouvelle version sera publiée sur cette page avec
 
 *Effective December 28, 2026.*
 
-Juggly is a juggling game published by AQUILOS, a French simplified joint-stock company (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, France) ("we"). This page explains what data the game uses.
+Juggly is a juggling game published by AQUILOS ("we"), a French simplified joint-stock company (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, France). This page explains what data the game uses.
 In short: **no Juggly account, and ads that are always optional** (to continue a game or double your coins),
 **personalized only if you agree**. Your progress stays on your device, and in the Google Play Games or Game Center
 cloud only if you choose to sign in.
@@ -368,7 +368,7 @@ If this policy changes, the new version will be published on this page with its 
 
 *En vigor desde el 28 de diciembre de 2026.*
 
-Juggly es un juego de malabares publicado por AQUILOS, sociedad por acciones simplificada francesa (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Francia) («nosotros»). Esta página
+Juggly es un juego de malabares publicado por AQUILOS («nosotros»), sociedad por acciones simplificada francesa (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Francia). Esta página
 explica qué datos usa el juego. En resumen: **sin cuenta de Juggly, y con anuncios siempre opcionales** (para seguir
 una partida o duplicar tus monedas), **personalizados solo si lo aceptas**. Tu progreso se queda en tu dispositivo, y
 en la nube de Google Play Juegos o de Game Center solo si decides iniciar sesión.
@@ -551,7 +551,7 @@ Si esta política cambia, la nueva versión se publicará en esta página con su
 
 *In vigore dal 28 dicembre 2026.*
 
-Juggly è un gioco di giocoleria pubblicato da AQUILOS, società per azioni semplificata francese (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Francia) («noi»). Questa pagina
+Juggly è un gioco di giocoleria pubblicato da AQUILOS («noi»), società per azioni semplificata francese (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Francia). Questa pagina
 spiega quali dati usa il gioco. In breve: **niente account Juggly, e pubblicità sempre facoltative** (per riprendere
 una partita o raddoppiare le monete), **personalizzate solo se lo accetti**. I tuoi progressi restano sul tuo
 dispositivo, e nel cloud di Google Play Giochi o di Game Center solo se scegli di accedervi.
@@ -737,7 +737,7 @@ Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagin
 
 *Gültig ab dem 28. Dezember 2026.*
 
-Juggly ist ein Jonglierspiel von AQUILOS, einer vereinfachten Aktiengesellschaft französischen Rechts (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Frankreich) („wir“). Diese Seite erklärt, welche
+Juggly ist ein Jonglierspiel von AQUILOS („wir“), einer vereinfachten Aktiengesellschaft französischen Rechts (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Frankreich). Diese Seite erklärt, welche
 Daten das Spiel verwendet. Kurz gesagt: **kein Juggly-Konto, und Werbung immer freiwillig** (um ein Spiel
 fortzusetzen oder deine Münzen zu verdoppeln), **personalisiert nur, wenn du zustimmst**. Dein Fortschritt bleibt
 auf deinem Gerät, und in der Cloud von Google Play Spiele oder Game Center nur, wenn du dich dort anmeldest.
