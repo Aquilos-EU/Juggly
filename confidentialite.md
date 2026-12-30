@@ -183,7 +183,7 @@ Tu peux retirer à tout moment ton accord aux statistiques anonymes dans les Ré
 
 ## Contact
 
-Pour toute question : **<cesar@aquilos.eu>**.
+Pour toute question : **<contact@jugg.ly>**.
 
 Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date.
 
@@ -358,7 +358,7 @@ You can withdraw your consent to anonymous statistics at any time in the game's 
 
 ## Contact
 
-For any question: **<cesar@aquilos.eu>**.
+For any question: **<contact@jugg.ly>**.
 
 If this policy changes, the new version will be published on this page with its date.
 
@@ -541,7 +541,7 @@ Puedes retirar en cualquier momento tu consentimiento a las estadísticas anóni
 
 ## Contacto
 
-Para cualquier pregunta: **<cesar@aquilos.eu>**.
+Para cualquier pregunta: **<contact@jugg.ly>**.
 
 Si esta política cambia, la nueva versión se publicará en esta página con su fecha.
 
@@ -727,7 +727,7 @@ Puoi ritirare in qualsiasi momento il consenso alle statistiche anonime nelle Im
 
 ## Contatti
 
-Per qualsiasi domanda: **<cesar@aquilos.eu>**.
+Per qualsiasi domanda: **<contact@jugg.ly>**.
 
 Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagina con la sua data.
 
@@ -913,6 +913,6 @@ Du kannst deine Zustimmung zu den anonymen Statistiken jederzeit in den Einstell
 
 ## Kontakt
 
-Bei Fragen: **<cesar@aquilos.eu>**.
+Bei Fragen: **<contact@jugg.ly>**.
 
 Wenn sich diese Datenschutzerklärung ändert, wird die neue Fassung mit ihrem Datum auf dieser Seite veröffentlicht.
