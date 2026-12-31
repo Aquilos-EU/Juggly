@@ -2,10 +2,6 @@
 title: Juggly — Politique de confidentialité / Privacy policy
 permalink: /confidentialite/
 ---
----
-title: Juggly — Politique de confidentialité / Privacy policy
-permalink: /confidentialite/
----
 
 # Juggly — Politique de confidentialité
 
@@ -168,6 +164,9 @@ jour), ton score, ton compagnon de jeu (Larry, par exemple) et son niveau, et l'
 raquette, effets) : **aucun nom, aucun identifiant, rien qui
 te désigne**. Celui du défi du jour ne contient que le numéro du jour. La page jugg.ly/d/ lit le score dans le lien,
 sur l'appareil de celui qui l'ouvre, sans traceur et sans rien enregistrer.
+Le mini-jeu du navigateur (play.jugg.ly), qui joue un duel sans rien
+installer, fait de même : il n'enregistre rien et n'envoie rien, ni score ni identifiant. Il est hébergé chez
+**Cloudflare**, qui voit ton adresse IP comme pour toute connexion.
 
 ## Âge minimum
 
@@ -354,6 +353,9 @@ the game to replay (a random number, the difficulty, the day's feast), your scor
 for example) and its level, and the look of your game (background, balls, paddle, effects): **no name, no identifier, nothing that points to you**. The daily challenge link
 only holds the number of the day. The jugg.ly/d/ page reads the score from the link, on the device of whoever opens
 it, with no tracker and without storing anything.
+The browser mini-game (play.jugg.ly), which plays a duel with nothing to install, does
+the same: it stores nothing and sends nothing, no score and no identifier. It is hosted by **Cloudflare**, which sees
+your IP address as with any connection.
 
 ## Children
 
@@ -547,6 +549,8 @@ del día), tu puntuación, tu compañero de juego (Larry, por ejemplo) y su nive
 pelotas, raqueta, efectos): **ningún nombre, ningún
 identificador, nada que te señale**. El del desafío del día solo contiene el número del día. La página jugg.ly/d/ lee
 la puntuación en el enlace, en el dispositivo de quien lo abre, sin rastreador y sin guardar nada.
+El minijuego del navegador (play.jugg.ly), que juega un duelo sin instalar nada, hace lo mismo: no guarda ni envía nada,
+ni puntuación ni identificador. Está alojado en **Cloudflare**, que ve tu dirección IP como en cualquier conexión.
 
 ## Edad mínima
 
@@ -744,6 +748,8 @@ il tuo compagno di gioco (Larry, per esempio) e il suo livello, e l'aspetto dell
 racchetta, effetti): **nessun nome, nessun identificativo, niente che ti
 indichi**. Quello della sfida del giorno contiene solo il numero del giorno. La pagina jugg.ly/d/ legge il punteggio
 nel link, sul dispositivo di chi lo apre, senza tracciamento e senza salvare nulla.
+Il minigioco del browser (play.jugg.ly), che gioca un duello senza installare nulla, fa lo stesso: non salva e non invia
+nulla, né punteggio né identificativo. È ospitato da **Cloudflare**, che vede il tuo indirizzo IP come per ogni connessione.
 
 ## Età minima
 
@@ -942,6 +948,8 @@ Runde (Hintergrund, Bälle, Schläger, Effekte): **keinen Namen, keine
 Kennung, nichts, was auf dich hinweist**. Der Link der Tageschallenge enthält nur die Nummer des Tages. Die
 Seite jugg.ly/d/ liest die Punkte aus dem Link, auf dem Gerät dessen, der ihn öffnet, ohne Tracker und ohne etwas zu
 speichern.
+Das Minispiel im Browser (play.jugg.ly), das ein Duell ohne Installation spielt, hält es genauso: Es speichert und
+sendet nichts, weder Punkte noch Kennung. Es liegt bei **Cloudflare**, das wie bei jeder Verbindung deine IP-Adresse sieht.
 
 ## Mindestalter
 
