@@ -32,6 +32,8 @@
   .play { display: block; margin: 16px 0 4px; padding: 14px 18px; border-radius: 18px; background: #FF7A1A; color: #fff; text-decoration: none;
     font: 400 24px/1.1 "Luckiest Guy", sans-serif; border: 3px solid #1D1B3A; box-shadow: 0 4px 0 #1D1B3A; }
   .play[hidden] { display: none; }
+  .invite { margin: 14px 0 0; padding: 10px 14px; border-radius: 14px; background: #FFF3D0; font-size: 15px; }
+  .invite[hidden] { display: none; }
   a.home { color: #1D1B3A; }
 </style>
 </head>
@@ -42,6 +44,7 @@
   <h2 id="defi" hidden></h2>
   <a class="play" id="play" hidden></a>
   <p id="pitch">Le jeu de jonglage avec des balles de sport.</p>
+  <p class="invite" id="invite" hidden></p>
   <div class="stores">
     <a class="store soon" id="android">Google Play</a>
     <a class="store soon" id="ios">App Store</a>
@@ -55,27 +58,32 @@
       "Un ami te défie\u00a0: {s} points à battre\u202f!",
       "La même partie que la sienne, avec les mêmes balles. Ouvre ce lien sur ton téléphone, une fois Juggly installé.",
       "Défi du jour n°\u00a0{n}", "Une partie par jour, la même pour tout le monde. Viens comparer ton score\u202f!",
-      "Jouer tout de suite"],
+      "Jouer tout de suite",
+      "Un ami t’invite à jongler\u202f!", "Son code\u00a0: {p}. Une fois Juggly installé, rouvre ce lien ou tape ce code dans les Réglages, puis finis le niveau 5 de l’Histoire\u00a0: vous gagnez tous les deux la balle Duo."],
     en: ["The juggling game with sports balls.", "Coming soon on",
       "A friend challenges you: {s} points to beat!",
       "The same game they played, with the same balls. Open this link on your phone once Juggly is installed.",
       "Daily challenge #{n}", "One game a day, the same for everyone. Come and compare your score!",
-      "Play right now"],
+      "Play right now",
+      "A friend invites you to juggle!", "Their code: {p}. Once Juggly is installed, open this link again or type this code in Settings, then finish level 5 of the Story: you both win the Duo ball."],
     es: ["El juego de malabares con pelotas deportivas.", "Muy pronto en",
       "Un amigo te desafía: ¡{s} puntos que superar!",
       "La misma partida que la suya, con las mismas pelotas. Abre este enlace en tu móvil cuando tengas Juggly instalado.",
       "Desafío del día n.º {n}", "Una partida al día, la misma para todos. ¡Ven a comparar tu puntuación!",
-      "Jugar ahora"],
+      "Jugar ahora",
+      "¡Un amigo te invita a hacer malabares!", "Su código: {p}. Con Juggly instalado, vuelve a abrir este enlace o escribe este código en Ajustes y termina el nivel 5 de la Historia: los dos ganáis la pelota Dúo."],
     it: ["Il gioco di palleggi con le palline sportive.", "Presto su",
       "Un amico ti sfida: {s} punti da battere!",
       "La stessa partita, con le stesse palline. Apri questo link sul telefono dopo aver installato Juggly.",
       "Sfida del giorno n. {n}", "Una partita al giorno, uguale per tutti. Vieni a confrontare il tuo punteggio!",
-      "Gioca subito"],
+      "Gioca subito",
+      "Un amico ti invita a giocolare!", "Il suo codice: {p}. Dopo aver installato Juggly, riapri questo link o scrivi questo codice nelle Impostazioni, poi finisci il livello 5 della Storia: vincete tutti e due la pallina Duo."],
     de: ["Das Jonglierspiel mit Sportbällen.", "Bald bei",
       "Ein Freund fordert dich heraus: {s} Punkte zu schlagen!",
       "Dieselbe Runde, mit denselben Bällen. Öffne diesen Link auf deinem Handy, sobald Juggly installiert ist.",
       "Tageschallenge Nr. {n}", "Eine Runde pro Tag, für alle dieselbe. Vergleiche deinen Punktestand!",
-      "Jetzt spielen"]
+      "Jetzt spielen",
+      "Ein Freund lädt dich zum Jonglieren ein!", "Sein Code: {p}. Öffne diesen Link nach der Installation noch einmal oder gib den Code in den Einstellungen ein und schaffe Level 5 der Story: Ihr gewinnt beide den Duo-Ball."]
   };
   var t = all[lang];
   if (!t) { t = all.en; lang = "en"; }
@@ -111,6 +119,15 @@
   } else if (/^[1-9][0-9]{0,5}$/.test(query.get("j") || "")) {
     title = t[4].replace("{n}", query.get("j"));
     text = t[5];
+  }
+  // Le code de parrain de celui qui partage (8 caractères, voir lib/models/referral.dart du jeu) : le jeu le lit
+  // quand le lien s'ouvre une fois installé, ou le joueur le tape dans les Réglages.
+  var friend = (query.get("p") || "").toUpperCase();
+  if (/^[A-HJ-NP-Z2-9]{8}$/.test(friend)) {
+    if (!title) title = t[7];
+    var invite = document.getElementById("invite");
+    invite.textContent = t[8].replace("{p}", friend.slice(0, 4) + " " + friend.slice(4));
+    invite.hidden = false;
   }
   if (title) {
     var h2 = document.getElementById("defi");

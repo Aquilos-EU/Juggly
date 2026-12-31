@@ -161,12 +161,24 @@ traceur.
 un court texte et un lien jugg.ly/d/ : c'est toi qui choisis l'application et les personnes, **le jeu n'envoie rien
 lui-même**. Le lien d'un duel contient la partie à rejouer (un nombre tiré au hasard, la difficulté, la fête du
 jour), ton score, ton compagnon de jeu (Larry, par exemple) et son niveau, et l'habillage de ta partie (décor, balles,
-raquette, effets) : **aucun nom, aucun identifiant, rien qui
-te désigne**. Celui du défi du jour ne contient que le numéro du jour. La page jugg.ly/d/ lit le score dans le lien,
+raquette, effets) : **aucun nom, rien qui dise qui tu es**. Celui du défi du jour ne contient que le numéro du jour. Tes liens portent
+aussi ton code d'invitation (voir « Inviter un ami »). La page jugg.ly/d/ lit le score dans le lien,
 sur l'appareil de celui qui l'ouvre, sans traceur et sans rien enregistrer.
 Le mini-jeu du navigateur (play.jugg.ly), qui joue un duel sans rien
 installer, fait de même : il n'enregistre rien et n'envoie rien, ni score ni identifiant. Il est hébergé chez
 **Cloudflare**, qui voit ton adresse IP comme pour toute connexion.
+
+## Inviter un ami
+
+Dans les Réglages, « Inviter un ami » te donne un code de 8 caractères, tiré au hasard sur ton téléphone : il ne
+vient ni de ton nom, ni de ton appareil, et ne dit rien de toi. Tes liens de partage le portent. Si un ami ouvre l'un
+de tes liens, ou tape ton code, son jeu le retient ; quand il finit le niveau 5 de l'Histoire, son jeu l'annonce
+au relais de Juggly chez **Cloudflare** (le même que pour les idées), avec un numéro d'installation lui aussi tiré au
+hasard. Le relais ne garde que ces deux choses et le jour : **ni nom, ni e-mail, ni adresse IP, ni identifiant
+publicitaire**. Ton jeu lui demande de temps en temps combien d'amis sont arrivés par ton code, pour te donner ta
+récompense. Le code dit qui a invité, rien d'autre. Chaque ligne est effacée au bout de 12 mois. Pour limiter les abus, un compteur d'un jour retient combien d'annonces
+viennent d'une même adresse IP, sous forme hachée, comme pour les idées. Si tu ne partages
+aucun lien et n'ouvres pas cette fiche, aucun code n'est créé et rien n'est envoyé.
 
 ## Âge minimum
 
@@ -350,12 +362,24 @@ that comes with it only leads to the game's page on the App Store or Google Play
 At the end of a game, "Challenge a friend" and "Show your challenge" open your phone's share sheet with a short text
 and a jugg.ly/d/ link: you choose the app and the people, and **the game sends nothing itself**. A duel link holds
 the game to replay (a random number, the difficulty, the day's feast), your score, your in-game companion (Larry,
-for example) and its level, and the look of your game (background, balls, paddle, effects): **no name, no identifier, nothing that points to you**. The daily challenge link
-only holds the number of the day. The jugg.ly/d/ page reads the score from the link, on the device of whoever opens
+for example) and its level, and the look of your game (background, balls, paddle, effects): **no name, nothing that says who you are**. The daily challenge link only holds the number of the day. Your links
+also carry your invitation code (see "Inviting a friend"). The jugg.ly/d/ page reads the score from the link, on the device of whoever opens
 it, with no tracker and without storing anything.
 The browser mini-game (play.jugg.ly), which plays a duel with nothing to install, does
 the same: it stores nothing and sends nothing, no score and no identifier. It is hosted by **Cloudflare**, which sees
 your IP address as with any connection.
+
+## Inviting a friend
+
+In Settings, "Invite a friend" gives you an 8-character code, drawn at random on your phone: it does not come from
+your name or your device, and says nothing about you. Your share links carry it. If a friend opens one of your links,
+or types your code, their game remembers it; when they finish level 5 of the Story, their game tells Juggly's relay at
+**Cloudflare** (the same one as for ideas), along with an installation number that is also drawn at random. The relay
+only keeps these two things and the day: **no name, no e-mail, no IP address, no advertising identifier**. From time to
+time your game asks it how many friends joined through your code, to give you your reward. The code says who invited,
+nothing else. Each line is deleted after 12 months. To limit abuse, a one-day counter remembers how many announcements come
+from the same IP address, in hashed form, as for ideas. If you share no link and never open this page, no code is created
+and nothing is sent.
 
 ## Children
 
@@ -546,11 +570,23 @@ Al final de una partida, «Desafiar a un amigo» y «Enseña tu desafío» abren
 texto corto y un enlace jugg.ly/d/: tú eliges la aplicación y las personas, y **el juego no envía nada por sí
 mismo**. El enlace de un duelo contiene la partida que hay que repetir (un número al azar, la dificultad, la fiesta
 del día), tu puntuación, tu compañero de juego (Larry, por ejemplo) y su nivel, y el aspecto de tu partida (fondo,
-pelotas, raqueta, efectos): **ningún nombre, ningún
-identificador, nada que te señale**. El del desafío del día solo contiene el número del día. La página jugg.ly/d/ lee
+pelotas, raqueta, efectos): **ningún nombre, nada que diga quién eres**. El del desafío del día solo contiene el número del día. Tus enlaces
+llevan también tu código de invitación (ver «Invitar a un amigo»). La página jugg.ly/d/ lee
 la puntuación en el enlace, en el dispositivo de quien lo abre, sin rastreador y sin guardar nada.
 El minijuego del navegador (play.jugg.ly), que juega un duelo sin instalar nada, hace lo mismo: no guarda ni envía nada,
 ni puntuación ni identificador. Está alojado en **Cloudflare**, que ve tu dirección IP como en cualquier conexión.
+
+## Invitar a un amigo
+
+En Ajustes, «Invitar a un amigo» te da un código de 8 caracteres, sacado al azar en tu teléfono: no viene de tu nombre
+ni de tu dispositivo, y no dice nada de ti. Tus enlaces para compartir lo llevan. Si un amigo abre uno de tus enlaces,
+o escribe tu código, su juego lo guarda; cuando termina el nivel 5 de la Historia, su juego lo comunica al relé de
+Juggly en **Cloudflare** (el mismo que para las ideas), con un número de instalación también sacado al azar. El relé
+solo guarda esas dos cosas y el día: **ni nombre, ni correo, ni dirección IP, ni identificador publicitario**. Tu juego
+le pregunta de vez en cuando cuántos amigos han llegado con tu código, para darte tu recompensa. El código dice quién
+invitó, nada más. Cada línea se borra a los 12 meses. Para limitar los abusos, un contador de un día recuerda cuántos avisos llegan
+desde una misma dirección IP, en forma cifrada (hash), como para las ideas. Si no compartes ningún enlace ni abres esta ficha, no se crea
+ningún código y no se envía nada.
 
 ## Edad mínima
 
@@ -745,11 +781,23 @@ A fine partita, «Sfida un amico» e «Mostra la tua sfida» aprono il menu di c
 testo e un link jugg.ly/d/: sei tu a scegliere l'app e le persone, e **il gioco non invia nulla da solo**. Il link di
 un duello contiene la partita da rigiocare (un numero casuale, la difficoltà, la festa del giorno), il tuo punteggio
 il tuo compagno di gioco (Larry, per esempio) e il suo livello, e l'aspetto della tua partita (sfondo, palline,
-racchetta, effetti): **nessun nome, nessun identificativo, niente che ti
-indichi**. Quello della sfida del giorno contiene solo il numero del giorno. La pagina jugg.ly/d/ legge il punteggio
+racchetta, effetti): **nessun nome, niente che dica chi sei**. Quello della sfida del giorno contiene solo il numero del giorno. I tuoi link
+portano anche il tuo codice di invito (vedi «Invita un amico»). La pagina jugg.ly/d/ legge il punteggio
 nel link, sul dispositivo di chi lo apre, senza tracciamento e senza salvare nulla.
 Il minigioco del browser (play.jugg.ly), che gioca un duello senza installare nulla, fa lo stesso: non salva e non invia
 nulla, né punteggio né identificativo. È ospitato da **Cloudflare**, che vede il tuo indirizzo IP come per ogni connessione.
+
+## Invita un amico
+
+Nelle Impostazioni, «Invita un amico» ti dà un codice di 8 caratteri, estratto a caso sul tuo telefono: non viene dal
+tuo nome né dal tuo dispositivo, e non dice nulla di te. I tuoi link di condivisione lo portano. Se un amico apre uno
+dei tuoi link, o scrive il tuo codice, il suo gioco lo ricorda; quando finisce il livello 5 della Storia, il suo gioco
+lo comunica al relay di Juggly presso **Cloudflare** (lo stesso delle idee), con un numero di installazione anch'esso
+estratto a caso. Il relay conserva solo queste due cose e il giorno: **né nome, né e-mail, né indirizzo IP, né
+identificativo pubblicitario**. Ogni tanto il tuo gioco gli chiede quanti amici sono arrivati con il tuo codice, per
+darti la tua ricompensa. Il codice dice chi ha invitato, nient'altro. Ogni riga viene cancellata dopo 12 mesi. Per limitare gli abusi, un contatore di un giorno ricorda quanti annunci
+arrivano dallo stesso indirizzo IP, in forma di hash, come per le idee. Se non
+condividi nessun link e non apri questa scheda, nessun codice viene creato e nulla viene inviato.
 
 ## Età minima
 
@@ -944,12 +992,25 @@ Am Ende einer Runde öffnen „Freund herausfordern“ und „Zeig deine Challen
 mit einem kurzen Text und einem Link jugg.ly/d/: Du wählst die App und die Personen, und **das Spiel sendet selbst
 nichts**. Der Link eines Duells enthält die Runde zum Nachspielen (eine Zufallszahl, den Schwierigkeitsgrad, das Fest
 des Tages), deine Punkte, deinen Begleiter im Spiel (zum Beispiel Larry) und seine Stufe sowie das Aussehen deiner
-Runde (Hintergrund, Bälle, Schläger, Effekte): **keinen Namen, keine
-Kennung, nichts, was auf dich hinweist**. Der Link der Tageschallenge enthält nur die Nummer des Tages. Die
+Runde (Hintergrund, Bälle, Schläger, Effekte): **keinen Namen, nichts, was sagt, wer du bist**. Der Link der Tageschallenge enthält nur die Nummer des Tages. Deine
+Links tragen auch deinen Einladungscode (siehe „Freund einladen“). Die
 Seite jugg.ly/d/ liest die Punkte aus dem Link, auf dem Gerät dessen, der ihn öffnet, ohne Tracker und ohne etwas zu
 speichern.
 Das Minispiel im Browser (play.jugg.ly), das ein Duell ohne Installation spielt, hält es genauso: Es speichert und
 sendet nichts, weder Punkte noch Kennung. Es liegt bei **Cloudflare**, das wie bei jeder Verbindung deine IP-Adresse sieht.
+
+## Freund einladen
+
+In den Einstellungen gibt dir „Freund einladen“ einen Code aus 8 Zeichen, der auf deinem Telefon zufällig gezogen
+wird: Er stammt weder aus deinem Namen noch aus deinem Gerät und sagt nichts über dich. Deine Links zum Teilen tragen
+ihn. Öffnet ein Freund einen deiner Links oder gibt er deinen Code ein, merkt sich sein Spiel den Code; schafft er
+Level 5 der Story, meldet sein Spiel das dem Relay von Juggly bei **Cloudflare** (demselben wie für die Ideen),
+zusammen mit einer ebenfalls zufällig gezogenen Installationsnummer. Das Relay speichert nur diese beiden Angaben und
+den Tag: **keinen Namen, keine E-Mail, keine IP-Adresse, keine Werbe-ID**. Dein Spiel fragt von Zeit zu Zeit, wie viele
+Freunde über deinen Code angekommen sind, um dir deine Belohnung zu geben. Der Code sagt, wer eingeladen hat, sonst
+nichts. Jede Zeile wird nach 12 Monaten gelöscht. Gegen Missbrauch merkt sich ein Zähler einen Tag lang, wie viele Meldungen
+von derselben IP-Adresse kommen, in gehashter Form, wie bei den Ideen. Teilst du keinen Link und öffnest du diese Karte nie, wird kein Code
+erzeugt und nichts gesendet.
 
 ## Mindestalter
 
