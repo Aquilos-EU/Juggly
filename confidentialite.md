@@ -538,14 +538,14 @@ tú eliges la aplicación y las personas. **El juego no envía nada por sí mism
 El enlace jugg.ly/telecharger que la acompaña solo lleva a la página del juego en la App Store o Google Play, sin
 rastreador.
 
-## Retar a un amigo, enseñar tu reto del día
+## Desafiar a un amigo, enseñar tu desafío del día
 
-Al final de una partida, «Retar a un amigo» y «Enseña tu reto» abren el menú para compartir de tu teléfono con un
+Al final de una partida, «Desafiar a un amigo» y «Enseña tu desafío» abren el menú para compartir de tu teléfono con un
 texto corto y un enlace jugg.ly/d/: tú eliges la aplicación y las personas, y **el juego no envía nada por sí
 mismo**. El enlace de un duelo contiene la partida que hay que repetir (un número al azar, la dificultad, la fiesta
-del día), tu puntuación, tu compañero de juego (Larry, por ejemplo) y su nivel, y el aspecto de tu partida (decorado,
+del día), tu puntuación, tu compañero de juego (Larry, por ejemplo) y su nivel, y el aspecto de tu partida (fondo,
 pelotas, raqueta, efectos): **ningún nombre, ningún
-identificador, nada que te señale**. El del reto del día solo contiene el número del día. La página jugg.ly/d/ lee
+identificador, nada que te señale**. El del desafío del día solo contiene el número del día. La página jugg.ly/d/ lee
 la puntuación en el enlace, en el dispositivo de quien lo abre, sin rastreador y sin guardar nada.
 
 ## Edad mínima
@@ -932,14 +932,14 @@ erstellt das Spiel ein Bild (das Bild, deine Punkte, die Adresse jugg.ly) und ö
 Du wählst die App und die Personen. **Das Spiel sendet selbst nichts** und weiß nicht, wo das Bild geteilt wird. Der
 Link jugg.ly/telecharger, der dabei ist, führt nur zur Seite des Spiels im App Store oder bei Google Play, ohne Tracker.
 
-## Einen Freund herausfordern, die Tagesherausforderung zeigen
+## Einen Freund herausfordern, die Tageschallenge zeigen
 
-Am Ende einer Runde öffnen „Freund herausfordern“ und „Zeig deine Herausforderung“ das Teilen-Menü deines Telefons
+Am Ende einer Runde öffnen „Freund herausfordern“ und „Zeig deine Challenge“ das Teilen-Menü deines Telefons
 mit einem kurzen Text und einem Link jugg.ly/d/: Du wählst die App und die Personen, und **das Spiel sendet selbst
 nichts**. Der Link eines Duells enthält die Runde zum Nachspielen (eine Zufallszahl, den Schwierigkeitsgrad, das Fest
-des Tages), deine Punkte, deinen Begleiter im Spiel (zum Beispiel Larry) und sein Level sowie das Aussehen deiner
-Runde (Kulisse, Bälle, Schläger, Effekte): **keinen Namen, keine
-Kennung, nichts, was auf dich hinweist**. Der Link der Tagesherausforderung enthält nur die Nummer des Tages. Die
+des Tages), deine Punkte, deinen Begleiter im Spiel (zum Beispiel Larry) und seine Stufe sowie das Aussehen deiner
+Runde (Hintergrund, Bälle, Schläger, Effekte): **keinen Namen, keine
+Kennung, nichts, was auf dich hinweist**. Der Link der Tageschallenge enthält nur die Nummer des Tages. Die
 Seite jugg.ly/d/ liest die Punkte aus dem Link, auf dem Gerät dessen, der ihn öffnet, ohne Tracker und ohne etwas zu
 speichern.
 
