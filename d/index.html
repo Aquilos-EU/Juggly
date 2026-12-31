@@ -71,20 +71,21 @@
   var t = all[lang];
   if (!t) { t = all.en; lang = "en"; }
 
-  // Le score d'un duel, lu dans son code (21 octets, voir lib/models/share_link.dart du jeu) ; null si le code
+  // Le score d'un duel, lu dans son code (21 octets en version 1, 22 en version 2, voir lib/models/share_link.dart du jeu) ; null si le code
   // est abîmé.
   function duelScore(code) {
     var bin;
     try { bin = atob(code.replace(/-/g, "+").replace(/_/g, "/")); } catch (e) { return null; }
-    if (bin.length !== 21 || bin.charCodeAt(0) !== 1) return null;
+    var version = bin.charCodeAt(0), last = bin.length - 1;
+    if (!(version === 1 && bin.length === 21) && !(version === 2 && bin.length === 22)) return null;
     var h = 0x2f6a7c15;
-    for (var i = 0; i < 20; i++) {
+    for (var i = 0; i < last; i++) {
       var b = bin.charCodeAt(i);
       if (i === 1) b &= 0x3f;
       h = Math.imul(h ^ b, 0x01000193) >>> 0;
     }
     var check = (h ^ (h >>> 16)) & 0xffff;
-    if (bin.charCodeAt(20) !== (check & 0xff) || ((bin.charCodeAt(1) >> 6) & 3) !== ((check >> 8) & 3)) return null;
+    if (bin.charCodeAt(last) !== (check & 0xff) || ((bin.charCodeAt(1) >> 6) & 3) !== ((check >> 8) & 3)) return null;
     return (bin.charCodeAt(6) << 16) | (bin.charCodeAt(7) << 8) | bin.charCodeAt(8);
   }
 
