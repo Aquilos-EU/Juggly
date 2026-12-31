@@ -29,6 +29,9 @@
   .store { display: block; padding: 12px 18px; border-radius: 14px; background: #1D1B3A; color: #fff; text-decoration: none; font-weight: 600; }
   .store.soon { background: rgba(29,27,58,.6); }
   h2 { font: 600 24px/1.25 "Fredoka", system-ui, sans-serif; margin: 10px 0 6px; }
+  .play { display: block; margin: 16px 0 4px; padding: 14px 18px; border-radius: 18px; background: #FF7A1A; color: #fff; text-decoration: none;
+    font: 400 24px/1.1 "Luckiest Guy", sans-serif; border: 3px solid #1D1B3A; box-shadow: 0 4px 0 #1D1B3A; }
+  .play[hidden] { display: none; }
   a.home { color: #1D1B3A; }
 </style>
 </head>
@@ -37,6 +40,7 @@
   <img src="/assets/img/icone-256.png" alt="">
   <h1>Juggly</h1>
   <h2 id="defi" hidden></h2>
+  <a class="play" id="play" hidden></a>
   <p id="pitch">Le jeu de jonglage avec des balles de sport.</p>
   <div class="stores">
     <a class="store soon" id="android">Google Play</a>
@@ -50,23 +54,28 @@
     fr: ["Le jeu de jonglage avec des balles de sport.", "Bientôt sur",
       "Un ami te défie\u00a0: {s} points à battre\u202f!",
       "La même partie que la sienne, avec les mêmes balles. Ouvre ce lien sur ton téléphone, une fois Juggly installé.",
-      "Défi du jour n°\u00a0{n}", "Une partie par jour, la même pour tout le monde. Viens comparer ton score\u202f!"],
+      "Défi du jour n°\u00a0{n}", "Une partie par jour, la même pour tout le monde. Viens comparer ton score\u202f!",
+      "Jouer tout de suite"],
     en: ["The juggling game with sports balls.", "Coming soon on",
       "A friend challenges you: {s} points to beat!",
       "The same game they played, with the same balls. Open this link on your phone once Juggly is installed.",
-      "Daily challenge #{n}", "One game a day, the same for everyone. Come and compare your score!"],
+      "Daily challenge #{n}", "One game a day, the same for everyone. Come and compare your score!",
+      "Play right now"],
     es: ["El juego de malabares con pelotas deportivas.", "Muy pronto en",
       "Un amigo te desafía: ¡{s} puntos que superar!",
       "La misma partida que la suya, con las mismas pelotas. Abre este enlace en tu móvil cuando tengas Juggly instalado.",
-      "Desafío del día n.º {n}", "Una partida al día, la misma para todos. ¡Ven a comparar tu puntuación!"],
+      "Desafío del día n.º {n}", "Una partida al día, la misma para todos. ¡Ven a comparar tu puntuación!",
+      "Jugar ahora"],
     it: ["Il gioco di palleggi con le palline sportive.", "Presto su",
       "Un amico ti sfida: {s} punti da battere!",
       "La stessa partita, con le stesse palline. Apri questo link sul telefono dopo aver installato Juggly.",
-      "Sfida del giorno n. {n}", "Una partita al giorno, uguale per tutti. Vieni a confrontare il tuo punteggio!"],
+      "Sfida del giorno n. {n}", "Una partita al giorno, uguale per tutti. Vieni a confrontare il tuo punteggio!",
+      "Gioca subito"],
     de: ["Das Jonglierspiel mit Sportbällen.", "Bald bei",
       "Ein Freund fordert dich heraus: {s} Punkte zu schlagen!",
       "Dieselbe Runde, mit denselben Bällen. Öffne diesen Link auf deinem Handy, sobald Juggly installiert ist.",
-      "Tageschallenge Nr. {n}", "Eine Runde pro Tag, für alle dieselbe. Vergleiche deinen Punktestand!"]
+      "Tageschallenge Nr. {n}", "Eine Runde pro Tag, für alle dieselbe. Vergleiche deinen Punktestand!",
+      "Jetzt spielen"]
   };
   var t = all[lang];
   if (!t) { t = all.en; lang = "en"; }
@@ -93,6 +102,11 @@
   var score = query.has("c") ? duelScore(query.get("c")) : null;
   if (score !== null) {
     title = t[2].replace("{s}", score.toLocaleString(lang));
+    // Le mini-jeu du navigateur : le défi sans rien installer (les balles seules, pas la partie à l'identique).
+    var play = document.getElementById("play");
+    play.href = "https://play.jugg.ly/?c=" + encodeURIComponent(query.get("c"));
+    play.textContent = t[6];
+    play.hidden = false;
     text = t[3];
   } else if (/^[1-9][0-9]{0,5}$/.test(query.get("j") || "")) {
     title = t[4].replace("{n}", query.get("j"));
