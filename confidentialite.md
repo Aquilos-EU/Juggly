@@ -5,7 +5,7 @@ permalink: /confidentialite/
 
 # Juggly — Politique de confidentialité
 
-*En vigueur le 28 décembre 2026.*
+*En vigueur le 31 décembre 2026.*
 
 Juggly est un jeu de jonglage édité par AQUILOS (« nous »), société par actions simplifiée (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, France). Cette page explique quelles données le
 jeu utilise. En bref : **pas de compte Juggly, et des publicités toujours facultatives** (pour poursuivre une partie
@@ -217,7 +217,7 @@ Si cette politique change, la nouvelle version sera publiée sur cette page avec
 
 # Juggly — Privacy policy
 
-*Effective December 28, 2026.*
+*Effective December 31, 2026.*
 
 Juggly is a juggling game published by AQUILOS ("we"), a French simplified joint-stock company (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, France). This page explains what data the game uses.
 In short: **no Juggly account, and ads that are always optional** (to continue a game or double your coins),
@@ -417,7 +417,7 @@ If this policy changes, the new version will be published on this page with its 
 
 # Juggly — Política de privacidad
 
-*En vigor desde el 28 de diciembre de 2026.*
+*En vigor desde el 31 de diciembre de 2026.*
 
 Juggly es un juego de malabares publicado por AQUILOS («nosotros»), sociedad por acciones simplificada francesa (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Francia). Esta página
 explica qué datos usa el juego. En resumen: **sin cuenta de Juggly, y con anuncios siempre opcionales** (para seguir
@@ -625,7 +625,7 @@ Si esta política cambia, la nueva versión se publicará en esta página con su
 
 # Juggly — Informativa sulla privacy
 
-*In vigore dal 28 dicembre 2026.*
+*In vigore dal 31 dicembre 2026.*
 
 Juggly è un gioco di giocoleria pubblicato da AQUILOS («noi»), società per azioni semplificata francese (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Francia). Questa pagina
 spiega quali dati usa il gioco. In breve: **niente account Juggly, e pubblicità sempre facoltative** (per riprendere
@@ -836,7 +836,7 @@ Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagin
 
 # Juggly — Datenschutzerklärung
 
-*Gültig ab dem 28. Dezember 2026.*
+*Gültig ab dem 31. Dezember 2026.*
 
 Juggly ist ein Jonglierspiel von AQUILOS („wir“), einer vereinfachten Aktiengesellschaft französischen Rechts (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Frankreich). Diese Seite erklärt, welche
 Daten das Spiel verwendet. Kurz gesagt: **kein Juggly-Konto, und Werbung immer freiwillig** (um ein Spiel
