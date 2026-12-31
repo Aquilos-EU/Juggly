@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["976D3U9DH4.com.lizurey.juggly"],
+        "components": [{ "/": "/d/*" }, { "/": "/d" }]
+      }
+    ]
+  }
+}

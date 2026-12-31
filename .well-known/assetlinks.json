@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lizurey.juggly",
+      "sha256_cert_fingerprints": [
+        "96:31:28:9D:20:3B:BB:C1:2B:51:51:E0:BD:D0:3D:D2:3F:31:1B:E5:EA:3C:3D:1C:58:45:8D:51:44:95:70:31",
+        "7F:6C:B6:AE:65:4E:92:20:47:05:89:66:62:43:A7:F6:1D:28:4C:F4:53:95:44:14:34:9E:AD:54:72:E2:E7:10"
+      ]
+    }
+  }
+]

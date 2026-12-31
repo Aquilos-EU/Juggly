@@ -8,3 +8,7 @@ defaults:
       path: "confidentialite.md"
     values:
       layout: legal
+
+# Les fichiers qui relient jugg.ly au jeu installé (liens de partage) : Jekyll saute les dossiers à point.
+include:
+  - ".well-known"

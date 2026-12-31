@@ -2,6 +2,10 @@
 title: Juggly — Politique de confidentialité / Privacy policy
 permalink: /confidentialite/
 ---
+---
+title: Juggly — Politique de confidentialité / Privacy policy
+permalink: /confidentialite/
+---
 
 # Juggly — Politique de confidentialité
 
@@ -155,11 +159,21 @@ qui choisis l'application et les personnes. **Le jeu n'envoie rien lui-même** e
 lien jugg.ly/telecharger qui l'accompagne mène seulement à la page du jeu sur l'App Store ou Google Play, sans
 traceur.
 
+## Défier un ami, montrer son défi du jour
+
+À la fin d'une partie, « Défier un ami » et « Montre ton défi » ouvrent la feuille de partage de ton téléphone avec
+un court texte et un lien jugg.ly/d/ : c'est toi qui choisis l'application et les personnes, **le jeu n'envoie rien
+lui-même**. Le lien d'un duel contient la partie à rejouer (un nombre tiré au hasard, la difficulté, la fête du
+jour), ton score et le nom de ton compagnon de jeu (Larry, par exemple) : **aucun nom, aucun identifiant, rien qui
+te désigne**. Celui du défi du jour ne contient que le numéro du jour. La page jugg.ly/d/ lit le score dans le lien,
+sur l'appareil de celui qui l'ouvre, sans traceur et sans rien enregistrer.
+
 ## Âge minimum
 
 Juggly s'adresse aux joueurs de **13 ans et plus**. Nous ne collectons pas sciemment de données personnelles
 d'enfants de moins de 13 ans. Le jeu lui-même **ne demande aucune information personnelle** : pas de nom, pas d'âge,
-pas de contact, pas de photo. Il n'y a pas de lien vers des réseaux sociaux.
+pas de contact, pas de photo. Les Réglages ont trois liens vers les pages de Juggly sur Instagram, YouTube et Facebook :
+ils ouvrent ton navigateur ou l'application concernée, et le jeu ne leur transmet rien.
 
 La connexion à Google Play Jeux ou à Game Center n'est jamais obligatoire. Si le compte Google ou Apple est géré par
 des parents, ils peuvent la contrôler avec Google Family Link ou « Temps d'écran » (qui permet notamment de limiter
@@ -331,11 +345,21 @@ image (the painting, your score, the jugg.ly address) and opens your phone's sha
 people. **The game sends nothing itself** and doesn't know where the image is shared. The jugg.ly/telecharger link
 that comes with it only leads to the game's page on the App Store or Google Play, with no tracker.
 
+## Challenging a friend, showing your daily challenge
+
+At the end of a game, "Challenge a friend" and "Show your challenge" open your phone's share sheet with a short text
+and a jugg.ly/d/ link: you choose the app and the people, and **the game sends nothing itself**. A duel link holds
+the game to replay (a random number, the difficulty, the day's feast), your score and the name of your in-game
+companion (Larry, for example): **no name, no identifier, nothing that points to you**. The daily challenge link
+only holds the number of the day. The jugg.ly/d/ page reads the score from the link, on the device of whoever opens
+it, with no tracker and without storing anything.
+
 ## Children
 
 Juggly is intended for players **aged 13 and over**. We do not knowingly collect personal data from children under
 13. The game itself **does not ask for any personal information**: no name, no age, no contact details, no photos.
-There are no links to social networks.
+The Settings have three links to Juggly's pages on Instagram, YouTube and Facebook: they open your browser or the
+relevant app, and the game passes nothing on to them.
 
 Signing in to Google Play Games or Game Center is never required. If the Google or Apple account is managed by
 parents, they can control it with Google Family Link or Screen Time (which can, among other things, restrict Game
@@ -513,11 +537,21 @@ tú eliges la aplicación y las personas. **El juego no envía nada por sí mism
 El enlace jugg.ly/telecharger que la acompaña solo lleva a la página del juego en la App Store o Google Play, sin
 rastreador.
 
+## Retar a un amigo, enseñar tu reto del día
+
+Al final de una partida, «Retar a un amigo» y «Enseña tu reto» abren el menú para compartir de tu teléfono con un
+texto corto y un enlace jugg.ly/d/: tú eliges la aplicación y las personas, y **el juego no envía nada por sí
+mismo**. El enlace de un duelo contiene la partida que hay que repetir (un número al azar, la dificultad, la fiesta
+del día), tu puntuación y el nombre de tu compañero de juego (Larry, por ejemplo): **ningún nombre, ningún
+identificador, nada que te señale**. El del reto del día solo contiene el número del día. La página jugg.ly/d/ lee
+la puntuación en el enlace, en el dispositivo de quien lo abre, sin rastreador y sin guardar nada.
+
 ## Edad mínima
 
 Juggly está pensado para jugadores **de 13 años o más**. No recogemos a sabiendas datos personales de niños menores
 de 13 años. El juego en sí **no pide ninguna información personal**: ni nombre, ni edad, ni datos de contacto, ni
-fotos. No hay enlaces a redes sociales.
+fotos. Los Ajustes tienen tres enlaces a las páginas de Juggly en Instagram, YouTube y Facebook: abren tu navegador o
+la aplicación correspondiente, y el juego no les transmite nada.
 
 Iniciar sesión en Google Play Juegos o Game Center nunca es obligatorio. Si la cuenta de Google o de Apple la
 gestionan los padres, pueden controlarlo con Google Family Link o «Tiempo de uso» (que permite, entre otras cosas,
@@ -699,11 +733,21 @@ telefono: sei tu a scegliere l'app e le persone. **Il gioco non invia nulla da s
 l'immagine. Il link jugg.ly/telecharger che la accompagna porta solo alla pagina del gioco sull'App Store o su Google
 Play, senza tracciamento.
 
+## Sfidare un amico, mostrare la sfida del giorno
+
+A fine partita, «Sfida un amico» e «Mostra la tua sfida» aprono il menu di condivisione del telefono con un breve
+testo e un link jugg.ly/d/: sei tu a scegliere l'app e le persone, e **il gioco non invia nulla da solo**. Il link di
+un duello contiene la partita da rigiocare (un numero casuale, la difficoltà, la festa del giorno), il tuo punteggio
+e il nome del tuo compagno di gioco (Larry, per esempio): **nessun nome, nessun identificativo, niente che ti
+indichi**. Quello della sfida del giorno contiene solo il numero del giorno. La pagina jugg.ly/d/ legge il punteggio
+nel link, sul dispositivo di chi lo apre, senza tracciamento e senza salvare nulla.
+
 ## Età minima
 
 Juggly è destinato ai giocatori **dai 13 anni in su**. Non raccogliamo consapevolmente dati personali di bambini
-sotto i 13 anni. Il gioco in sé **non chiede alcuna informazione personale**: niente nome, età, contatti o foto. Non
-ci sono link ai social network.
+sotto i 13 anni. Il gioco in sé **non chiede alcuna informazione personale**: niente nome, età, contatti o foto. Le
+Impostazioni hanno tre link alle pagine di Juggly su Instagram, YouTube e Facebook: aprono il browser o l'app
+corrispondente, e il gioco non trasmette loro nulla.
 
 L'accesso a Google Play Giochi o a Game Center non è mai obbligatorio. Se l'account Google o Apple è gestito dai
 genitori, possono controllarlo con Google Family Link o «Tempo di utilizzo» (che permette, tra l'altro, di limitare
@@ -885,11 +929,22 @@ erstellt das Spiel ein Bild (das Bild, deine Punkte, die Adresse jugg.ly) und ö
 Du wählst die App und die Personen. **Das Spiel sendet selbst nichts** und weiß nicht, wo das Bild geteilt wird. Der
 Link jugg.ly/telecharger, der dabei ist, führt nur zur Seite des Spiels im App Store oder bei Google Play, ohne Tracker.
 
+## Einen Freund herausfordern, die Tagesherausforderung zeigen
+
+Am Ende einer Runde öffnen „Freund herausfordern“ und „Zeig deine Herausforderung“ das Teilen-Menü deines Telefons
+mit einem kurzen Text und einem Link jugg.ly/d/: Du wählst die App und die Personen, und **das Spiel sendet selbst
+nichts**. Der Link eines Duells enthält die Runde zum Nachspielen (eine Zufallszahl, den Schwierigkeitsgrad, das Fest
+des Tages), deine Punkte und den Namen deines Begleiters im Spiel (zum Beispiel Larry): **keinen Namen, keine
+Kennung, nichts, was auf dich hinweist**. Der Link der Tagesherausforderung enthält nur die Nummer des Tages. Die
+Seite jugg.ly/d/ liest die Punkte aus dem Link, auf dem Gerät dessen, der ihn öffnet, ohne Tracker und ohne etwas zu
+speichern.
+
 ## Mindestalter
 
 Juggly richtet sich an Spieler **ab 13 Jahren**. Wir erheben wissentlich keine personenbezogenen Daten von Kindern
 unter 13 Jahren. Das Spiel selbst **fragt keine persönlichen Daten ab**: keinen Namen, kein Alter, keine
-Kontaktdaten, keine Fotos. Es gibt keine Links zu sozialen Netzwerken.
+Kontaktdaten, keine Fotos. In den Einstellungen gibt es drei Links zu den Seiten von Juggly auf Instagram, YouTube und
+Facebook: Sie öffnen deinen Browser oder die jeweilige App, und das Spiel gibt nichts an sie weiter.
 
 Die Anmeldung bei Google Play Spiele oder Game Center ist nie Pflicht. Wird das Google- oder Apple-Konto von Eltern
 verwaltet, können sie sie mit Google Family Link oder „Bildschirmzeit“ steuern (womit sich unter anderem Game Center

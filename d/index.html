@@ -1,0 +1,113 @@
+<!doctype html>
+<!-- Lien des partages du jeu : le défi du jour (?j=numéro) et le duel « Bats mon score » (?c=code). Le jeu installé
+     ouvre ces adresses lui-même ; cette page ne sert qu'à ceux qui ne l'ont pas encore. Elle lit le score dans le
+     code du duel, sans rien envoyer nulle part, et montre les stores. -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juggly — Défi / Challenge</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Beat my score in Juggly, the juggling game with sports balls.">
+<link rel="icon" href="/favicon.png">
+<meta property="og:title" content="Juggly — Beat my score!">
+<meta property="og:description" content="The same game, the same balls. Can you do better?">
+<meta property="og:image" content="https://jugg.ly/assets/img/banniere.jpg">
+<script>
+  // À remplir à la mise en production, comme dans /telecharger/.
+  var STORES = { android: null, ios: null };
+</script>
+<style>
+  @font-face { font-family: "Luckiest Guy"; src: url(/assets/fonts/LuckiestGuy-Regular.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Fredoka"; src: url(/assets/fonts/Fredoka.ttf) format("truetype"); font-weight: 300 700; font-display: swap; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; color: #1D1B3A;
+    font: 400 18px/1.5 "Fredoka", system-ui, sans-serif; background: linear-gradient(#6CCBFF, #D5F3FF); text-align: center; }
+  .card { background: #fff; border: 3px solid #1D1B3A; border-radius: 24px; box-shadow: 0 6px 0 #1D1B3A; padding: 28px 24px; margin: 20px; max-width: 460px; }
+  img { width: 96px; height: 96px; border-radius: 22px; border: 3px solid #1D1B3A; }
+  h1 { font: 400 46px/1 "Luckiest Guy", sans-serif; color: #FFD23F; -webkit-text-stroke: 2px #1D1B3A; text-shadow: 0 4px 0 #1D1B3A; margin: 14px 0 6px; }
+  .stores { display: flex; flex-direction: column; gap: 12px; margin: 18px 0 8px; }
+  .store { display: block; padding: 12px 18px; border-radius: 14px; background: #1D1B3A; color: #fff; text-decoration: none; font-weight: 600; }
+  .store.soon { background: rgba(29,27,58,.6); }
+  h2 { font: 600 24px/1.25 "Fredoka", system-ui, sans-serif; margin: 10px 0 6px; }
+  a.home { color: #1D1B3A; }
+</style>
+</head>
+<body>
+<main class="card">
+  <img src="/assets/img/icone-256.png" alt="">
+  <h1>Juggly</h1>
+  <h2 id="defi" hidden></h2>
+  <p id="pitch">Le jeu de jonglage avec des balles de sport.</p>
+  <div class="stores">
+    <a class="store soon" id="android">Google Play</a>
+    <a class="store soon" id="ios">App Store</a>
+  </div>
+  <p><a class="home" href="/" id="home">jugg.ly</a></p>
+</main>
+<script>
+  var lang = (navigator.language || "en").slice(0, 2);
+  var all = {
+    fr: ["Le jeu de jonglage avec des balles de sport.", "Bientôt sur",
+      "Un ami te défie\u00a0: {s} points à battre\u202f!",
+      "La même partie que la sienne, avec les mêmes balles. Ouvre ce lien sur ton téléphone, une fois Juggly installé.",
+      "Défi du jour n°\u00a0{n}", "Une partie par jour, la même pour tout le monde. Viens comparer ton score\u202f!"],
+    en: ["The juggling game with sports balls.", "Coming soon on",
+      "A friend challenges you: {s} points to beat!",
+      "The same game they played, with the same balls. Open this link on your phone once Juggly is installed.",
+      "Daily challenge #{n}", "One game a day, the same for everyone. Come and compare your score!"],
+    es: ["El juego de malabares con pelotas deportivas.", "Muy pronto en",
+      "Un amigo te reta: ¡{s} puntos que superar!",
+      "La misma partida que la suya, con las mismas pelotas. Abre este enlace en tu móvil cuando tengas Juggly instalado.",
+      "Reto del día n.º {n}", "Una partida al día, la misma para todos. ¡Ven a comparar tu puntuación!"],
+    it: ["Il gioco di palleggi con le palline sportive.", "Presto su",
+      "Un amico ti sfida: {s} punti da battere!",
+      "La stessa partita, con le stesse palline. Apri questo link sul telefono dopo aver installato Juggly.",
+      "Sfida del giorno n. {n}", "Una partita al giorno, uguale per tutti. Vieni a confrontare il tuo punteggio!"],
+    de: ["Das Jonglierspiel mit Sportbällen.", "Bald bei",
+      "Ein Freund fordert dich heraus: {s} Punkte zu schlagen!",
+      "Dieselbe Partie, mit denselben Bällen. Öffne diesen Link auf deinem Handy, sobald Juggly installiert ist.",
+      "Tagesherausforderung Nr. {n}", "Eine Partie pro Tag, für alle dieselbe. Vergleiche deinen Punktestand!"]
+  };
+  var t = all[lang];
+  if (!t) { t = all.en; lang = "en"; }
+
+  // Le score d'un duel, lu dans son code (21 octets, voir lib/models/share_link.dart du jeu) ; null si le code
+  // est abîmé.
+  function duelScore(code) {
+    var bin;
+    try { bin = atob(code.replace(/-/g, "+").replace(/_/g, "/")); } catch (e) { return null; }
+    if (bin.length !== 21 || bin.charCodeAt(0) !== 1) return null;
+    var h = 0x2f6a7c15;
+    for (var i = 0; i < 20; i++) {
+      var b = bin.charCodeAt(i);
+      if (i === 1) b &= 0x3f;
+      h = Math.imul(h ^ b, 0x01000193) >>> 0;
+    }
+    var check = (h ^ (h >>> 16)) & 0xffff;
+    if (bin.charCodeAt(20) !== (check & 0xff) || ((bin.charCodeAt(1) >> 6) & 3) !== ((check >> 8) & 3)) return null;
+    return (bin.charCodeAt(6) << 16) | (bin.charCodeAt(7) << 8) | bin.charCodeAt(8);
+  }
+
+  var query = new URLSearchParams(location.search), title = null, text = t[0];
+  var score = query.has("c") ? duelScore(query.get("c")) : null;
+  if (score !== null) {
+    title = t[2].replace("{s}", score.toLocaleString(lang));
+    text = t[3];
+  } else if (/^[1-9][0-9]{0,5}$/.test(query.get("j") || "")) {
+    title = t[4].replace("{n}", query.get("j"));
+    text = t[5];
+  }
+  if (title) {
+    var h2 = document.getElementById("defi");
+    h2.textContent = title;
+    h2.hidden = false;
+  }
+  document.getElementById("pitch").textContent = text;
+  ["android", "ios"].forEach(function (k) {
+    var a = document.getElementById(k), name = a.textContent;
+    if (STORES[k]) { a.href = STORES[k]; a.className = "store"; }
+    else a.textContent = t[1] + " " + name;
+  });
+</script>
+</body>
+</html>
