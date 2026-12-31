@@ -164,7 +164,8 @@ traceur.
 À la fin d'une partie, « Défier un ami » et « Montre ton défi » ouvrent la feuille de partage de ton téléphone avec
 un court texte et un lien jugg.ly/d/ : c'est toi qui choisis l'application et les personnes, **le jeu n'envoie rien
 lui-même**. Le lien d'un duel contient la partie à rejouer (un nombre tiré au hasard, la difficulté, la fête du
-jour), ton score et le nom de ton compagnon de jeu (Larry, par exemple) : **aucun nom, aucun identifiant, rien qui
+jour), ton score, ton compagnon de jeu (Larry, par exemple) et son niveau, et l'habillage de ta partie (décor, balles,
+raquette, effets) : **aucun nom, aucun identifiant, rien qui
 te désigne**. Celui du défi du jour ne contient que le numéro du jour. La page jugg.ly/d/ lit le score dans le lien,
 sur l'appareil de celui qui l'ouvre, sans traceur et sans rien enregistrer.
 
@@ -349,8 +350,8 @@ that comes with it only leads to the game's page on the App Store or Google Play
 
 At the end of a game, "Challenge a friend" and "Show your challenge" open your phone's share sheet with a short text
 and a jugg.ly/d/ link: you choose the app and the people, and **the game sends nothing itself**. A duel link holds
-the game to replay (a random number, the difficulty, the day's feast), your score and the name of your in-game
-companion (Larry, for example): **no name, no identifier, nothing that points to you**. The daily challenge link
+the game to replay (a random number, the difficulty, the day's feast), your score, your in-game companion (Larry,
+for example) and its level, and the look of your game (background, balls, paddle, effects): **no name, no identifier, nothing that points to you**. The daily challenge link
 only holds the number of the day. The jugg.ly/d/ page reads the score from the link, on the device of whoever opens
 it, with no tracker and without storing anything.
 
@@ -542,7 +543,8 @@ rastreador.
 Al final de una partida, «Retar a un amigo» y «Enseña tu reto» abren el menú para compartir de tu teléfono con un
 texto corto y un enlace jugg.ly/d/: tú eliges la aplicación y las personas, y **el juego no envía nada por sí
 mismo**. El enlace de un duelo contiene la partida que hay que repetir (un número al azar, la dificultad, la fiesta
-del día), tu puntuación y el nombre de tu compañero de juego (Larry, por ejemplo): **ningún nombre, ningún
+del día), tu puntuación, tu compañero de juego (Larry, por ejemplo) y su nivel, y el aspecto de tu partida (decorado,
+pelotas, raqueta, efectos): **ningún nombre, ningún
 identificador, nada que te señale**. El del reto del día solo contiene el número del día. La página jugg.ly/d/ lee
 la puntuación en el enlace, en el dispositivo de quien lo abre, sin rastreador y sin guardar nada.
 
@@ -738,7 +740,8 @@ Play, senza tracciamento.
 A fine partita, «Sfida un amico» e «Mostra la tua sfida» aprono il menu di condivisione del telefono con un breve
 testo e un link jugg.ly/d/: sei tu a scegliere l'app e le persone, e **il gioco non invia nulla da solo**. Il link di
 un duello contiene la partita da rigiocare (un numero casuale, la difficoltà, la festa del giorno), il tuo punteggio
-e il nome del tuo compagno di gioco (Larry, per esempio): **nessun nome, nessun identificativo, niente che ti
+il tuo compagno di gioco (Larry, per esempio) e il suo livello, e l'aspetto della tua partita (sfondo, palline,
+racchetta, effetti): **nessun nome, nessun identificativo, niente che ti
 indichi**. Quello della sfida del giorno contiene solo il numero del giorno. La pagina jugg.ly/d/ legge il punteggio
 nel link, sul dispositivo di chi lo apre, senza tracciamento e senza salvare nulla.
 
@@ -934,7 +937,8 @@ Link jugg.ly/telecharger, der dabei ist, führt nur zur Seite des Spiels im App 
 Am Ende einer Runde öffnen „Freund herausfordern“ und „Zeig deine Herausforderung“ das Teilen-Menü deines Telefons
 mit einem kurzen Text und einem Link jugg.ly/d/: Du wählst die App und die Personen, und **das Spiel sendet selbst
 nichts**. Der Link eines Duells enthält die Runde zum Nachspielen (eine Zufallszahl, den Schwierigkeitsgrad, das Fest
-des Tages), deine Punkte und den Namen deines Begleiters im Spiel (zum Beispiel Larry): **keinen Namen, keine
+des Tages), deine Punkte, deinen Begleiter im Spiel (zum Beispiel Larry) und sein Level sowie das Aussehen deiner
+Runde (Kulisse, Bälle, Schläger, Effekte): **keinen Namen, keine
 Kennung, nichts, was auf dich hinweist**. Der Link der Tagesherausforderung enthält nur die Nummer des Tages. Die
 Seite jugg.ly/d/ liest die Punkte aus dem Link, auf dem Gerät dessen, der ihn öffnet, ohne Tracker und ohne etwas zu
 speichern.
