@@ -5,7 +5,7 @@ permalink: /confidentialite/
 
 # Juggly — Politique de confidentialité
 
-*En vigueur le 31 décembre 2026.*
+*En vigueur le 1ᵉʳ janvier 2027.*
 
 Juggly est un jeu de jonglage édité par AQUILOS (« nous »), société par actions simplifiée (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, France). Cette page explique quelles données le
 jeu utilise. En bref : **pas de compte Juggly, et des publicités toujours facultatives** (pour poursuivre une partie
@@ -180,6 +180,19 @@ récompense. Le code dit qui a invité, rien d'autre. Chaque ligne est effacée 
 viennent d'une même adresse IP, sous forme hachée, comme pour les idées. Si tu ne partages
 aucun lien et n'ouvres pas cette fiche, aucun code n'est créé et rien n'est envoyé.
 
+## Groupes d'amis
+
+Dans Records, « Groupes d'amis » permet de créer un groupe ou d'en rejoindre un par son code de 8 caractères, pour
+avoir un classement entre vous sur le défi du jour et celui de la semaine. Il n'y a **aucun texte libre** : le nom
+du groupe et ton surnom (« Panda Agile ») sont composés dans des listes du jeu, et voyagent sous forme de numéros.
+Le relais de Juggly chez **Cloudflare** (le même que pour les idées) garde, pour chaque membre d'un groupe : une
+empreinte de la clé tirée au hasard sur ton téléphone (jamais la clé), ton surnom, ton compagnon et son niveau, et ton
+meilleur score du jour et de la semaine. **Ni nom, ni e-mail, ni adresse IP, ni identifiant publicitaire.** Seuls
+les membres d'un groupe voient son classement. Un score ne s'affiche que pendant son jour ou sa semaine, et il est
+remis à zéro au bout de 8 jours au plus ; quitter un groupe efface ta ligne aussitôt, et un groupe sans partie depuis
+90 jours est effacé. Pour limiter les abus, un compteur d'un jour retient combien de groupes sont créés ou rejoints
+depuis une même adresse IP, sous forme hachée. Si tu ne crées ni ne rejoins aucun groupe, rien n'est envoyé.
+
 ## Âge minimum
 
 Juggly s'adresse aux joueurs de **13 ans et plus**. Nous ne collectons pas sciemment de données personnelles
@@ -217,7 +230,7 @@ Si cette politique change, la nouvelle version sera publiée sur cette page avec
 
 # Juggly — Privacy policy
 
-*Effective December 31, 2026.*
+*Effective January 1, 2027.*
 
 Juggly is a juggling game published by AQUILOS ("we"), a French simplified joint-stock company (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, France). This page explains what data the game uses.
 In short: **no Juggly account, and ads that are always optional** (to continue a game or double your coins),
@@ -381,6 +394,19 @@ nothing else. Each line is deleted after 12 months. To limit abuse, a one-day co
 from the same IP address, in hashed form, as for ideas. If you share no link and never open this page, no code is created
 and nothing is sent.
 
+## Friend groups
+
+In Records, "Friend groups" lets you create a group or join one with its 8-character code, to get a leaderboard
+among yourselves on the daily and weekly challenges. There is **no free text**: the group's name and your nickname
+("Agile Panda") are composed from lists in the game, and travel as numbers. Juggly's relay at **Cloudflare** (the
+same one as for ideas) keeps, for each member of a group: a fingerprint of the key drawn at random on your phone
+(never the key), your nickname, your companion and its level, and your best score of the day and of the week. **No
+name, no e-mail, no IP address, no advertising identifier.** Only the members of a group see its leaderboard. A
+score is only shown during its day or its week, and is reset after 8 days at most; leaving a group deletes your line
+at once, and a group with no game for 90 days is deleted. To limit abuse, a one-day counter remembers how many groups
+are created or joined from the same IP address, in hashed form. If you neither create nor join a group, nothing is
+sent.
+
 ## Children
 
 Juggly is intended for players **aged 13 and over**. We do not knowingly collect personal data from children under
@@ -417,7 +443,7 @@ If this policy changes, the new version will be published on this page with its 
 
 # Juggly — Política de privacidad
 
-*En vigor desde el 31 de diciembre de 2026.*
+*En vigor desde el 1 de enero de 2027.*
 
 Juggly es un juego de malabares publicado por AQUILOS («nosotros»), sociedad por acciones simplificada francesa (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Francia). Esta página
 explica qué datos usa el juego. En resumen: **sin cuenta de Juggly, y con anuncios siempre opcionales** (para seguir
@@ -588,6 +614,19 @@ invitó, nada más. Cada línea se borra a los 12 meses. Para limitar los abusos
 desde una misma dirección IP, en forma cifrada (hash), como para las ideas. Si no compartes ningún enlace ni abres esta ficha, no se crea
 ningún código y no se envía nada.
 
+## Grupos de amigos
+
+En Récords, «Grupos de amigos» permite crear un grupo o unirse a uno con su código de 8 caracteres, para tener una
+clasificación entre vosotros en el desafío del día y el de la semana. No hay **ningún texto libre**: el nombre del
+grupo y tu apodo («Panda Ágil») se componen con listas del juego y viajan en forma de números. El relé de Juggly en
+**Cloudflare** (el mismo que para las ideas) guarda, por cada miembro de un grupo: una huella de la clave generada
+al azar en tu teléfono (nunca la clave), tu apodo, tu compañero y su nivel, y tu mejor puntuación del día y de la
+semana. **Ni nombre, ni correo, ni dirección IP, ni identificador publicitario.** Solo los miembros de un grupo ven
+su clasificación. Una puntuación solo se muestra durante su día o su semana, y se pone a cero al cabo de 8 días como
+máximo; salir de un grupo borra tu línea al instante, y un grupo sin partidas durante 90 días se borra. Para limitar
+los abusos, un contador de un día recuerda cuántos grupos se crean o se unen desde una misma dirección IP, en forma
+cifrada. Si no creas ni te unes a ningún grupo, no se envía nada.
+
 ## Edad mínima
 
 Juggly está pensado para jugadores **de 13 años o más**. No recogemos a sabiendas datos personales de niños menores
@@ -625,7 +664,7 @@ Si esta política cambia, la nueva versión se publicará en esta página con su
 
 # Juggly — Informativa sulla privacy
 
-*In vigore dal 31 dicembre 2026.*
+*In vigore dal 1º gennaio 2027.*
 
 Juggly è un gioco di giocoleria pubblicato da AQUILOS («noi»), società per azioni semplificata francese (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Francia). Questa pagina
 spiega quali dati usa il gioco. In breve: **niente account Juggly, e pubblicità sempre facoltative** (per riprendere
@@ -799,6 +838,20 @@ darti la tua ricompensa. Il codice dice chi ha invitato, nient'altro. Ogni riga 
 arrivano dallo stesso indirizzo IP, in forma di hash, come per le idee. Se non
 condividi nessun link e non apri questa scheda, nessun codice viene creato e nulla viene inviato.
 
+## Gruppi di amici
+
+In Record, «Gruppi di amici» permette di creare un gruppo o di entrare in uno con il suo codice di 8 caratteri, per
+avere una classifica tra di voi sulla sfida del giorno e su quella della settimana. Non c'è **nessun testo libero**:
+il nome del gruppo e il tuo soprannome («Panda Agile») sono composti con liste del gioco e viaggiano sotto forma di
+numeri. Il relè di Juggly presso **Cloudflare** (lo stesso delle idee) conserva, per ogni membro di un gruppo:
+un'impronta della chiave estratta a caso sul tuo telefono (mai la chiave), il tuo soprannome, il tuo compagno e il
+suo livello, e il tuo miglior punteggio del giorno e della settimana. **Né nome, né e-mail, né indirizzo IP, né
+identificatore pubblicitario.** Solo i membri di un gruppo vedono la sua classifica. Un punteggio è mostrato solo
+durante il suo giorno o la sua settimana, ed è azzerato dopo 8 giorni al massimo; uscire da un gruppo cancella subito
+la tua riga, e un gruppo senza partite da 90 giorni viene cancellato. Per limitare gli abusi, un contatore di un
+giorno ricorda quanti gruppi vengono creati o raggiunti da uno stesso indirizzo IP, in forma cifrata. Se non crei e
+non entri in nessun gruppo, non viene inviato nulla.
+
 ## Età minima
 
 Juggly è destinato ai giocatori **dai 13 anni in su**. Non raccogliamo consapevolmente dati personali di bambini
@@ -836,7 +889,7 @@ Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagin
 
 # Juggly — Datenschutzerklärung
 
-*Gültig ab dem 31. Dezember 2026.*
+*Gültig ab dem 1. Januar 2027.*
 
 Juggly ist ein Jonglierspiel von AQUILOS („wir“), einer vereinfachten Aktiengesellschaft französischen Rechts (SIREN 878 159 300, 6 rue du Clos l'Évêque, 28000 Chartres, Frankreich). Diese Seite erklärt, welche
 Daten das Spiel verwendet. Kurz gesagt: **kein Juggly-Konto, und Werbung immer freiwillig** (um ein Spiel
@@ -1011,6 +1064,21 @@ Freunde über deinen Code angekommen sind, um dir deine Belohnung zu geben. Der 
 nichts. Jede Zeile wird nach 12 Monaten gelöscht. Gegen Missbrauch merkt sich ein Zähler einen Tag lang, wie viele Meldungen
 von derselben IP-Adresse kommen, in gehashter Form, wie bei den Ideen. Teilst du keinen Link und öffnest du diese Karte nie, wird kein Code
 erzeugt und nichts gesendet.
+
+## Freundesgruppen
+
+Unter Rekorde kannst du mit „Freundesgruppen“ eine Gruppe gründen oder einer mit ihrem 8-stelligen Code beitreten,
+um eine Rangliste unter euch für die Tageschallenge und die Wochenchallenge zu haben. Es gibt **keinen freien
+Text**: Der Name der Gruppe und dein Spitzname („Flinker Panda“) werden aus Listen des Spiels zusammengesetzt und
+als Nummern übertragen. Das Relais von Juggly bei **Cloudflare** (dasselbe wie für die Ideen) speichert für jedes
+Mitglied einer Gruppe: einen Fingerabdruck des Schlüssels, der auf deinem Handy zufällig erzeugt wurde (nie den
+Schlüssel), deinen Spitznamen, deinen Begleiter und sein Level sowie deinen besten Punktestand des Tages und der
+Woche. **Kein Name, keine E-Mail, keine IP-Adresse, keine Werbe-ID.** Nur die Mitglieder einer Gruppe sehen ihre
+Rangliste. Ein Punktestand wird nur an seinem Tag oder in seiner Woche angezeigt und spätestens nach 8 Tagen auf
+null gesetzt; wenn du eine Gruppe verlässt, wird deine Zeile sofort gelöscht, und eine Gruppe ohne Runde seit
+90 Tagen wird gelöscht. Um Missbrauch zu begrenzen, merkt sich ein Zähler einen Tag lang, wie viele Gruppen von
+derselben IP-Adresse aus gegründet oder betreten werden, in gehashter Form. Wenn du weder eine Gruppe gründest noch
+einer beitrittst, wird nichts gesendet.
 
 ## Mindestalter
 
