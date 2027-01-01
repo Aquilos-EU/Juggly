@@ -145,6 +145,13 @@ demande l'heure au relais de Juggly chez **Cloudflare** (le même que pour les i
 le jeu. Cette demande est **vide** : rien ne part, pas même la version du jeu, et le relais ne garde rien. Comme pour
 toute connexion, Cloudflare voit ton adresse IP. Sans réseau, le jeu se sert de l'horloge du téléphone.
 
+## Rappels
+
+Si tu l'acceptes, le jeu t'envoie des rappels : ton cadeau du jour, une fête ou une saison qui s'ouvre, tes vies
+revenues. Un par jour au plus. C'est ton téléphone qui les prépare et les affiche, tout seul : rien ne part sur
+Internet, le jeu ne reçoit aucun identifiant pour t'envoyer des messages, et aucun serveur ne sait que tu as dit oui.
+Tu les arrêtes quand tu veux dans les réglages du jeu ou dans ceux de ton téléphone.
+
 ## Animations et musiques téléchargées
 
 Pour rester légère, l'application ne contient pas toutes ses animations ni toutes ses musiques : une grande partie se
@@ -368,6 +375,13 @@ So that the daily gift, missions and challenges can't be cheated by changing the
 relay at **Cloudflare** (the same one as for ideas) for the time when you open or come back to the game. This request
 is **empty**: nothing is sent, not even the game version, and the relay keeps nothing. As with any connection,
 Cloudflare sees your IP address. Without a network, the game uses the phone's clock.
+
+## Reminders
+
+If you agree, the game sends you reminders: your daily gift, a festive world or a season opening, your lives being
+back. One a day at most. Your phone prepares and shows them on its own: nothing goes over the Internet, the game
+receives no identifier to message you with, and no server knows you said yes. You can stop them whenever you like in
+the game's settings or in your phone's.
 
 ## Downloaded animations
 
@@ -594,6 +608,13 @@ Para que el regalo del día, las misiones y los desafíos no se puedan trucar ca
 pide la hora al relé de Juggly en **Cloudflare** (el mismo que para las ideas) al abrir el juego y al volver a él.
 Esta petición está **vacía**: no se envía nada, ni siquiera la versión del juego, y el relé no guarda nada. Como en
 cualquier conexión, Cloudflare ve tu dirección IP. Sin red, el juego usa el reloj del teléfono.
+
+## Avisos
+
+Si lo aceptas, el juego te envía avisos: tu regalo del día, un mundo festivo o una temporada que abre, tus vidas de
+vuelta. Uno al día como mucho. Los prepara y los muestra tu teléfono, por sí solo: nada sale a Internet, el juego no
+recibe ningún identificador para enviarte mensajes y ningún servidor sabe que dijiste que sí. Puedes pararlos cuando
+quieras en los ajustes del juego o en los de tu teléfono.
 
 ## Animaciones descargadas
 
@@ -826,6 +847,13 @@ chiede l'ora al relay di Juggly su **Cloudflare** (lo stesso delle idee) quando 
 richiesta è **vuota**: non parte nulla, nemmeno la versione del gioco, e il relay non conserva nulla. Come per ogni
 connessione, Cloudflare vede il tuo indirizzo IP. Senza rete, il gioco usa l'orologio del telefono.
 
+## Promemoria
+
+Se accetti, il gioco ti manda dei promemoria: il tuo regalo del giorno, un mondo in festa o una stagione che apre,
+le tue vite tornate. Uno al giorno al massimo. Li prepara e li mostra il tuo telefono, da solo: niente passa da
+Internet, il gioco non riceve alcun identificativo per mandarti messaggi e nessun server sa che hai detto sì. Li
+fermi quando vuoi dalle impostazioni del gioco o da quelle del telefono.
+
 ## Animazioni scaricate
 
 Per restare leggera, l'app non contiene tutte le sue animazioni: quelle della maggior parte dei boss e dei compagni si
@@ -1057,6 +1085,13 @@ lassen, fragt das Spiel beim Öffnen und bei der Rückkehr ins Spiel die Uhrzeit
 ab (demselben wie für die Ideen). Diese Anfrage ist **leer**: Es wird nichts gesendet, nicht einmal die Spielversion,
 und das Relay speichert nichts. Wie bei jeder Verbindung sieht Cloudflare deine IP-Adresse. Ohne Netz nutzt das Spiel
 die Uhr des Handys.
+
+## Erinnerungen
+
+Wenn du zustimmst, schickt dir das Spiel Erinnerungen: dein Tagesgeschenk, eine Festwelt oder eine Saison, die
+öffnet, deine Leben, die zurück sind. Höchstens eine pro Tag. Dein Handy bereitet sie selbst vor und zeigt sie an:
+Nichts geht ins Internet, das Spiel erhält keine Kennung, um dir Nachrichten zu schicken, und kein Server weiß, dass
+du Ja gesagt hast. Du kannst sie jederzeit in den Einstellungen des Spiels oder deines Handys abschalten.
 
 ## Heruntergeladene Animationen
 
