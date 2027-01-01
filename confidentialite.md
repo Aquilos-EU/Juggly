@@ -114,7 +114,8 @@ Si tu acceptes, le jeu envoie au service **TelemetryDeck** (TelemetryDeck GmbH, 
   les étapes franchies une première fois (première partie, premier niveau gagné, premier achat), le prix affiché d'un
   achat en argent réel, les demandes d'avis, et pour un partage sa sorte, s'il est allé au bout et le nom de
   l'application choisie, jamais les personnes ;
-- des informations techniques : version du jeu, système, modèle d'appareil, langue.
+- des informations techniques : version du jeu, système, modèle d'appareil, langue, et les erreurs du jeu quand il y en a
+  (la sorte d'erreur et l'endroit du code où elle est arrivée).
 
 Ces statistiques sont rattachées à un **identifiant tiré au hasard** sur ton appareil, sans lien avec ton compte
 Google Play Jeux ou Game Center, ni avec RevenueCat ou l'identifiant publicitaire. Il est haché avant l'envoi.
@@ -337,7 +338,8 @@ If you agree, the game sends the following to **TelemetryDeck** (TelemetryDeck G
   reach for the first time (first game, first level won, first purchase), the displayed price of a real-money
   purchase, review prompts, and for a share its kind, whether it went through and the name of the app you chose,
   never the people;
-- technical information: game version, operating system, device model, language.
+- technical information: game version, operating system, device model, language, and the game's errors when there
+  are any (the kind of error and where in the code it happened).
 
 These statistics are linked to an **identifier drawn at random** on your device, unrelated to your Google Play
 Games or Game Center account, RevenueCat or the advertising identifier. It is hashed before being sent. No name, no
@@ -560,7 +562,8 @@ Si aceptas, el juego envía al servicio **TelemetryDeck** (TelemetryDeck GmbH, A
   entonces, las etapas que alcanzas por primera vez (primera partida, primer nivel ganado, primera compra), el precio
   mostrado de una compra con dinero real, las peticiones de valoración y, al compartir, qué compartes, si llegó hasta
   el final y el nombre de la aplicación elegida, nunca las personas;
-- información técnica: versión del juego, sistema, modelo del dispositivo, idioma.
+- información técnica: versión del juego, sistema, modelo del dispositivo, idioma, y los errores del juego cuando
+  los hay (el tipo de error y el lugar del código donde ocurrió).
 
 Estas estadísticas están vinculadas a un **identificador generado al azar** en tu dispositivo, sin relación con tu
 cuenta de Google Play Juegos o Game Center, ni con RevenueCat o el identificador publicitario. Se cifra (hash) antes
@@ -789,7 +792,8 @@ Se accetti, il gioco invia al servizio **TelemetryDeck** (TelemetryDeck GmbH, Ge
   passati da allora, le tappe raggiunte per la prima volta (prima partita, primo livello vinto, primo acquisto), il
   prezzo mostrato di un acquisto con denaro reale, le richieste di recensione e, per una condivisione, il tipo, se è
   andata a buon fine e il nome dell'app scelta, mai le persone;
-- informazioni tecniche: versione del gioco, sistema, modello del dispositivo, lingua.
+- informazioni tecniche: versione del gioco, sistema, modello del dispositivo, lingua, e gli errori del gioco quando
+  ce ne sono (il tipo di errore e il punto del codice in cui è avvenuto).
 
 Queste statistiche sono legate a un **identificativo estratto a caso** sul tuo dispositivo, senza legami con il tuo
 account Google Play Giochi o Game Center, con RevenueCat o con l'identificativo pubblicitario. Viene cifrato (hash)
@@ -1018,7 +1022,8 @@ Wenn du zustimmst, sendet das Spiel an den Dienst **TelemetryDeck** (TelemetryDe
   seitdem, die Etappen, die du zum ersten Mal erreichst (erste Partie, erstes gewonnenes Level, erster Kauf), der
   angezeigte Preis eines Kaufs mit echtem Geld, die Bitten um eine Bewertung und beim Teilen die Art, ob es
   abgeschlossen wurde und der Name der gewählten App, nie die Personen;
-- technische Angaben: Spielversion, Betriebssystem, Gerätemodell, Sprache.
+- technische Angaben: Spielversion, Betriebssystem, Gerätemodell, Sprache und die Fehler des Spiels, wenn es
+  welche gibt (die Art des Fehlers und die Stelle im Code, an der er auftrat).
 
 Diese Statistiken hängen an einer **zufällig erzeugten Kennung** auf deinem Gerät, ohne Verbindung zu deinem Google
 Play Spiele- oder Game-Center-Konto, zu RevenueCat oder zur Werbe-ID. Sie wird vor dem Senden gehasht. Kein Name,
