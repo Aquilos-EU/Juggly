@@ -110,6 +110,10 @@ Si tu acceptes, le jeu envoie au service **TelemetryDeck** (TelemetryDeck GmbH, 
 - ton usage du jeu : écrans ouverts, réglages changés, pubs récompensées proposées et regardées, achats dans la
   boutique (article, pièces ou argent), trophées gagnés, et un résumé de ta progression par tranches (nombre de
   parties, pièces, étoiles) ;
+- tes premiers pas et tes partages : la semaine de ta première ouverture du jeu et le nombre de jours écoulés depuis,
+  les étapes franchies une première fois (première partie, premier niveau gagné, premier achat), le prix affiché d'un
+  achat en argent réel, les demandes d'avis, et pour un partage sa sorte, s'il est allé au bout et le nom de
+  l'application choisie, jamais les personnes ;
 - des informations techniques : version du jeu, système, modèle d'appareil, langue.
 
 Ces statistiques sont rattachées à un **identifiant tiré au hasard** sur ton appareil, sans lien avec ton compte
@@ -151,7 +155,8 @@ des images fixes, et certains mondes sont sans musique.
 
 Le jour de Holi, la carte de fin peut montrer le tableau peint pendant la partie. Si tu touches « Partager », le jeu
 crée une image (le tableau, ton score, l'adresse jugg.ly) et ouvre la feuille de partage de ton téléphone : c'est toi
-qui choisis l'application et les personnes. **Le jeu n'envoie rien lui-même** et ne sait pas où l'image est partagée. Le
+qui choisis l'application et les personnes. **Le jeu n'envoie rien lui-même** et ne sait pas à qui tu l'envoies. Si tu as accepté les
+statistiques anonymes, il note seulement si le partage est allé au bout et le nom de l'application choisie. Le
 lien jugg.ly/telecharger qui l'accompagne mène seulement à la page du jeu sur l'App Store ou Google Play, sans
 traceur.
 
@@ -328,6 +333,10 @@ If you agree, the game sends the following to **TelemetryDeck** (TelemetryDeck G
   ended the game, World Tour level and stars, lives lost, progress towards the level's goal, power-ups granted and used;
 - how you use the game: screens opened, settings changed, rewarded ads offered and watched, shop purchases (item,
   coins or money), trophies earned, and a summary of your progress in ranges (games played, coins, stars);
+- your first steps and your shares: the week you first opened the game and the number of days since, the steps you
+  reach for the first time (first game, first level won, first purchase), the displayed price of a real-money
+  purchase, review prompts, and for a share its kind, whether it went through and the name of the app you chose,
+  never the people;
 - technical information: game version, operating system, device model, language.
 
 These statistics are linked to an **identifier drawn at random** on your device, unrelated to your Google Play
@@ -367,7 +376,8 @@ sees your IP address. Without a network, the game is played with still images.
 
 On Holi, the end-of-game card can show the painting made during the game. If you tap "Share", the game creates an
 image (the painting, your score, the jugg.ly address) and opens your phone's share sheet: you choose the app and the
-people. **The game sends nothing itself** and doesn't know where the image is shared. The jugg.ly/telecharger link
+people. **The game sends nothing itself** and doesn't know who you send it to. If you agreed to anonymous
+statistics, it only notes whether the share went through and the name of the app you chose. The jugg.ly/telecharger link
 that comes with it only leads to the game's page on the App Store or Google Play, with no tracker.
 
 ## Challenging a friend, showing your daily challenge
@@ -546,6 +556,10 @@ Si aceptas, el juego envía al servicio **TelemetryDeck** (TelemetryDeck GmbH, A
 - tu uso del juego: pantallas abiertas, ajustes cambiados, anuncios con recompensa ofrecidos y vistos, compras en la
   tienda (artículo, monedas o dinero), trofeos ganados y un resumen de tu progreso por tramos (partidas, monedas,
   estrellas);
+- tus primeros pasos y lo que compartes: la semana en que abriste el juego por primera vez y los días pasados desde
+  entonces, las etapas que alcanzas por primera vez (primera partida, primer nivel ganado, primera compra), el precio
+  mostrado de una compra con dinero real, las peticiones de valoración y, al compartir, qué compartes, si llegó hasta
+  el final y el nombre de la aplicación elegida, nunca las personas;
 - información técnica: versión del juego, sistema, modelo del dispositivo, idioma.
 
 Estas estadísticas están vinculadas a un **identificador generado al azar** en tu dispositivo, sin relación con tu
@@ -586,7 +600,8 @@ sobre tu partida. Como en cualquier conexión, Cloudflare ve tu dirección IP. S
 
 El día de Holi, la tarjeta de fin de partida puede mostrar el cuadro pintado durante la partida. Si tocas «Compartir»,
 el juego crea una imagen (el cuadro, tu puntuación, la dirección jugg.ly) y abre el menú para compartir de tu teléfono:
-tú eliges la aplicación y las personas. **El juego no envía nada por sí mismo** y no sabe dónde se comparte la imagen.
+tú eliges la aplicación y las personas. **El juego no envía nada por sí mismo** y no sabe a quién la envías. Si aceptaste las
+estadísticas anónimas, solo anota si llegó hasta el final y el nombre de la aplicación elegida.
 El enlace jugg.ly/telecharger que la acompaña solo lleva a la página del juego en la App Store o Google Play, sin
 rastreador.
 
@@ -770,6 +785,10 @@ Se accetti, il gioco invia al servizio **TelemetryDeck** (TelemetryDeck GmbH, Ge
 - il tuo uso del gioco: schermate aperte, impostazioni cambiate, pubblicità con premio proposte e guardate, acquisti
   nel negozio (articolo, monete o denaro), trofei ottenuti e un riepilogo dei progressi per fasce (partite, monete,
   stelle);
+- i tuoi primi passi e le tue condivisioni: la settimana in cui hai aperto il gioco per la prima volta e i giorni
+  passati da allora, le tappe raggiunte per la prima volta (prima partita, primo livello vinto, primo acquisto), il
+  prezzo mostrato di un acquisto con denaro reale, le richieste di recensione e, per una condivisione, il tipo, se è
+  andata a buon fine e il nome dell'app scelta, mai le persone;
 - informazioni tecniche: versione del gioco, sistema, modello del dispositivo, lingua.
 
 Queste statistiche sono legate a un **identificativo estratto a caso** sul tuo dispositivo, senza legami con il tuo
@@ -810,8 +829,8 @@ partita. Come per ogni connessione, Cloudflare vede il tuo indirizzo IP. Senza r
 
 Il giorno di Holi, la scheda di fine partita può mostrare il quadro dipinto durante la partita. Se tocchi «Condividi»,
 il gioco crea un'immagine (il quadro, il tuo punteggio, l'indirizzo jugg.ly) e apre il menu di condivisione del
-telefono: sei tu a scegliere l'app e le persone. **Il gioco non invia nulla da solo** e non sa dove viene condivisa
-l'immagine. Il link jugg.ly/telecharger che la accompagna porta solo alla pagina del gioco sull'App Store o su Google
+telefono: sei tu a scegliere l'app e le persone. **Il gioco non invia nulla da solo** e non sa a chi la invii. Se hai accettato le
+statistiche anonime, annota solo se la condivisione è andata a buon fine e il nome dell'app scelta. Il link jugg.ly/telecharger che la accompagna porta solo alla pagina del gioco sull'App Store o su Google
 Play, senza tracciamento.
 
 ## Sfidare un amico, mostrare la sfida del giorno
@@ -995,6 +1014,10 @@ Wenn du zustimmst, sendet das Spiel an den Dienst **TelemetryDeck** (TelemetryDe
 - deine Nutzung des Spiels: geöffnete Bildschirme, geänderte Einstellungen, angebotene und angesehene
   Belohnungsvideos, Käufe im Shop (Artikel, Münzen oder Geld), gewonnene Trophäen und eine Zusammenfassung deines
   Fortschritts in Stufen (Spiele, Münzen, Sterne);
+- deine ersten Schritte und was du teilst: die Woche, in der du das Spiel zum ersten Mal geöffnet hast, und die Tage
+  seitdem, die Etappen, die du zum ersten Mal erreichst (erste Partie, erstes gewonnenes Level, erster Kauf), der
+  angezeigte Preis eines Kaufs mit echtem Geld, die Bitten um eine Bewertung und beim Teilen die Art, ob es
+  abgeschlossen wurde und der Name der gewählten App, nie die Personen;
 - technische Angaben: Spielversion, Betriebssystem, Gerätemodell, Sprache.
 
 Diese Statistiken hängen an einer **zufällig erzeugten Kennung** auf deinem Gerät, ohne Verbindung zu deinem Google
@@ -1036,7 +1059,8 @@ Wie bei jeder Verbindung sieht Cloudflare deine IP-Adresse. Ohne Netz wird mit f
 
 An Holi kann die Karte am Ende der Runde das Bild zeigen, das du beim Spielen gemalt hast. Tippst du auf „Teilen“,
 erstellt das Spiel ein Bild (das Bild, deine Punkte, die Adresse jugg.ly) und öffnet das Teilen-Menü deines Telefons:
-Du wählst die App und die Personen. **Das Spiel sendet selbst nichts** und weiß nicht, wo das Bild geteilt wird. Der
+Du wählst die App und die Personen. **Das Spiel sendet selbst nichts** und weiß nicht, an wen du es schickst. Wenn du den
+anonymen Statistiken zugestimmt hast, merkt es sich nur, ob das Teilen abgeschlossen wurde und den Namen der gewählten App. Der
 Link jugg.ly/telecharger, der dabei ist, führt nur zur Seite des Spiels im App Store oder bei Google Play, ohne Tracker.
 
 ## Einen Freund herausfordern, die Tageschallenge zeigen
