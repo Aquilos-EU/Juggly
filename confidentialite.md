@@ -112,7 +112,8 @@ Si tu acceptes, le jeu envoie au service **TelemetryDeck** (TelemetryDeck GmbH, 
   parties, pièces, étoiles) ;
 - tes premiers pas et tes partages : la semaine de ta première ouverture du jeu et le nombre de jours écoulés depuis,
   les étapes franchies une première fois (première partie, premier niveau gagné, premier achat), le prix affiché d'un
-  achat en argent réel, les demandes d'avis, et pour un partage sa sorte, s'il est allé au bout et le nom de
+  achat en argent réel, les demandes d'avis, d'où vient l'installation (le lien ou la campagne qui
+  t'a mené à la fiche du jeu, d'après Google Play ou Apple, sans identifiant publicitaire), et pour un partage sa sorte, s'il est allé au bout et le nom de
   l'application choisie, jamais les personnes ;
 - des informations techniques : version du jeu, système, modèle d'appareil, langue, et les erreurs du jeu quand il y en a
   (la sorte d'erreur et l'endroit du code où elle est arrivée).
@@ -336,7 +337,8 @@ If you agree, the game sends the following to **TelemetryDeck** (TelemetryDeck G
   coins or money), trophies earned, and a summary of your progress in ranges (games played, coins, stars);
 - your first steps and your shares: the week you first opened the game and the number of days since, the steps you
   reach for the first time (first game, first level won, first purchase), the displayed price of a real-money
-  purchase, review prompts, and for a share its kind, whether it went through and the name of the app you chose,
+  purchase, review prompts, where the install came from (the link or campaign that
+  led you to the game's store page, according to Google Play or Apple, with no advertising identifier), and for a share its kind, whether it went through and the name of the app you chose,
   never the people;
 - technical information: game version, operating system, device model, language, and the game's errors when there
   are any (the kind of error and where in the code it happened).
@@ -560,7 +562,8 @@ Si aceptas, el juego envía al servicio **TelemetryDeck** (TelemetryDeck GmbH, A
   estrellas);
 - tus primeros pasos y lo que compartes: la semana en que abriste el juego por primera vez y los días pasados desde
   entonces, las etapas que alcanzas por primera vez (primera partida, primer nivel ganado, primera compra), el precio
-  mostrado de una compra con dinero real, las peticiones de valoración y, al compartir, qué compartes, si llegó hasta
+  mostrado de una compra con dinero real, las peticiones de valoración, de dónde viene la instalación (el enlace o la campaña que
+  te llevó a la ficha del juego, según Google Play o Apple, sin identificador publicitario) y, al compartir, qué compartes, si llegó hasta
   el final y el nombre de la aplicación elegida, nunca las personas;
 - información técnica: versión del juego, sistema, modelo del dispositivo, idioma, y los errores del juego cuando
   los hay (el tipo de error y el lugar del código donde ocurrió).
@@ -790,7 +793,8 @@ Se accetti, il gioco invia al servizio **TelemetryDeck** (TelemetryDeck GmbH, Ge
   stelle);
 - i tuoi primi passi e le tue condivisioni: la settimana in cui hai aperto il gioco per la prima volta e i giorni
   passati da allora, le tappe raggiunte per la prima volta (prima partita, primo livello vinto, primo acquisto), il
-  prezzo mostrato di un acquisto con denaro reale, le richieste di recensione e, per una condivisione, il tipo, se è
+  prezzo mostrato di un acquisto con denaro reale, le richieste di recensione, da dove arriva l'installazione (il link o la campagna che
+  ti ha portato alla scheda del gioco, secondo Google Play o Apple, senza identificativo pubblicitario) e, per una condivisione, il tipo, se è
   andata a buon fine e il nome dell'app scelta, mai le persone;
 - informazioni tecniche: versione del gioco, sistema, modello del dispositivo, lingua, e gli errori del gioco quando
   ce ne sono (il tipo di errore e il punto del codice in cui è avvenuto).
@@ -1020,7 +1024,8 @@ Wenn du zustimmst, sendet das Spiel an den Dienst **TelemetryDeck** (TelemetryDe
   Fortschritts in Stufen (Spiele, Münzen, Sterne);
 - deine ersten Schritte und was du teilst: die Woche, in der du das Spiel zum ersten Mal geöffnet hast, und die Tage
   seitdem, die Etappen, die du zum ersten Mal erreichst (erste Partie, erstes gewonnenes Level, erster Kauf), der
-  angezeigte Preis eines Kaufs mit echtem Geld, die Bitten um eine Bewertung und beim Teilen die Art, ob es
+  angezeigte Preis eines Kaufs mit echtem Geld, die Bitten um eine Bewertung, woher die Installation kommt (der Link oder die Kampagne, die
+  dich zur Store-Seite des Spiels geführt hat, laut Google Play oder Apple, ohne Werbe-ID) und beim Teilen die Art, ob es
   abgeschlossen wurde und der Name der gewählten App, nie die Personen;
 - technische Angaben: Spielversion, Betriebssystem, Gerätemodell, Sprache und die Fehler des Spiels, wenn es
   welche gibt (die Art des Fehlers und die Stelle im Code, an der er auftrat).
